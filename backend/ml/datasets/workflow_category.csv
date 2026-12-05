@@ -1,0 +1,673 @@
+text,label,group,split
+Create a workflow for permission for absence from lectures.,leave,leave-1,train
+I'd like FlowPilot to handle permission for absence from lectures and track the outcome.,leave,leave-1,train
+Can we set up permission for absence from lectures? Include an intake and a decision step.,leave,leave-1,train
+Please design the process our team needs for permission for absence from lectures.,leave,leave-1,train
+Need a flow that deals with permission for absence from lectures.,leave,leave-1,train
+Our office would like to automate permission for absence from lectures and notify applicants.,leave,leave-1,train
+Design an application form and routing for permission for absence from lectures.,leave,leave-1,train
+Create a workflow for medical leave with a doctor's note.,leave,leave-2,train
+I'd like FlowPilot to handle medical leave with a doctor's note and track the outcome.,leave,leave-2,train
+Can we set up medical leave with a doctor's note? Include an intake and a decision step.,leave,leave-2,train
+Please design the process our team needs for medical leave with a doctor's note.,leave,leave-2,train
+Need a flow that deals with medical leave with a doctor's note.,leave,leave-2,train
+Our office would like to automate medical leave with a doctor's note and notify applicants.,leave,leave-2,train
+Design an application form and routing for medical leave with a doctor's note.,leave,leave-2,train
+Create a workflow for class absence for family travel.,leave,leave-3,train
+I'd like FlowPilot to handle class absence for family travel and track the outcome.,leave,leave-3,train
+Can we set up class absence for family travel? Include an intake and a decision step.,leave,leave-3,train
+Please design the process our team needs for class absence for family travel.,leave,leave-3,train
+Need a flow that deals with class absence for family travel.,leave,leave-3,train
+Our office would like to automate class absence for family travel and notify applicants.,leave,leave-3,train
+Design an application form and routing for class absence for family travel.,leave,leave-3,train
+Create a workflow for student sick days and dates.,leave,leave-4,train
+I'd like FlowPilot to handle student sick days and dates and track the outcome.,leave,leave-4,train
+Can we set up student sick days and dates? Include an intake and a decision step.,leave,leave-4,train
+Please design the process our team needs for student sick days and dates.,leave,leave-4,train
+Need a flow that deals with student sick days and dates.,leave,leave-4,train
+Our office would like to automate student sick days and dates and notify applicants.,leave,leave-4,train
+Design an application form and routing for student sick days and dates.,leave,leave-4,train
+Create a workflow for academic absence for a family emergency.,leave,leave-5,train
+I'd like FlowPilot to handle academic absence for a family emergency and track the outcome.,leave,leave-5,train
+Can we set up academic absence for a family emergency? Include an intake and a decision step.,leave,leave-5,train
+Please design the process our team needs for academic absence for a family emergency.,leave,leave-5,train
+Need a flow that deals with academic absence for a family emergency.,leave,leave-5,train
+Our office would like to automate academic absence for a family emergency and notify applicants.,leave,leave-5,train
+Design an application form and routing for academic absence for a family emergency.,leave,leave-5,train
+Create a workflow for faculty approval for a semester absence.,leave,leave-7,train
+I'd like FlowPilot to handle faculty approval for a semester absence and track the outcome.,leave,leave-7,train
+Can we set up faculty approval for a semester absence? Include an intake and a decision step.,leave,leave-7,train
+Please design the process our team needs for faculty approval for a semester absence.,leave,leave-7,train
+Need a flow that deals with faculty approval for a semester absence.,leave,leave-7,train
+Our office would like to automate faculty approval for a semester absence and notify applicants.,leave,leave-7,train
+Design an application form and routing for faculty approval for a semester absence.,leave,leave-7,train
+Create a workflow for new student enrolment in a degree.,admission,admission-1,train
+I'd like FlowPilot to handle new student enrolment in a degree and track the outcome.,admission,admission-1,train
+Can we set up new student enrolment in a degree? Include an intake and a decision step.,admission,admission-1,train
+Please design the process our team needs for new student enrolment in a degree.,admission,admission-1,train
+Need a flow that deals with new student enrolment in a degree.,admission,admission-1,train
+Our office would like to automate new student enrolment in a degree and notify applicants.,admission,admission-1,train
+Design an application form and routing for new student enrolment in a degree.,admission,admission-1,train
+Create a workflow for college entry and qualification verification.,admission,admission-4,train
+I'd like FlowPilot to handle college entry and qualification verification and track the outcome.,admission,admission-4,train
+Can we set up college entry and qualification verification? Include an intake and a decision step.,admission,admission-4,train
+Please design the process our team needs for college entry and qualification verification.,admission,admission-4,train
+Need a flow that deals with college entry and qualification verification.,admission,admission-4,train
+Our office would like to automate college entry and qualification verification and notify applicants.,admission,admission-4,train
+Design an application form and routing for college entry and qualification verification.,admission,admission-4,train
+Create a workflow for registration of newly admitted students.,admission,admission-5,train
+I'd like FlowPilot to handle registration of newly admitted students and track the outcome.,admission,admission-5,train
+Can we set up registration of newly admitted students? Include an intake and a decision step.,admission,admission-5,train
+Please design the process our team needs for registration of newly admitted students.,admission,admission-5,train
+Need a flow that deals with registration of newly admitted students.,admission,admission-5,train
+Our office would like to automate registration of newly admitted students and notify applicants.,admission,admission-5,train
+Design an application form and routing for registration of newly admitted students.,admission,admission-5,train
+Create a workflow for review applicant academic transcripts for admission.,admission,admission-6,train
+I'd like FlowPilot to handle review applicant academic transcripts for admission and track the outcome.,admission,admission-6,train
+Can we set up review applicant academic transcripts for admission? Include an intake and a decision step.,admission,admission-6,train
+Please design the process our team needs for review applicant academic transcripts for admission.,admission,admission-6,train
+Need a flow that deals with review applicant academic transcripts for admission.,admission,admission-6,train
+Our office would like to automate review applicant academic transcripts for admission and notify applicants.,admission,admission-6,train
+Design an application form and routing for review applicant academic transcripts for admission.,admission,admission-6,train
+Create a workflow for select a diploma course and submit admission papers.,admission,admission-7,train
+I'd like FlowPilot to handle select a diploma course and submit admission papers and track the outcome.,admission,admission-7,train
+Can we set up select a diploma course and submit admission papers? Include an intake and a decision step.,admission,admission-7,train
+Please design the process our team needs for select a diploma course and submit admission papers.,admission,admission-7,train
+Need a flow that deals with select a diploma course and submit admission papers.,admission,admission-7,train
+Our office would like to automate select a diploma course and submit admission papers and notify applicants.,admission,admission-7,train
+Design an application form and routing for select a diploma course and submit admission papers.,admission,admission-7,train
+Create a workflow for attendee signup for a campus event.,event,event-0,train
+I'd like FlowPilot to handle attendee signup for a campus event and track the outcome.,event,event-0,train
+Can we set up attendee signup for a campus event? Include an intake and a decision step.,event,event-0,train
+Please design the process our team needs for attendee signup for a campus event.,event,event-0,train
+Need a flow that deals with attendee signup for a campus event.,event,event-0,train
+Our office would like to automate attendee signup for a campus event and notify applicants.,event,event-0,train
+Design an application form and routing for attendee signup for a campus event.,event,event-0,train
+Create a workflow for participants registering for a hackathon.,event,event-1,train
+I'd like FlowPilot to handle participants registering for a hackathon and track the outcome.,event,event-1,train
+Can we set up participants registering for a hackathon? Include an intake and a decision step.,event,event-1,train
+Please design the process our team needs for participants registering for a hackathon.,event,event-1,train
+Need a flow that deals with participants registering for a hackathon.,event,event-1,train
+Our office would like to automate participants registering for a hackathon and notify applicants.,event,event-1,train
+Design an application form and routing for participants registering for a hackathon.,event,event-1,train
+Create a workflow for reserve seats for a workshop.,event,event-2,train
+I'd like FlowPilot to handle reserve seats for a workshop and track the outcome.,event,event-2,train
+Can we set up reserve seats for a workshop? Include an intake and a decision step.,event,event-2,train
+Please design the process our team needs for reserve seats for a workshop.,event,event-2,train
+Need a flow that deals with reserve seats for a workshop.,event,event-2,train
+Our office would like to automate reserve seats for a workshop and notify applicants.,event,event-2,train
+Design an application form and routing for reserve seats for a workshop.,event,event-2,train
+Create a workflow for seminar registration and seat confirmation.,event,event-5,train
+I'd like FlowPilot to handle seminar registration and seat confirmation and track the outcome.,event,event-5,train
+Can we set up seminar registration and seat confirmation? Include an intake and a decision step.,event,event-5,train
+Please design the process our team needs for seminar registration and seat confirmation.,event,event-5,train
+Need a flow that deals with seminar registration and seat confirmation.,event,event-5,train
+Our office would like to automate seminar registration and seat confirmation and notify applicants.,event,event-5,train
+Design an application form and routing for seminar registration and seat confirmation.,event,event-5,train
+Create a workflow for team registration for a coding event.,event,event-6,train
+I'd like FlowPilot to handle team registration for a coding event and track the outcome.,event,event-6,train
+Can we set up team registration for a coding event? Include an intake and a decision step.,event,event-6,train
+Please design the process our team needs for team registration for a coding event.,event,event-6,train
+Need a flow that deals with team registration for a coding event.,event,event-6,train
+Our office would like to automate team registration for a coding event and notify applicants.,event,event-6,train
+Design an application form and routing for team registration for a coding event.,event,event-6,train
+Create a workflow for request to purchase office supplies.,purchase,purchase-0,train
+I'd like FlowPilot to handle request to purchase office supplies and track the outcome.,purchase,purchase-0,train
+Can we set up request to purchase office supplies? Include an intake and a decision step.,purchase,purchase-0,train
+Please design the process our team needs for request to purchase office supplies.,purchase,purchase-0,train
+Need a flow that deals with request to purchase office supplies.,purchase,purchase-0,train
+Our office would like to automate request to purchase office supplies and notify applicants.,purchase,purchase-0,train
+Design an application form and routing for request to purchase office supplies.,purchase,purchase-0,train
+Create a workflow for buy replacement parts with a cost limit.,purchase,purchase-3,train
+I'd like FlowPilot to handle buy replacement parts with a cost limit and track the outcome.,purchase,purchase-3,train
+Can we set up buy replacement parts with a cost limit? Include an intake and a decision step.,purchase,purchase-3,train
+Please design the process our team needs for buy replacement parts with a cost limit.,purchase,purchase-3,train
+Need a flow that deals with buy replacement parts with a cost limit.,purchase,purchase-3,train
+Our office would like to automate buy replacement parts with a cost limit and notify applicants.,purchase,purchase-3,train
+Design an application form and routing for buy replacement parts with a cost limit.,purchase,purchase-3,train
+Create a workflow for review a departmental purchase order.,purchase,purchase-4,train
+I'd like FlowPilot to handle review a departmental purchase order and track the outcome.,purchase,purchase-4,train
+Can we set up review a departmental purchase order? Include an intake and a decision step.,purchase,purchase-4,train
+Please design the process our team needs for review a departmental purchase order.,purchase,purchase-4,train
+Need a flow that deals with review a departmental purchase order.,purchase,purchase-4,train
+Our office would like to automate review a departmental purchase order and notify applicants.,purchase,purchase-4,train
+Design an application form and routing for review a departmental purchase order.,purchase,purchase-4,train
+Create a workflow for request funding to purchase classroom software.,purchase,purchase-5,train
+I'd like FlowPilot to handle request funding to purchase classroom software and track the outcome.,purchase,purchase-5,train
+Can we set up request funding to purchase classroom software? Include an intake and a decision step.,purchase,purchase-5,train
+Please design the process our team needs for request funding to purchase classroom software.,purchase,purchase-5,train
+Need a flow that deals with request funding to purchase classroom software.,purchase,purchase-5,train
+Our office would like to automate request funding to purchase classroom software and notify applicants.,purchase,purchase-5,train
+Design an application form and routing for request funding to purchase classroom software.,purchase,purchase-5,train
+Create a workflow for approve a vendor quotation and quantities.,purchase,purchase-6,train
+I'd like FlowPilot to handle approve a vendor quotation and quantities and track the outcome.,purchase,purchase-6,train
+Can we set up approve a vendor quotation and quantities? Include an intake and a decision step.,purchase,purchase-6,train
+Please design the process our team needs for approve a vendor quotation and quantities.,purchase,purchase-6,train
+Need a flow that deals with approve a vendor quotation and quantities.,purchase,purchase-6,train
+Our office would like to automate approve a vendor quotation and quantities and notify applicants.,purchase,purchase-6,train
+Design an application form and routing for approve a vendor quotation and quantities.,purchase,purchase-6,train
+Create a workflow for review new members for a photography society.,club,club-3,train
+I'd like FlowPilot to handle review new members for a photography society and track the outcome.,club,club-3,train
+Can we set up review new members for a photography society? Include an intake and a decision step.,club,club-3,train
+Please design the process our team needs for review new members for a photography society.,club,club-3,train
+Need a flow that deals with review new members for a photography society.,club,club-3,train
+Our office would like to automate review new members for a photography society and notify applicants.,club,club-3,train
+Design an application form and routing for review new members for a photography society.,club,club-3,train
+Create a workflow for coordinator selects student club members.,club,club-4,train
+I'd like FlowPilot to handle coordinator selects student club members and track the outcome.,club,club-4,train
+Can we set up coordinator selects student club members? Include an intake and a decision step.,club,club-4,train
+Please design the process our team needs for coordinator selects student club members.,club,club-4,train
+Need a flow that deals with coordinator selects student club members.,club,club-4,train
+Our office would like to automate coordinator selects student club members and notify applicants.,club,club-4,train
+Design an application form and routing for coordinator selects student club members.,club,club-4,train
+Create a workflow for enroll in a university interest group.,club,club-5,train
+I'd like FlowPilot to handle enroll in a university interest group and track the outcome.,club,club-5,train
+Can we set up enroll in a university interest group? Include an intake and a decision step.,club,club-5,train
+Please design the process our team needs for enroll in a university interest group.,club,club-5,train
+Need a flow that deals with enroll in a university interest group.,club,club-5,train
+Our office would like to automate enroll in a university interest group and notify applicants.,club,club-5,train
+Design an application form and routing for enroll in a university interest group.,club,club-5,train
+Create a workflow for collect motivation for joining the music club.,club,club-6,train
+I'd like FlowPilot to handle collect motivation for joining the music club and track the outcome.,club,club-6,train
+Can we set up collect motivation for joining the music club? Include an intake and a decision step.,club,club-6,train
+Please design the process our team needs for collect motivation for joining the music club.,club,club-6,train
+Need a flow that deals with collect motivation for joining the music club.,club,club-6,train
+Our office would like to automate collect motivation for joining the music club and notify applicants.,club,club-6,train
+Design an application form and routing for collect motivation for joining the music club.,club,club-6,train
+Create a workflow for manage club membership applications and experience.,club,club-7,train
+I'd like FlowPilot to handle manage club membership applications and experience and track the outcome.,club,club-7,train
+Can we set up manage club membership applications and experience? Include an intake and a decision step.,club,club-7,train
+Please design the process our team needs for manage club membership applications and experience.,club,club-7,train
+Need a flow that deals with manage club membership applications and experience.,club,club-7,train
+Our office would like to automate manage club membership applications and experience and notify applicants.,club,club-7,train
+Design an application form and routing for manage club membership applications and experience.,club,club-7,train
+Create a workflow for apply for a merit scholarship.,scholarship,scholarship-0,train
+I'd like FlowPilot to handle apply for a merit scholarship and track the outcome.,scholarship,scholarship-0,train
+Can we set up apply for a merit scholarship? Include an intake and a decision step.,scholarship,scholarship-0,train
+Please design the process our team needs for apply for a merit scholarship.,scholarship,scholarship-0,train
+Need a flow that deals with apply for a merit scholarship.,scholarship,scholarship-0,train
+Our office would like to automate apply for a merit scholarship and notify applicants.,scholarship,scholarship-0,train
+Design an application form and routing for apply for a merit scholarship.,scholarship,scholarship-0,train
+Create a workflow for review financial aid applications.,scholarship,scholarship-1,train
+I'd like FlowPilot to handle review financial aid applications and track the outcome.,scholarship,scholarship-1,train
+Can we set up review financial aid applications? Include an intake and a decision step.,scholarship,scholarship-1,train
+Please design the process our team needs for review financial aid applications.,scholarship,scholarship-1,train
+Need a flow that deals with review financial aid applications.,scholarship,scholarship-1,train
+Our office would like to automate review financial aid applications and notify applicants.,scholarship,scholarship-1,train
+Design an application form and routing for review financial aid applications.,scholarship,scholarship-1,train
+Create a workflow for tuition scholarship requests.,scholarship,scholarship-2,train
+I'd like FlowPilot to handle tuition scholarship requests and track the outcome.,scholarship,scholarship-2,train
+Can we set up tuition scholarship requests? Include an intake and a decision step.,scholarship,scholarship-2,train
+Please design the process our team needs for tuition scholarship requests.,scholarship,scholarship-2,train
+Need a flow that deals with tuition scholarship requests.,scholarship,scholarship-2,train
+Our office would like to automate tuition scholarship requests and notify applicants.,scholarship,scholarship-2,train
+Design an application form and routing for tuition scholarship requests.,scholarship,scholarship-2,train
+Create a workflow for students submit proof for education grants.,scholarship,scholarship-3,train
+I'd like FlowPilot to handle students submit proof for education grants and track the outcome.,scholarship,scholarship-3,train
+Can we set up students submit proof for education grants? Include an intake and a decision step.,scholarship,scholarship-3,train
+Please design the process our team needs for students submit proof for education grants.,scholarship,scholarship-3,train
+Need a flow that deals with students submit proof for education grants.,scholarship,scholarship-3,train
+Our office would like to automate students submit proof for education grants and notify applicants.,scholarship,scholarship-3,train
+Design an application form and routing for students submit proof for education grants.,scholarship,scholarship-3,train
+Create a workflow for assess funding eligibility for a scholarship.,scholarship,scholarship-6,train
+I'd like FlowPilot to handle assess funding eligibility for a scholarship and track the outcome.,scholarship,scholarship-6,train
+Can we set up assess funding eligibility for a scholarship? Include an intake and a decision step.,scholarship,scholarship-6,train
+Please design the process our team needs for assess funding eligibility for a scholarship.,scholarship,scholarship-6,train
+Need a flow that deals with assess funding eligibility for a scholarship.,scholarship,scholarship-6,train
+Our office would like to automate assess funding eligibility for a scholarship and notify applicants.,scholarship,scholarship-6,train
+Design an application form and routing for assess funding eligibility for a scholarship.,scholarship,scholarship-6,train
+Create a workflow for review student placement applications.,internship,internship-1,train
+I'd like FlowPilot to handle review student placement applications and track the outcome.,internship,internship-1,train
+Can we set up review student placement applications? Include an intake and a decision step.,internship,internship-1,train
+Please design the process our team needs for review student placement applications.,internship,internship-1,train
+Need a flow that deals with review student placement applications.,internship,internship-1,train
+Our office would like to automate review student placement applications and notify applicants.,internship,internship-1,train
+Design an application form and routing for review student placement applications.,internship,internship-1,train
+Create a workflow for submit a resume for an internship.,internship,internship-2,train
+I'd like FlowPilot to handle submit a resume for an internship and track the outcome.,internship,internship-2,train
+Can we set up submit a resume for an internship? Include an intake and a decision step.,internship,internship-2,train
+Please design the process our team needs for submit a resume for an internship.,internship,internship-2,train
+Need a flow that deals with submit a resume for an internship.,internship,internship-2,train
+Our office would like to automate submit a resume for an internship and notify applicants.,internship,internship-2,train
+Design an application form and routing for submit a resume for an internship.,internship,internship-2,train
+Create a workflow for organize practical training placements.,internship,internship-3,train
+I'd like FlowPilot to handle organize practical training placements and track the outcome.,internship,internship-3,train
+Can we set up organize practical training placements? Include an intake and a decision step.,internship,internship-3,train
+Please design the process our team needs for organize practical training placements.,internship,internship-3,train
+Need a flow that deals with organize practical training placements.,internship,internship-3,train
+Our office would like to automate organize practical training placements and notify applicants.,internship,internship-3,train
+Design an application form and routing for organize practical training placements.,internship,internship-3,train
+Create a workflow for connect students to work experience placements.,internship,internship-5,train
+I'd like FlowPilot to handle connect students to work experience placements and track the outcome.,internship,internship-5,train
+Can we set up connect students to work experience placements? Include an intake and a decision step.,internship,internship-5,train
+Please design the process our team needs for connect students to work experience placements.,internship,internship-5,train
+Need a flow that deals with connect students to work experience placements.,internship,internship-5,train
+Our office would like to automate connect students to work experience placements and notify applicants.,internship,internship-5,train
+Design an application form and routing for connect students to work experience placements.,internship,internship-5,train
+Create a workflow for manage applications for company internships.,internship,internship-6,train
+I'd like FlowPilot to handle manage applications for company internships and track the outcome.,internship,internship-6,train
+Can we set up manage applications for company internships? Include an intake and a decision step.,internship,internship-6,train
+Please design the process our team needs for manage applications for company internships.,internship,internship-6,train
+Need a flow that deals with manage applications for company internships.,internship,internship-6,train
+Our office would like to automate manage applications for company internships and notify applicants.,internship,internship-6,train
+Design an application form and routing for manage applications for company internships.,internship,internship-6,train
+Create a workflow for borrow equipment from the lab.,equipment,equipment-0,train
+I'd like FlowPilot to handle borrow equipment from the lab and track the outcome.,equipment,equipment-0,train
+Can we set up borrow equipment from the lab? Include an intake and a decision step.,equipment,equipment-0,train
+Please design the process our team needs for borrow equipment from the lab.,equipment,equipment-0,train
+Need a flow that deals with borrow equipment from the lab.,equipment,equipment-0,train
+Our office would like to automate borrow equipment from the lab and notify applicants.,equipment,equipment-0,train
+Design an application form and routing for borrow equipment from the lab.,equipment,equipment-0,train
+Create a workflow for reserve a department projector.,equipment,equipment-1,train
+I'd like FlowPilot to handle reserve a department projector and track the outcome.,equipment,equipment-1,train
+Can we set up reserve a department projector? Include an intake and a decision step.,equipment,equipment-1,train
+Please design the process our team needs for reserve a department projector.,equipment,equipment-1,train
+Need a flow that deals with reserve a department projector.,equipment,equipment-1,train
+Our office would like to automate reserve a department projector and notify applicants.,equipment,equipment-1,train
+Design an application form and routing for reserve a department projector.,equipment,equipment-1,train
+Create a workflow for request a temporary laptop loan.,equipment,equipment-2,train
+I'd like FlowPilot to handle request a temporary laptop loan and track the outcome.,equipment,equipment-2,train
+Can we set up request a temporary laptop loan? Include an intake and a decision step.,equipment,equipment-2,train
+Please design the process our team needs for request a temporary laptop loan.,equipment,equipment-2,train
+Need a flow that deals with request a temporary laptop loan.,equipment,equipment-2,train
+Our office would like to automate request a temporary laptop loan and notify applicants.,equipment,equipment-2,train
+Design an application form and routing for request a temporary laptop loan.,equipment,equipment-2,train
+Create a workflow for check out a camera for a class.,equipment,equipment-3,train
+I'd like FlowPilot to handle check out a camera for a class and track the outcome.,equipment,equipment-3,train
+Can we set up check out a camera for a class? Include an intake and a decision step.,equipment,equipment-3,train
+Please design the process our team needs for check out a camera for a class.,equipment,equipment-3,train
+Need a flow that deals with check out a camera for a class.,equipment,equipment-3,train
+Our office would like to automate check out a camera for a class and notify applicants.,equipment,equipment-3,train
+Design an application form and routing for check out a camera for a class.,equipment,equipment-3,train
+Create a workflow for book lab tools and enter a return date.,equipment,equipment-4,train
+I'd like FlowPilot to handle book lab tools and enter a return date and track the outcome.,equipment,equipment-4,train
+Can we set up book lab tools and enter a return date? Include an intake and a decision step.,equipment,equipment-4,train
+Please design the process our team needs for book lab tools and enter a return date.,equipment,equipment-4,train
+Need a flow that deals with book lab tools and enter a return date.,equipment,equipment-4,train
+Our office would like to automate book lab tools and enter a return date and notify applicants.,equipment,equipment-4,train
+Design an application form and routing for book lab tools and enter a return date.,equipment,equipment-4,train
+Create a workflow for schedule checkout of a laboratory instrument.,equipment,equipment-7,train
+I'd like FlowPilot to handle schedule checkout of a laboratory instrument and track the outcome.,equipment,equipment-7,train
+Can we set up schedule checkout of a laboratory instrument? Include an intake and a decision step.,equipment,equipment-7,train
+Please design the process our team needs for schedule checkout of a laboratory instrument.,equipment,equipment-7,train
+Need a flow that deals with schedule checkout of a laboratory instrument.,equipment,equipment-7,train
+Our office would like to automate schedule checkout of a laboratory instrument and notify applicants.,equipment,equipment-7,train
+Design an application form and routing for schedule checkout of a laboratory instrument.,equipment,equipment-7,train
+Create a workflow for submit a student grievance.,grievance,grievance-0,train
+I'd like FlowPilot to handle submit a student grievance and track the outcome.,grievance,grievance-0,train
+Can we set up submit a student grievance? Include an intake and a decision step.,grievance,grievance-0,train
+Please design the process our team needs for submit a student grievance.,grievance,grievance-0,train
+Need a flow that deals with submit a student grievance.,grievance,grievance-0,train
+Our office would like to automate submit a student grievance and notify applicants.,grievance,grievance-0,train
+Design an application form and routing for submit a student grievance.,grievance,grievance-0,train
+Create a workflow for raise a formal campus complaint.,grievance,grievance-1,train
+I'd like FlowPilot to handle raise a formal campus complaint and track the outcome.,grievance,grievance-1,train
+Can we set up raise a formal campus complaint? Include an intake and a decision step.,grievance,grievance-1,train
+Please design the process our team needs for raise a formal campus complaint.,grievance,grievance-1,train
+Need a flow that deals with raise a formal campus complaint.,grievance,grievance-1,train
+Our office would like to automate raise a formal campus complaint and notify applicants.,grievance,grievance-1,train
+Design an application form and routing for raise a formal campus complaint.,grievance,grievance-1,train
+Create a workflow for report a concern to student services.,grievance,grievance-2,train
+I'd like FlowPilot to handle report a concern to student services and track the outcome.,grievance,grievance-2,train
+Can we set up report a concern to student services? Include an intake and a decision step.,grievance,grievance-2,train
+Please design the process our team needs for report a concern to student services.,grievance,grievance-2,train
+Need a flow that deals with report a concern to student services.,grievance,grievance-2,train
+Our office would like to automate report a concern to student services and notify applicants.,grievance,grievance-2,train
+Design an application form and routing for report a concern to student services.,grievance,grievance-2,train
+Create a workflow for track grievances from students.,grievance,grievance-4,train
+I'd like FlowPilot to handle track grievances from students and track the outcome.,grievance,grievance-4,train
+Can we set up track grievances from students? Include an intake and a decision step.,grievance,grievance-4,train
+Please design the process our team needs for track grievances from students.,grievance,grievance-4,train
+Need a flow that deals with track grievances from students.,grievance,grievance-4,train
+Our office would like to automate track grievances from students and notify applicants.,grievance,grievance-4,train
+Design an application form and routing for track grievances from students.,grievance,grievance-4,train
+Create a workflow for file a complaint about a campus service.,grievance,grievance-5,train
+I'd like FlowPilot to handle file a complaint about a campus service and track the outcome.,grievance,grievance-5,train
+Can we set up file a complaint about a campus service? Include an intake and a decision step.,grievance,grievance-5,train
+Please design the process our team needs for file a complaint about a campus service.,grievance,grievance-5,train
+Need a flow that deals with file a complaint about a campus service.,grievance,grievance-5,train
+Our office would like to automate file a complaint about a campus service and notify applicants.,grievance,grievance-5,train
+Design an application form and routing for file a complaint about a campus service.,grievance,grievance-5,train
+Create a workflow for collect supporting information for a dispute.,grievance,grievance-7,train
+I'd like FlowPilot to handle collect supporting information for a dispute and track the outcome.,grievance,grievance-7,train
+Can we set up collect supporting information for a dispute? Include an intake and a decision step.,grievance,grievance-7,train
+Please design the process our team needs for collect supporting information for a dispute.,grievance,grievance-7,train
+Need a flow that deals with collect supporting information for a dispute.,grievance,grievance-7,train
+Our office would like to automate collect supporting information for a dispute and notify applicants.,grievance,grievance-7,train
+Design an application form and routing for collect supporting information for a dispute.,grievance,grievance-7,train
+Create a workflow for verify a student certificate.,document,document-0,train
+I'd like FlowPilot to handle verify a student certificate and track the outcome.,document,document-0,train
+Can we set up verify a student certificate? Include an intake and a decision step.,document,document-0,train
+Please design the process our team needs for verify a student certificate.,document,document-0,train
+Need a flow that deals with verify a student certificate.,document,document-0,train
+Our office would like to automate verify a student certificate and notify applicants.,document,document-0,train
+Design an application form and routing for verify a student certificate.,document,document-0,train
+Create a workflow for review academic records for correctness.,document,document-4,train
+I'd like FlowPilot to handle review academic records for correctness and track the outcome.,document,document-4,train
+Can we set up review academic records for correctness? Include an intake and a decision step.,document,document-4,train
+Please design the process our team needs for review academic records for correctness.,document,document-4,train
+Need a flow that deals with review academic records for correctness.,document,document-4,train
+Our office would like to automate review academic records for correctness and notify applicants.,document,document-4,train
+Design an application form and routing for review academic records for correctness.,document,document-4,train
+Create a workflow for certify a copy of a qualification.,document,document-5,train
+I'd like FlowPilot to handle certify a copy of a qualification and track the outcome.,document,document-5,train
+Can we set up certify a copy of a qualification? Include an intake and a decision step.,document,document-5,train
+Please design the process our team needs for certify a copy of a qualification.,document,document-5,train
+Need a flow that deals with certify a copy of a qualification.,document,document-5,train
+Our office would like to automate certify a copy of a qualification and notify applicants.,document,document-5,train
+Design an application form and routing for certify a copy of a qualification.,document,document-5,train
+Create a workflow for request verification of a letter.,document,document-6,train
+I'd like FlowPilot to handle request verification of a letter and track the outcome.,document,document-6,train
+Can we set up request verification of a letter? Include an intake and a decision step.,document,document-6,train
+Please design the process our team needs for request verification of a letter.,document,document-6,train
+Need a flow that deals with request verification of a letter.,document,document-6,train
+Our office would like to automate request verification of a letter and notify applicants.,document,document-6,train
+Design an application form and routing for request verification of a letter.,document,document-6,train
+Create a workflow for inspect documents and track verification status.,document,document-7,train
+I'd like FlowPilot to handle inspect documents and track verification status and track the outcome.,document,document-7,train
+Can we set up inspect documents and track verification status? Include an intake and a decision step.,document,document-7,train
+Please design the process our team needs for inspect documents and track verification status.,document,document-7,train
+Need a flow that deals with inspect documents and track verification status.,document,document-7,train
+Our office would like to automate inspect documents and track verification status and notify applicants.,document,document-7,train
+Design an application form and routing for inspect documents and track verification status.,document,document-7,train
+Create a workflow for review a routine internal request.,general,general-1,train
+I'd like FlowPilot to handle review a routine internal request and track the outcome.,general,general-1,train
+Can we set up review a routine internal request? Include an intake and a decision step.,general,general-1,train
+Please design the process our team needs for review a routine internal request.,general,general-1,train
+Need a flow that deals with review a routine internal request.,general,general-1,train
+Our office would like to automate review a routine internal request and notify applicants.,general,general-1,train
+Design an application form and routing for review a routine internal request.,general,general-1,train
+Create a workflow for collect approval for an ordinary department form.,general,general-2,train
+I'd like FlowPilot to handle collect approval for an ordinary department form and track the outcome.,general,general-2,train
+Can we set up collect approval for an ordinary department form? Include an intake and a decision step.,general,general-2,train
+Please design the process our team needs for collect approval for an ordinary department form.,general,general-2,train
+Need a flow that deals with collect approval for an ordinary department form.,general,general-2,train
+Our office would like to automate collect approval for an ordinary department form and notify applicants.,general,general-2,train
+Design an application form and routing for collect approval for an ordinary department form.,general,general-2,train
+Create a workflow for route an unspecified permission request to a supervisor.,general,general-3,train
+I'd like FlowPilot to handle route an unspecified permission request to a supervisor and track the outcome.,general,general-3,train
+Can we set up route an unspecified permission request to a supervisor? Include an intake and a decision step.,general,general-3,train
+Please design the process our team needs for route an unspecified permission request to a supervisor.,general,general-3,train
+Need a flow that deals with route an unspecified permission request to a supervisor.,general,general-3,train
+Our office would like to automate route an unspecified permission request to a supervisor and notify applicants.,general,general-3,train
+Design an application form and routing for route an unspecified permission request to a supervisor.,general,general-3,train
+Create a workflow for simple review for internal administration.,general,general-5,train
+I'd like FlowPilot to handle simple review for internal administration and track the outcome.,general,general-5,train
+Can we set up simple review for internal administration? Include an intake and a decision step.,general,general-5,train
+Please design the process our team needs for simple review for internal administration.,general,general-5,train
+Need a flow that deals with simple review for internal administration.,general,general-5,train
+Our office would like to automate simple review for internal administration and notify applicants.,general,general-5,train
+Design an application form and routing for simple review for internal administration.,general,general-5,train
+Create a workflow for ask a team lead to sign off on a request.,general,general-6,train
+I'd like FlowPilot to handle ask a team lead to sign off on a request and track the outcome.,general,general-6,train
+Can we set up ask a team lead to sign off on a request? Include an intake and a decision step.,general,general-6,train
+Please design the process our team needs for ask a team lead to sign off on a request.,general,general-6,train
+Need a flow that deals with ask a team lead to sign off on a request.,general,general-6,train
+Our office would like to automate ask a team lead to sign off on a request and notify applicants.,general,general-6,train
+Design an application form and routing for ask a team lead to sign off on a request.,general,general-6,train
+Create a workflow for custom process for allocating rehearsal slots.,custom,custom-0,train
+I'd like FlowPilot to handle custom process for allocating rehearsal slots and track the outcome.,custom,custom-0,train
+Can we set up custom process for allocating rehearsal slots? Include an intake and a decision step.,custom,custom-0,train
+Please design the process our team needs for custom process for allocating rehearsal slots.,custom,custom-0,train
+Need a flow that deals with custom process for allocating rehearsal slots.,custom,custom-0,train
+Our office would like to automate custom process for allocating rehearsal slots and notify applicants.,custom,custom-0,train
+Design an application form and routing for custom process for allocating rehearsal slots.,custom,custom-0,train
+Create a workflow for tailored workflow for course feedback review.,custom,custom-4,train
+I'd like FlowPilot to handle tailored workflow for course feedback review and track the outcome.,custom,custom-4,train
+Can we set up tailored workflow for course feedback review? Include an intake and a decision step.,custom,custom-4,train
+Please design the process our team needs for tailored workflow for course feedback review.,custom,custom-4,train
+Need a flow that deals with tailored workflow for course feedback review.,custom,custom-4,train
+Our office would like to automate tailored workflow for course feedback review and notify applicants.,custom,custom-4,train
+Design an application form and routing for tailored workflow for course feedback review.,custom,custom-4,train
+Create a workflow for custom workflow for assigning peer tutors.,custom,custom-5,train
+I'd like FlowPilot to handle custom workflow for assigning peer tutors and track the outcome.,custom,custom-5,train
+Can we set up custom workflow for assigning peer tutors? Include an intake and a decision step.,custom,custom-5,train
+Please design the process our team needs for custom workflow for assigning peer tutors.,custom,custom-5,train
+Need a flow that deals with custom workflow for assigning peer tutors.,custom,custom-5,train
+Our office would like to automate custom workflow for assigning peer tutors and notify applicants.,custom,custom-5,train
+Design an application form and routing for custom workflow for assigning peer tutors.,custom,custom-5,train
+Create a workflow for handle requests to reserve a community room.,custom,custom-6,train
+I'd like FlowPilot to handle handle requests to reserve a community room and track the outcome.,custom,custom-6,train
+Can we set up handle requests to reserve a community room? Include an intake and a decision step.,custom,custom-6,train
+Please design the process our team needs for handle requests to reserve a community room.,custom,custom-6,train
+Need a flow that deals with handle requests to reserve a community room.,custom,custom-6,train
+Our office would like to automate handle requests to reserve a community room and notify applicants.,custom,custom-6,train
+Design an application form and routing for handle requests to reserve a community room.,custom,custom-6,train
+Create a workflow for build a custom approval for updating an intranet page.,custom,custom-7,train
+I'd like FlowPilot to handle build a custom approval for updating an intranet page and track the outcome.,custom,custom-7,train
+Can we set up build a custom approval for updating an intranet page? Include an intake and a decision step.,custom,custom-7,train
+Please design the process our team needs for build a custom approval for updating an intranet page.,custom,custom-7,train
+Need a flow that deals with build a custom approval for updating an intranet page.,custom,custom-7,train
+Our office would like to automate build a custom approval for updating an intranet page and notify applicants.,custom,custom-7,train
+Design an application form and routing for build a custom approval for updating an intranet page.,custom,custom-7,train
+Create a workflow for leave from classes for a personal appointment.,leave,leave-6,validation
+I'd like FlowPilot to handle leave from classes for a personal appointment and track the outcome.,leave,leave-6,validation
+Can we set up leave from classes for a personal appointment? Include an intake and a decision step.,leave,leave-6,validation
+Please design the process our team needs for leave from classes for a personal appointment.,leave,leave-6,validation
+Need a flow that deals with leave from classes for a personal appointment.,leave,leave-6,validation
+Our office would like to automate leave from classes for a personal appointment and notify applicants.,leave,leave-6,validation
+Design an application form and routing for leave from classes for a personal appointment.,leave,leave-6,validation
+Create a workflow for first-year university admissions.,admission,admission-0,validation
+I'd like FlowPilot to handle first-year university admissions and track the outcome.,admission,admission-0,validation
+Can we set up first-year university admissions? Include an intake and a decision step.,admission,admission-0,validation
+Please design the process our team needs for first-year university admissions.,admission,admission-0,validation
+Need a flow that deals with first-year university admissions.,admission,admission-0,validation
+Our office would like to automate first-year university admissions and notify applicants.,admission,admission-0,validation
+Design an application form and routing for first-year university admissions.,admission,admission-0,validation
+Create a workflow for freshman applications for an undergraduate course.,admission,admission-3,validation
+I'd like FlowPilot to handle freshman applications for an undergraduate course and track the outcome.,admission,admission-3,validation
+Can we set up freshman applications for an undergraduate course? Include an intake and a decision step.,admission,admission-3,validation
+Please design the process our team needs for freshman applications for an undergraduate course.,admission,admission-3,validation
+Need a flow that deals with freshman applications for an undergraduate course.,admission,admission-3,validation
+Our office would like to automate freshman applications for an undergraduate course and notify applicants.,admission,admission-3,validation
+Design an application form and routing for freshman applications for an undergraduate course.,admission,admission-3,validation
+Create a workflow for conference registrations with a capacity limit.,event,event-3,validation
+I'd like FlowPilot to handle conference registrations with a capacity limit and track the outcome.,event,event-3,validation
+Can we set up conference registrations with a capacity limit? Include an intake and a decision step.,event,event-3,validation
+Please design the process our team needs for conference registrations with a capacity limit.,event,event-3,validation
+Need a flow that deals with conference registrations with a capacity limit.,event,event-3,validation
+Our office would like to automate conference registrations with a capacity limit and notify applicants.,event,event-3,validation
+Design an application form and routing for conference registrations with a capacity limit.,event,event-3,validation
+Create a workflow for festival participant enrollment and waitlist.,event,event-4,validation
+I'd like FlowPilot to handle festival participant enrollment and waitlist and track the outcome.,event,event-4,validation
+Can we set up festival participant enrollment and waitlist? Include an intake and a decision step.,event,event-4,validation
+Please design the process our team needs for festival participant enrollment and waitlist.,event,event-4,validation
+Need a flow that deals with festival participant enrollment and waitlist.,event,event-4,validation
+Our office would like to automate festival participant enrollment and waitlist and notify applicants.,event,event-4,validation
+Design an application form and routing for festival participant enrollment and waitlist.,event,event-4,validation
+Create a workflow for raise a procurement request with vendor quotes.,purchase,purchase-1,validation
+I'd like FlowPilot to handle raise a procurement request with vendor quotes and track the outcome.,purchase,purchase-1,validation
+Can we set up raise a procurement request with vendor quotes? Include an intake and a decision step.,purchase,purchase-1,validation
+Please design the process our team needs for raise a procurement request with vendor quotes.,purchase,purchase-1,validation
+Need a flow that deals with raise a procurement request with vendor quotes.,purchase,purchase-1,validation
+Our office would like to automate raise a procurement request with vendor quotes and notify applicants.,purchase,purchase-1,validation
+Design an application form and routing for raise a procurement request with vendor quotes.,purchase,purchase-1,validation
+Create a workflow for approve spending for lab materials.,purchase,purchase-2,validation
+I'd like FlowPilot to handle approve spending for lab materials and track the outcome.,purchase,purchase-2,validation
+Can we set up approve spending for lab materials? Include an intake and a decision step.,purchase,purchase-2,validation
+Please design the process our team needs for approve spending for lab materials.,purchase,purchase-2,validation
+Need a flow that deals with approve spending for lab materials.,purchase,purchase-2,validation
+Our office would like to automate approve spending for lab materials and notify applicants.,purchase,purchase-2,validation
+Design an application form and routing for approve spending for lab materials.,purchase,purchase-2,validation
+Create a workflow for join a student club.,club,club-0,validation
+I'd like FlowPilot to handle join a student club and track the outcome.,club,club-0,validation
+Can we set up join a student club? Include an intake and a decision step.,club,club-0,validation
+Please design the process our team needs for join a student club.,club,club-0,validation
+Need a flow that deals with join a student club.,club,club-0,validation
+Our office would like to automate join a student club and notify applicants.,club,club-0,validation
+Design an application form and routing for join a student club.,club,club-0,validation
+Create a workflow for apply to join a campus robotics club.,club,club-2,validation
+I'd like FlowPilot to handle apply to join a campus robotics club and track the outcome.,club,club-2,validation
+Can we set up apply to join a campus robotics club? Include an intake and a decision step.,club,club-2,validation
+Please design the process our team needs for apply to join a campus robotics club.,club,club-2,validation
+Need a flow that deals with apply to join a campus robotics club.,club,club-2,validation
+Our office would like to automate apply to join a campus robotics club and notify applicants.,club,club-2,validation
+Design an application form and routing for apply to join a campus robotics club.,club,club-2,validation
+Create a workflow for select candidates for a student award.,scholarship,scholarship-5,validation
+I'd like FlowPilot to handle select candidates for a student award and track the outcome.,scholarship,scholarship-5,validation
+Can we set up select candidates for a student award? Include an intake and a decision step.,scholarship,scholarship-5,validation
+Please design the process our team needs for select candidates for a student award.,scholarship,scholarship-5,validation
+Need a flow that deals with select candidates for a student award.,scholarship,scholarship-5,validation
+Our office would like to automate select candidates for a student award and notify applicants.,scholarship,scholarship-5,validation
+Design an application form and routing for select candidates for a student award.,scholarship,scholarship-5,validation
+Create a workflow for screen industrial internship candidates.,internship,internship-4,validation
+I'd like FlowPilot to handle screen industrial internship candidates and track the outcome.,internship,internship-4,validation
+Can we set up screen industrial internship candidates? Include an intake and a decision step.,internship,internship-4,validation
+Please design the process our team needs for screen industrial internship candidates.,internship,internship-4,validation
+Need a flow that deals with screen industrial internship candidates.,internship,internship-4,validation
+Our office would like to automate screen industrial internship candidates and notify applicants.,internship,internship-4,validation
+Design an application form and routing for screen industrial internship candidates.,internship,internship-4,validation
+Create a workflow for approve audio equipment loans.,equipment,equipment-6,validation
+I'd like FlowPilot to handle approve audio equipment loans and track the outcome.,equipment,equipment-6,validation
+Can we set up approve audio equipment loans? Include an intake and a decision step.,equipment,equipment-6,validation
+Please design the process our team needs for approve audio equipment loans.,equipment,equipment-6,validation
+Need a flow that deals with approve audio equipment loans.,equipment,equipment-6,validation
+Our office would like to automate approve audio equipment loans and notify applicants.,equipment,equipment-6,validation
+Design an application form and routing for approve audio equipment loans.,equipment,equipment-6,validation
+Create a workflow for request a review of an administrative complaint.,grievance,grievance-3,validation
+I'd like FlowPilot to handle request a review of an administrative complaint and track the outcome.,grievance,grievance-3,validation
+Can we set up request a review of an administrative complaint? Include an intake and a decision step.,grievance,grievance-3,validation
+Please design the process our team needs for request a review of an administrative complaint.,grievance,grievance-3,validation
+Need a flow that deals with request a review of an administrative complaint.,grievance,grievance-3,validation
+Our office would like to automate request a review of an administrative complaint and notify applicants.,grievance,grievance-3,validation
+Design an application form and routing for request a review of an administrative complaint.,grievance,grievance-3,validation
+Create a workflow for check the authenticity of a transcript.,document,document-2,validation
+I'd like FlowPilot to handle check the authenticity of a transcript and track the outcome.,document,document-2,validation
+Can we set up check the authenticity of a transcript? Include an intake and a decision step.,document,document-2,validation
+Please design the process our team needs for check the authenticity of a transcript.,document,document-2,validation
+Need a flow that deals with check the authenticity of a transcript.,document,document-2,validation
+Our office would like to automate check the authenticity of a transcript and notify applicants.,document,document-2,validation
+Design an application form and routing for check the authenticity of a transcript.,document,document-2,validation
+Create a workflow for record a standard yes or no decision.,general,general-4,validation
+I'd like FlowPilot to handle record a standard yes or no decision and track the outcome.,general,general-4,validation
+Can we set up record a standard yes or no decision? Include an intake and a decision step.,general,general-4,validation
+Please design the process our team needs for record a standard yes or no decision.,general,general-4,validation
+Need a flow that deals with record a standard yes or no decision.,general,general-4,validation
+Our office would like to automate record a standard yes or no decision and notify applicants.,general,general-4,validation
+Design an application form and routing for record a standard yes or no decision.,general,general-4,validation
+Create a workflow for custom approval for publishing announcements.,custom,custom-2,validation
+I'd like FlowPilot to handle custom approval for publishing announcements and track the outcome.,custom,custom-2,validation
+Can we set up custom approval for publishing announcements? Include an intake and a decision step.,custom,custom-2,validation
+Please design the process our team needs for custom approval for publishing announcements.,custom,custom-2,validation
+Need a flow that deals with custom approval for publishing announcements.,custom,custom-2,validation
+Our office would like to automate custom approval for publishing announcements and notify applicants.,custom,custom-2,validation
+Design an application form and routing for custom approval for publishing announcements.,custom,custom-2,validation
+Create a workflow for student leave after surgery.,leave,leave-0,test
+I'd like FlowPilot to handle student leave after surgery and track the outcome.,leave,leave-0,test
+Can we set up student leave after surgery? Include an intake and a decision step.,leave,leave-0,test
+Please design the process our team needs for student leave after surgery.,leave,leave-0,test
+Need a flow that deals with student leave after surgery.,leave,leave-0,test
+Our office would like to automate student leave after surgery and notify applicants.,leave,leave-0,test
+Design an application form and routing for student leave after surgery.,leave,leave-0,test
+Create a workflow for admission applications with previous marks.,admission,admission-2,test
+I'd like FlowPilot to handle admission applications with previous marks and track the outcome.,admission,admission-2,test
+Can we set up admission applications with previous marks? Include an intake and a decision step.,admission,admission-2,test
+Please design the process our team needs for admission applications with previous marks.,admission,admission-2,test
+Need a flow that deals with admission applications with previous marks.,admission,admission-2,test
+Our office would like to automate admission applications with previous marks and notify applicants.,admission,admission-2,test
+Design an application form and routing for admission applications with previous marks.,admission,admission-2,test
+Create a workflow for check availability for a student competition.,event,event-7,test
+I'd like FlowPilot to handle check availability for a student competition and track the outcome.,event,event-7,test
+Can we set up check availability for a student competition? Include an intake and a decision step.,event,event-7,test
+Please design the process our team needs for check availability for a student competition.,event,event-7,test
+Need a flow that deals with check availability for a student competition.,event,event-7,test
+Our office would like to automate check availability for a student competition and notify applicants.,event,event-7,test
+Design an application form and routing for check availability for a student competition.,event,event-7,test
+Create a workflow for acquire supplies through a budget approval process.,purchase,purchase-7,test
+I'd like FlowPilot to handle acquire supplies through a budget approval process and track the outcome.,purchase,purchase-7,test
+Can we set up acquire supplies through a budget approval process? Include an intake and a decision step.,purchase,purchase-7,test
+Please design the process our team needs for acquire supplies through a budget approval process.,purchase,purchase-7,test
+Need a flow that deals with acquire supplies through a budget approval process.,purchase,purchase-7,test
+Our office would like to automate acquire supplies through a budget approval process and notify applicants.,purchase,purchase-7,test
+Design an application form and routing for acquire supplies through a budget approval process.,purchase,purchase-7,test
+Create a workflow for membership intake for the debate society.,club,club-1,test
+I'd like FlowPilot to handle membership intake for the debate society and track the outcome.,club,club-1,test
+Can we set up membership intake for the debate society? Include an intake and a decision step.,club,club-1,test
+Please design the process our team needs for membership intake for the debate society.,club,club-1,test
+Need a flow that deals with membership intake for the debate society.,club,club-1,test
+Our office would like to automate membership intake for the debate society and notify applicants.,club,club-1,test
+Design an application form and routing for membership intake for the debate society.,club,club-1,test
+Create a workflow for process academic bursary applications.,scholarship,scholarship-4,test
+I'd like FlowPilot to handle process academic bursary applications and track the outcome.,scholarship,scholarship-4,test
+Can we set up process academic bursary applications? Include an intake and a decision step.,scholarship,scholarship-4,test
+Please design the process our team needs for process academic bursary applications.,scholarship,scholarship-4,test
+Need a flow that deals with process academic bursary applications.,scholarship,scholarship-4,test
+Our office would like to automate process academic bursary applications and notify applicants.,scholarship,scholarship-4,test
+Design an application form and routing for process academic bursary applications.,scholarship,scholarship-4,test
+Create a workflow for request tuition assistance and submit documents.,scholarship,scholarship-7,test
+I'd like FlowPilot to handle request tuition assistance and submit documents and track the outcome.,scholarship,scholarship-7,test
+Can we set up request tuition assistance and submit documents? Include an intake and a decision step.,scholarship,scholarship-7,test
+Please design the process our team needs for request tuition assistance and submit documents.,scholarship,scholarship-7,test
+Need a flow that deals with request tuition assistance and submit documents.,scholarship,scholarship-7,test
+Our office would like to automate request tuition assistance and submit documents and notify applicants.,scholarship,scholarship-7,test
+Design an application form and routing for request tuition assistance and submit documents.,scholarship,scholarship-7,test
+Create a workflow for apply for a summer internship.,internship,internship-0,test
+I'd like FlowPilot to handle apply for a summer internship and track the outcome.,internship,internship-0,test
+Can we set up apply for a summer internship? Include an intake and a decision step.,internship,internship-0,test
+Please design the process our team needs for apply for a summer internship.,internship,internship-0,test
+Need a flow that deals with apply for a summer internship.,internship,internship-0,test
+Our office would like to automate apply for a summer internship and notify applicants.,internship,internship-0,test
+Design an application form and routing for apply for a summer internship.,internship,internship-0,test
+Create a workflow for shortlist applicants for a training placement.,internship,internship-7,test
+I'd like FlowPilot to handle shortlist applicants for a training placement and track the outcome.,internship,internship-7,test
+Can we set up shortlist applicants for a training placement? Include an intake and a decision step.,internship,internship-7,test
+Please design the process our team needs for shortlist applicants for a training placement.,internship,internship-7,test
+Need a flow that deals with shortlist applicants for a training placement.,internship,internship-7,test
+Our office would like to automate shortlist applicants for a training placement and notify applicants.,internship,internship-7,test
+Design an application form and routing for shortlist applicants for a training placement.,internship,internship-7,test
+Create a workflow for request use of shared equipment.,equipment,equipment-5,test
+I'd like FlowPilot to handle request use of shared equipment and track the outcome.,equipment,equipment-5,test
+Can we set up request use of shared equipment? Include an intake and a decision step.,equipment,equipment-5,test
+Please design the process our team needs for request use of shared equipment.,equipment,equipment-5,test
+Need a flow that deals with request use of shared equipment.,equipment,equipment-5,test
+Our office would like to automate request use of shared equipment and notify applicants.,equipment,equipment-5,test
+Design an application form and routing for request use of shared equipment.,equipment,equipment-5,test
+Create a workflow for escalate unresolved student concerns.,grievance,grievance-6,test
+I'd like FlowPilot to handle escalate unresolved student concerns and track the outcome.,grievance,grievance-6,test
+Can we set up escalate unresolved student concerns? Include an intake and a decision step.,grievance,grievance-6,test
+Please design the process our team needs for escalate unresolved student concerns.,grievance,grievance-6,test
+Need a flow that deals with escalate unresolved student concerns.,grievance,grievance-6,test
+Our office would like to automate escalate unresolved student concerns and notify applicants.,grievance,grievance-6,test
+Design an application form and routing for escalate unresolved student concerns.,grievance,grievance-6,test
+Create a workflow for validate uploaded identity documents.,document,document-1,test
+I'd like FlowPilot to handle validate uploaded identity documents and track the outcome.,document,document-1,test
+Can we set up validate uploaded identity documents? Include an intake and a decision step.,document,document-1,test
+Please design the process our team needs for validate uploaded identity documents.,document,document-1,test
+Need a flow that deals with validate uploaded identity documents.,document,document-1,test
+Our office would like to automate validate uploaded identity documents and notify applicants.,document,document-1,test
+Design an application form and routing for validate uploaded identity documents.,document,document-1,test
+Create a workflow for submit paperwork for verification.,document,document-3,test
+I'd like FlowPilot to handle submit paperwork for verification and track the outcome.,document,document-3,test
+Can we set up submit paperwork for verification? Include an intake and a decision step.,document,document-3,test
+Please design the process our team needs for submit paperwork for verification.,document,document-3,test
+Need a flow that deals with submit paperwork for verification.,document,document-3,test
+Our office would like to automate submit paperwork for verification and notify applicants.,document,document-3,test
+Design an application form and routing for submit paperwork for verification.,document,document-3,test
+Create a workflow for generic manager sign-off.,general,general-0,test
+I'd like FlowPilot to handle generic manager sign-off and track the outcome.,general,general-0,test
+Can we set up generic manager sign-off? Include an intake and a decision step.,general,general-0,test
+Please design the process our team needs for generic manager sign-off.,general,general-0,test
+Need a flow that deals with generic manager sign-off.,general,general-0,test
+Our office would like to automate generic manager sign-off and notify applicants.,general,general-0,test
+Design an application form and routing for generic manager sign-off.,general,general-0,test
+Create a workflow for collect a basic submission and approve it.,general,general-7,test
+I'd like FlowPilot to handle collect a basic submission and approve it and track the outcome.,general,general-7,test
+Can we set up collect a basic submission and approve it? Include an intake and a decision step.,general,general-7,test
+Please design the process our team needs for collect a basic submission and approve it.,general,general-7,test
+Need a flow that deals with collect a basic submission and approve it.,general,general-7,test
+Our office would like to automate collect a basic submission and approve it and notify applicants.,general,general-7,test
+Design an application form and routing for collect a basic submission and approve it.,general,general-7,test
+Create a workflow for bespoke workflow for onboarding mentors.,custom,custom-1,test
+I'd like FlowPilot to handle bespoke workflow for onboarding mentors and track the outcome.,custom,custom-1,test
+Can we set up bespoke workflow for onboarding mentors? Include an intake and a decision step.,custom,custom-1,test
+Please design the process our team needs for bespoke workflow for onboarding mentors.,custom,custom-1,test
+Need a flow that deals with bespoke workflow for onboarding mentors.,custom,custom-1,test
+Our office would like to automate bespoke workflow for onboarding mentors and notify applicants.,custom,custom-1,test
+Design an application form and routing for bespoke workflow for onboarding mentors.,custom,custom-1,test
+Create a workflow for design an intake for a neighborhood cleanup initiative.,custom,custom-3,test
+I'd like FlowPilot to handle design an intake for a neighborhood cleanup initiative and track the outcome.,custom,custom-3,test
+Can we set up design an intake for a neighborhood cleanup initiative? Include an intake and a decision step.,custom,custom-3,test
+Please design the process our team needs for design an intake for a neighborhood cleanup initiative.,custom,custom-3,test
+Need a flow that deals with design an intake for a neighborhood cleanup initiative.,custom,custom-3,test
+Our office would like to automate design an intake for a neighborhood cleanup initiative and notify applicants.,custom,custom-3,test
+Design an application form and routing for design an intake for a neighborhood cleanup initiative.,custom,custom-3,test

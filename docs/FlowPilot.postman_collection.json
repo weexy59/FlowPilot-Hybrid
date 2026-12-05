@@ -1,0 +1,260 @@
+{
+  "info": {
+    "name": "FlowPilot local demo",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:5001/api"
+    },
+    {
+      "key": "demoPassword",
+      "value": "FlowPilot-demo-2026"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/health",
+        "header": []
+      }
+    },
+    {
+      "name": "Sign in as admin",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/auth/login",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"admin@flowpilot.test\",\n  \"password\": \"{{demoPassword}}\"\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.expect(pm.response.code).to.be.below(300);",
+              "const result = pm.response.json();",
+              "pm.collectionVariables.set('adminToken', result.token);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sign in as student",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/auth/login",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"student@flowpilot.test\",\n  \"password\": \"{{demoPassword}}\"\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.expect(pm.response.code).to.be.below(300);",
+              "const result = pm.response.json();",
+              "pm.collectionVariables.set('studentToken', result.token);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sign in as faculty",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/auth/login",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"faculty@flowpilot.test\",\n  \"password\": \"{{demoPassword}}\"\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.expect(pm.response.code).to.be.below(300);",
+              "const result = pm.response.json();",
+              "pm.collectionVariables.set('facultyToken', result.token);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Find published purchase workflow",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/workflows?q=Purchase",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{studentToken}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.expect(pm.response.code).to.be.below(300);",
+              "const result = pm.response.json();",
+              "const workflow = result.items.find(item => item.name === 'Purchase Request and Approval');",
+              "pm.collectionVariables.set('workflowId', workflow.id);",
+              "pm.collectionVariables.set('versionId', workflow.version_id);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Submit purchase application",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/forms/submit",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{studentToken}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"workflow_id\": \"{{workflowId}}\",\n  \"version_id\": \"{{versionId}}\",\n  \"answers\": {\n    \"item\": \"Workshop supplies\",\n    \"cost\": 25,\n    \"reason\": \"Replenish equipment for a class.\"\n  }\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.expect(pm.response.code).to.be.below(300);",
+              "const result = pm.response.json();",
+              "pm.collectionVariables.set('applicationId', result.application.id);",
+              "pm.collectionVariables.set('executionId', result.application.execution_id);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Find assigned faculty approval",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/approvals/pending?per_page=100",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{facultyToken}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.expect(pm.response.code).to.be.below(300);",
+              "const result = pm.response.json();",
+              "const approval = result.items.find(item => item.application_id === pm.collectionVariables.get('applicationId'));",
+              "pm.collectionVariables.set('approvalId', approval.id);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Approve application",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/approvals/{{approvalId}}/approve",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{facultyToken}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"remarks\": \"Approved for the workshop.\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Read completed execution",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/executions/{{executionId}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{adminToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Read execution logs",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/executions/{{executionId}}/logs?per_page=100",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{adminToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Read requester notifications",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/notifications",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{studentToken}}"
+          }
+        ]
+      }
+    }
+  ]
+}

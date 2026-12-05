@@ -1,0 +1,1801 @@
+category,urgency,days_until,duration,documents,completeness,flags,hour,amount_ratio,capacity_pressure,eligibility_risk,duplicates,deadline_days,label,split
+Events,3,1,,2,80,0,5,0,0.41866739831176214,1,0,,CRITICAL,train
+Events,1,2,1,1,100,1,0,0,0.998216591986067,0,0,10,HIGH,train
+Leave,0,-1,4,2,100,0,19,0,0,0,0,0,HIGH,train
+Purchasing,1,32,2,2,100,1,16,1.1113220852884271,0,0,0,,MEDIUM,train
+Grievance Submission,2,13,3,1,100,0,15,0,0,1,0,,HIGH,train
+Leave,2,2,,1,100,0,1,0,0,1,0,26,HIGH,train
+Student Registration and Admission,0,2,,2,100,0,17,0,0,0,0,15,MEDIUM,train
+Equipment Request,2,0,21,2,100,0,3,0,0,0,0,,CRITICAL,train
+Equipment Request,0,-2,,2,80,1,20,0,0,0,0,15,MEDIUM,train
+Purchasing,1,4,27,1,100,0,9,0.5472498752186026,0,0,0,,HIGH,train
+Equipment Request,0,20,,2,100,1,13,0,0,0,0,,LOW,train
+Scholarship Application,2,,28,1,100,0,11,0,0,1,0,,MEDIUM,train
+General,1,33,1,0,100,0,11,0,0,0,0,,MEDIUM,train
+Equipment Request,1,10,19,1,100,1,20,0,0,0,0,,LOW,train
+Purchasing,2,32,34,0,100,0,9,0.29715258146617374,0,0,0,,MEDIUM,train
+Scholarship Application,0,45,9,2,80,0,12,0,0,0,0,,LOW,train
+Equipment Request,2,0,3,1,100,0,8,0,0,0,0,,CRITICAL,train
+General,2,5,3,0,100,2,14,0,0,0,0,18,MEDIUM,train
+Purchasing,1,44,21,1,80,1,15,0.5987135066979263,0,0,0,,MEDIUM,train
+Events,1,3,,1,100,0,2,0,0.6378321715558827,0,0,8,MEDIUM,train
+Internship Application,1,13,,2,80,0,0,0,0,0,0,17,LOW,train
+Documents,1,3,17,2,100,0,15,0,0,0,0,,HIGH,train
+Documents,0,40,,1,100,2,0,0,0,0,0,17,LOW,train
+Membership,1,5,,1,80,0,4,0,0,0,0,,MEDIUM,train
+Student Registration and Admission,2,12,28,1,100,0,18,0,0,1,0,,HIGH,train
+Grievance Submission,0,,28,2,100,0,17,0,0,0,1,,MEDIUM,train
+Student Registration and Admission,0,5,,1,100,0,3,0,0,0,0,20,LOW,train
+Documents,0,3,24,0,100,2,21,0,0,0,0,22,MEDIUM,train
+Scholarship Application,0,48,4,1,80,0,3,0,0,0,0,,LOW,train
+Grievance Submission,2,-2,32,0,100,0,14,0,0,0,0,,CRITICAL,train
+Equipment Request,0,5,4,2,100,0,9,0,0,1,0,,LOW,train
+Documents,0,10,2,1,80,0,21,0,0,0,0,,LOW,train
+Documents,0,23,,1,65,0,4,0,0,0,0,,LOW,train
+Membership,1,23,3,0,100,1,4,0,0,0,1,,LOW,train
+Internship Application,0,0,22,2,65,1,16,0,0,1,0,,MEDIUM,train
+Documents,1,1,,2,100,0,12,0,0,0,0,,HIGH,train
+Membership,1,4,30,1,100,0,19,0,0,0,1,,MEDIUM,train
+Events,3,5,28,1,100,0,8,0,0.12843428394389145,0,1,26,CRITICAL,train
+Events,0,4,25,0,100,1,12,0,0.9244131486857166,0,0,,LOW,train
+General,2,48,,2,100,1,6,0,0,0,0,30,MEDIUM,train
+Leave,1,2,15,2,100,0,15,0,0,0,0,,CRITICAL,train
+Documents,1,36,,2,65,0,1,0,0,0,0,,LOW,train
+General,0,34,,2,80,2,20,0,0,0,0,,LOW,train
+Student Registration and Admission,2,3,,0,100,1,18,0,0,0,1,,HIGH,train
+Leave,2,4,14,1,100,0,11,0,0,0,0,,HIGH,train
+Internship Application,2,27,18,2,100,0,14,0,0,0,0,,CRITICAL,train
+Purchasing,0,33,15,1,65,0,19,1.002504182340263,0,0,0,,MEDIUM,train
+Membership,0,11,,1,100,0,15,0,0,0,0,,LOW,train
+General,1,17,11,2,100,0,1,0,0,1,0,18,MEDIUM,train
+Leave,0,50,,0,80,0,6,0,0,0,0,9,LOW,train
+Documents,0,49,7,2,80,2,10,0,0,1,0,22,LOW,train
+Equipment Request,0,-1,22,2,100,0,9,0,0,0,0,4,HIGH,train
+Scholarship Application,0,49,12,2,80,0,12,0,0,0,0,19,LOW,train
+Scholarship Application,2,2,3,0,100,0,13,0,0,0,0,,CRITICAL,train
+Purchasing,2,-1,,0,100,0,7,1.2888115139252563,0,1,0,,CRITICAL,train
+General,2,3,29,0,100,0,17,0,0,0,1,,CRITICAL,train
+Leave,1,37,35,1,100,0,16,0,0,1,0,,MEDIUM,train
+Student Registration and Admission,0,6,,1,65,0,17,0,0,1,0,23,LOW,train
+Internship Application,1,16,4,1,100,1,3,0,0,1,0,17,MEDIUM,train
+Membership,1,4,,2,100,0,17,0,0,0,0,,HIGH,train
+Internship Application,0,1,,1,100,0,23,0,0,1,0,5,MEDIUM,train
+Equipment Request,1,8,2,2,80,0,15,0,0,0,0,,MEDIUM,train
+Purchasing,0,5,4,0,100,0,11,0.4210997153276616,0,0,0,,MEDIUM,train
+Internship Application,0,24,,0,100,0,19,0,0,0,0,2,LOW,train
+Purchasing,1,3,,0,100,1,7,0.9244557553302533,0,0,1,5,HIGH,train
+General,1,-2,,1,100,0,0,0,0,0,0,,HIGH,train
+Events,3,2,3,2,100,0,0,0,0.5050699909717259,0,0,16,CRITICAL,train
+Events,1,49,,0,100,0,13,0,0.17427977374725456,1,0,,MEDIUM,train
+Internship Application,1,9,5,0,100,0,1,0,0,0,0,18,LOW,train
+Scholarship Application,1,3,30,1,100,0,15,0,0,0,0,,HIGH,train
+Purchasing,0,27,1,0,80,0,22,2.05262099070492,0,0,0,9,LOW,train
+Student Registration and Admission,2,5,1,1,100,1,4,0,0,0,0,19,HIGH,train
+General,0,4,7,2,100,0,16,0,0,0,0,,MEDIUM,train
+Leave,0,0,17,1,100,0,2,0,0,0,0,,HIGH,train
+Leave,2,5,1,0,100,0,22,0,0,1,0,,CRITICAL,train
+General,1,33,19,1,100,1,16,0,0,1,0,,MEDIUM,train
+Purchasing,0,5,,1,65,0,13,0.3911894177974291,0,0,0,,MEDIUM,train
+Equipment Request,0,37,29,1,100,1,1,0,0,1,0,,LOW,train
+Events,3,29,32,2,100,1,9,0,0.004901865701929964,0,0,30,HIGH,train
+Membership,0,,,2,80,0,22,0,0,0,0,,LOW,train
+Documents,2,4,4,0,100,0,12,0,0,0,0,13,MEDIUM,train
+Internship Application,0,5,30,2,65,0,12,0,0,0,0,12,LOW,train
+Events,2,-2,2,1,100,0,16,0,0.574018312238996,0,0,,CRITICAL,train
+Grievance Submission,2,17,,1,100,0,5,0,0,1,0,,MEDIUM,train
+Equipment Request,0,0,6,0,100,0,2,0,0,0,0,26,MEDIUM,train
+Purchasing,0,32,,2,100,0,20,1.3664740890743399,0,0,0,,LOW,train
+Purchasing,1,33,5,1,100,1,11,1.589233510903036,0,0,1,,MEDIUM,train
+Scholarship Application,0,27,,0,100,0,10,0,0,0,0,,LOW,train
+Internship Application,0,4,11,2,100,1,9,0,0,0,1,,MEDIUM,train
+Leave,3,26,,0,100,1,6,0,0,0,0,,HIGH,train
+Student Registration and Admission,1,48,,0,65,2,8,0,0,0,0,24,LOW,train
+Student Registration and Admission,0,2,,2,80,1,4,0,0,0,0,,MEDIUM,train
+Leave,3,10,,2,100,0,6,0,0,0,0,,MEDIUM,train
+Student Registration and Admission,2,4,21,2,100,0,17,0,0,0,0,,HIGH,train
+Grievance Submission,2,47,3,2,100,0,1,0,0,0,0,,MEDIUM,train
+Grievance Submission,1,10,,2,100,0,21,0,0,0,1,,LOW,train
+Events,3,34,4,1,65,0,18,0,0.958039505852854,0,0,,CRITICAL,train
+Events,1,3,2,2,100,0,10,0,0.555331264007417,0,0,,HIGH,train
+Equipment Request,1,3,2,2,100,0,19,0,0,0,0,,HIGH,train
+Equipment Request,2,42,7,2,65,0,22,0,0,0,0,25,HIGH,train
+General,0,0,4,0,80,0,5,0,0,0,0,,MEDIUM,train
+Student Registration and Admission,0,40,20,0,100,0,0,0,0,1,0,,LOW,train
+Purchasing,2,48,2,1,100,0,7,0.5429544029780222,0,0,0,,HIGH,train
+Internship Application,0,24,,0,100,2,7,0,0,1,1,1,LOW,train
+Documents,0,19,,1,80,0,12,0,0,0,0,,LOW,train
+Scholarship Application,0,2,30,0,100,0,13,0,0,0,0,,MEDIUM,train
+Scholarship Application,3,2,4,2,100,0,1,0,0,0,1,6,CRITICAL,train
+Leave,1,,19,1,100,0,10,0,0,1,0,,MEDIUM,train
+Events,1,2,,0,100,0,7,0,0.8165168862443668,0,0,29,MEDIUM,train
+Events,1,25,25,1,80,0,19,0,0.5406865913043365,0,0,,MEDIUM,train
+Documents,0,35,5,2,100,0,23,0,0,0,0,20,LOW,train
+Student Registration and Admission,1,3,,0,80,0,17,0,0,0,0,,MEDIUM,train
+Events,2,38,18,1,100,0,20,0,0.7074193706926722,0,0,26,HIGH,train
+Equipment Request,0,0,,2,80,0,14,0,0,0,0,,MEDIUM,train
+Leave,2,2,12,0,100,0,21,0,0,1,0,,CRITICAL,train
+Leave,0,20,4,0,100,1,0,0,0,0,0,,LOW,train
+Scholarship Application,1,-2,3,0,65,0,12,0,0,0,0,,HIGH,train
+Events,3,20,3,0,80,1,23,0,0.34420424463099697,1,0,,HIGH,train
+Equipment Request,0,1,,1,100,0,11,0,0,0,0,3,MEDIUM,train
+Scholarship Application,0,5,,2,100,0,18,0,0,0,0,3,MEDIUM,train
+Internship Application,0,2,,0,80,0,1,0,0,0,0,28,MEDIUM,train
+Student Registration and Admission,0,5,,2,100,0,10,0,0,0,0,1,LOW,train
+Grievance Submission,0,33,35,0,100,1,11,0,0,0,0,27,LOW,train
+Scholarship Application,0,,1,2,100,1,2,0,0,0,0,,LOW,train
+Events,1,4,7,0,100,0,20,0,0.08664153170450639,0,0,,HIGH,train
+Student Registration and Admission,0,-2,1,1,100,0,18,0,0,0,0,,HIGH,train
+Leave,0,1,11,2,80,0,20,0,0,0,0,,MEDIUM,train
+Scholarship Application,2,0,3,2,100,0,11,0,0,0,0,,CRITICAL,train
+Equipment Request,3,0,4,2,100,0,0,0,0,0,0,,CRITICAL,train
+Grievance Submission,1,26,,2,100,1,14,0,0,0,0,,LOW,train
+Events,0,1,26,1,100,0,14,0,0.02260444180348553,0,0,,HIGH,train
+Membership,0,-1,1,0,80,2,3,0,0,0,0,,LOW,train
+Events,0,49,,0,100,0,7,0,0.405932727151034,0,0,,LOW,train
+Student Registration and Admission,1,20,4,1,100,2,14,0,0,0,0,,LOW,train
+Grievance Submission,0,6,33,0,80,0,23,0,0,0,1,16,MEDIUM,train
+Equipment Request,0,-2,5,1,100,0,10,0,0,1,1,17,MEDIUM,train
+Scholarship Application,0,-1,2,0,80,0,4,0,0,0,0,2,HIGH,train
+Grievance Submission,1,1,4,1,65,0,12,0,0,0,0,,MEDIUM,train
+Purchasing,0,18,3,2,65,2,17,0.4218705336023951,0,1,0,18,LOW,train
+Events,3,-1,4,0,80,0,22,0,0.36099614962074067,0,1,2,CRITICAL,train
+General,0,,31,1,100,0,12,0,0,0,0,25,LOW,train
+Events,0,27,,0,100,0,17,0,0.7288973087134138,1,0,,LOW,train
+Student Registration and Admission,0,-1,23,1,100,0,15,0,0,0,0,10,HIGH,train
+Leave,1,0,21,0,100,0,5,0,0,0,0,,HIGH,train
+General,1,50,,0,65,0,13,0,0,0,0,,LOW,train
+Scholarship Application,2,22,16,1,80,0,9,0,0,0,0,8,MEDIUM,train
+Events,1,27,,1,100,1,22,0,0.0847010972665434,0,0,,MEDIUM,train
+Leave,1,,33,0,100,0,10,0,0,0,0,,MEDIUM,train
+Events,1,3,21,1,100,0,18,0,0.6458229149350645,1,0,,HIGH,train
+Purchasing,3,31,1,1,100,0,3,0.16546708563020557,0,0,0,,HIGH,train
+General,0,42,2,1,100,0,16,0,0,0,0,10,LOW,train
+Purchasing,1,,28,0,100,0,11,1.0168026927072307,0,1,0,28,MEDIUM,train
+Leave,0,38,13,1,100,0,10,0,0,0,0,,LOW,train
+Leave,0,,4,1,80,0,8,0,0,0,1,,LOW,train
+Student Registration and Admission,0,8,22,0,100,0,2,0,0,1,0,20,LOW,train
+Leave,1,31,,2,100,0,8,0,0,0,0,,LOW,train
+Internship Application,0,3,,1,100,0,2,0,0,0,0,,MEDIUM,train
+Equipment Request,0,2,2,0,100,0,0,0,0,0,0,7,MEDIUM,train
+Membership,0,,,0,80,0,3,0,0,0,0,,LOW,train
+Equipment Request,3,38,16,1,100,0,10,0,0,1,1,,CRITICAL,train
+Internship Application,2,15,1,1,100,1,20,0,0,0,0,,MEDIUM,train
+General,1,4,1,1,100,0,0,0,0,0,0,3,MEDIUM,train
+Membership,0,5,3,2,80,0,7,0,0,1,0,22,MEDIUM,train
+Internship Application,1,3,5,0,100,2,21,0,0,0,0,3,HIGH,train
+Grievance Submission,1,39,23,0,100,0,15,0,0,0,0,,MEDIUM,train
+Scholarship Application,1,38,24,1,100,0,15,0,0,0,0,,MEDIUM,train
+Scholarship Application,1,3,16,1,80,0,10,0,0,0,0,,HIGH,train
+Purchasing,0,29,,2,80,1,20,0.3406913357591145,0,0,0,25,LOW,train
+General,0,27,,1,100,0,2,0,0,0,0,,LOW,train
+Events,3,0,,0,100,0,23,0,0.5205010032369062,1,0,18,CRITICAL,train
+General,2,33,,0,100,0,5,0,0,0,0,,MEDIUM,train
+Internship Application,1,42,31,0,100,1,18,0,0,0,0,6,MEDIUM,train
+Grievance Submission,1,4,2,2,65,0,11,0,0,0,0,,HIGH,train
+Leave,0,40,,2,100,0,13,0,0,0,0,,LOW,train
+Grievance Submission,2,,,0,100,0,12,0,0,0,0,,MEDIUM,train
+Internship Application,1,34,7,2,100,0,2,0,0,0,0,6,MEDIUM,train
+Student Registration and Admission,2,5,1,2,100,1,21,0,0,0,1,,HIGH,train
+Student Registration and Admission,1,48,2,2,100,0,6,0,0,0,0,,LOW,train
+General,1,23,3,1,100,0,17,0,0,0,0,,MEDIUM,train
+Events,0,42,6,0,100,2,22,0,0.9760721748951505,1,0,,LOW,train
+Student Registration and Admission,2,5,4,0,80,0,21,0,0,0,0,,MEDIUM,train
+Documents,2,1,4,1,65,2,19,0,0,0,0,,CRITICAL,train
+Events,2,3,30,1,100,0,8,0,0.5269880649030049,0,0,,HIGH,train
+Documents,1,5,4,1,100,1,7,0,0,0,0,,MEDIUM,train
+Leave,1,4,33,1,100,0,3,0,0,0,0,14,MEDIUM,train
+Membership,2,46,,2,100,0,19,0,0,1,0,2,MEDIUM,train
+Purchasing,0,14,3,2,65,0,19,1.648879307993589,0,1,0,,MEDIUM,train
+Student Registration and Admission,0,-2,2,2,80,1,14,0,0,0,0,,MEDIUM,train
+Grievance Submission,1,16,,1,80,0,16,0,0,0,0,29,MEDIUM,train
+Documents,0,42,,2,100,0,2,0,0,0,0,,LOW,train
+Documents,2,30,4,1,100,0,11,0,0,1,0,,MEDIUM,train
+Documents,1,6,24,0,100,0,4,0,0,0,0,,MEDIUM,train
+Internship Application,0,-2,3,0,100,1,10,0,0,1,0,,HIGH,train
+Grievance Submission,0,21,4,1,100,1,21,0,0,0,0,,LOW,train
+Equipment Request,0,1,,2,100,0,17,0,0,1,0,,MEDIUM,train
+Membership,1,2,,2,100,0,19,0,0,0,0,26,MEDIUM,train
+Documents,1,-1,10,1,100,0,15,0,0,0,0,27,CRITICAL,train
+Leave,0,5,15,1,100,0,8,0,0,0,0,,MEDIUM,train
+Purchasing,1,47,3,0,100,0,9,0.3462772498775842,0,0,0,,MEDIUM,train
+Purchasing,3,50,1,0,100,1,4,0.7239666684895428,0,0,0,,HIGH,train
+Scholarship Application,0,0,,0,100,0,22,0,0,1,0,,MEDIUM,train
+Events,1,16,,2,100,0,20,0,0.623036923322906,0,0,27,MEDIUM,train
+Leave,0,6,4,0,100,0,15,0,0,1,0,14,MEDIUM,train
+Membership,0,39,,0,100,1,0,0,0,0,0,,LOW,train
+Events,0,,,0,100,2,19,0,0.9619284164562246,0,0,,LOW,train
+Membership,0,36,15,1,80,0,2,0,0,0,0,8,LOW,train
+Equipment Request,1,-2,,2,100,0,20,0,0,1,0,,HIGH,train
+Leave,2,16,1,2,100,0,21,0,0,1,0,,MEDIUM,train
+Purchasing,2,5,18,2,100,1,12,1.3400041999250862,0,0,0,,CRITICAL,train
+Purchasing,1,1,8,0,100,0,11,0.37343986722868144,0,0,0,6,HIGH,train
+Purchasing,2,8,,0,100,0,18,1.0514696492105606,0,0,0,,HIGH,train
+Documents,3,24,,2,100,0,12,0,0,0,0,,HIGH,train
+General,2,0,3,0,65,1,5,0,0,0,0,16,CRITICAL,train
+Leave,2,21,4,1,100,1,15,0,0,0,0,24,MEDIUM,train
+Grievance Submission,0,26,2,2,100,2,23,0,0,0,0,19,LOW,train
+Documents,0,4,4,1,100,0,0,0,0,0,0,,MEDIUM,train
+Grievance Submission,0,,9,1,80,1,11,0,0,1,0,,LOW,train
+Grievance Submission,0,-1,,1,100,0,19,0,0,1,0,,MEDIUM,train
+Purchasing,0,0,,0,100,0,20,0.39330021912060914,0,0,0,,HIGH,train
+Scholarship Application,0,39,4,2,100,0,7,0,0,1,0,,LOW,train
+Events,0,6,,2,100,0,7,0,0.18803209560421497,0,0,,LOW,train
+General,1,27,5,0,100,0,21,0,0,0,0,,MEDIUM,train
+Leave,2,1,,0,100,0,11,0,0,0,0,7,HIGH,train
+General,0,40,3,1,80,1,20,0,0,1,0,,LOW,train
+Internship Application,0,35,,0,80,0,1,0,0,0,0,11,LOW,train
+Student Registration and Admission,2,,11,0,100,0,8,0,0,0,0,,MEDIUM,train
+Student Registration and Admission,0,1,20,1,100,0,2,0,0,0,0,,MEDIUM,train
+Leave,3,18,24,2,100,1,6,0,0,0,0,,HIGH,train
+Purchasing,3,5,2,0,100,0,22,0.5154079586695955,0,0,0,,CRITICAL,train
+Scholarship Application,2,-1,20,1,100,1,3,0,0,0,0,,CRITICAL,train
+Events,2,-2,21,2,100,0,9,0,0.9905093266236658,0,0,,CRITICAL,train
+General,1,,2,0,100,0,10,0,0,0,0,,MEDIUM,train
+Internship Application,0,18,,0,80,1,22,0,0,0,0,,LOW,train
+Membership,2,,33,0,100,1,18,0,0,0,0,,MEDIUM,train
+Events,1,5,9,2,100,2,17,0,0.30394962006401793,0,0,,MEDIUM,train
+Internship Application,1,,7,1,100,1,22,0,0,0,0,,LOW,train
+Purchasing,2,5,,1,100,0,10,1.017804873153128,0,0,0,19,HIGH,train
+General,0,5,17,0,65,0,3,0,0,0,1,,MEDIUM,train
+Membership,1,5,1,0,80,0,0,0,0,0,0,,LOW,train
+Scholarship Application,3,35,4,1,100,0,8,0,0,1,0,,CRITICAL,train
+Scholarship Application,0,8,3,1,80,0,3,0,0,0,0,10,LOW,train
+Equipment Request,1,-2,,0,100,0,8,0,0,0,0,,MEDIUM,train
+Student Registration and Admission,0,1,,1,65,0,7,0,0,1,0,9,MEDIUM,train
+General,3,1,2,2,100,2,4,0,0,0,0,,CRITICAL,train
+Grievance Submission,1,1,,2,80,0,9,0,0,0,0,,HIGH,train
+Events,0,-2,,0,65,0,11,0,0.006499683321451344,0,0,,HIGH,train
+Leave,0,-2,18,0,80,0,14,0,0,0,1,,MEDIUM,train
+Scholarship Application,0,-1,17,2,80,0,5,0,0,0,0,,MEDIUM,train
+Membership,2,38,2,2,100,0,10,0,0,0,0,10,MEDIUM,train
+Events,2,5,,1,100,0,8,0,0.42545470693389253,0,1,,MEDIUM,train
+Equipment Request,1,-1,,0,100,0,19,0,0,0,0,,HIGH,train
+Membership,3,-2,,2,100,2,8,0,0,0,0,,CRITICAL,train
+Membership,0,50,,2,100,0,7,0,0,0,0,12,LOW,train
+Leave,1,,1,0,100,0,7,0,0,0,0,,MEDIUM,train
+Internship Application,0,-2,2,2,100,0,15,0,0,1,0,,MEDIUM,train
+Purchasing,0,4,26,0,100,0,16,0.41608328534211986,0,1,0,,MEDIUM,train
+Events,0,-2,3,2,65,0,20,0,0.4933165752980564,0,0,26,MEDIUM,train
+Internship Application,2,-1,,1,100,0,5,0,0,0,0,,CRITICAL,train
+Membership,0,13,14,0,100,0,2,0,0,0,0,17,LOW,train
+Student Registration and Admission,0,5,,1,65,0,10,0,0,1,0,,LOW,train
+General,1,36,4,1,65,0,22,0,0,1,0,,MEDIUM,train
+Internship Application,3,5,4,2,100,1,18,0,0,0,0,,CRITICAL,train
+Internship Application,0,1,,2,65,0,17,0,0,0,1,,MEDIUM,train
+Internship Application,3,16,,1,100,1,22,0,0,0,0,,HIGH,train
+Documents,1,27,,2,100,0,18,0,0,0,0,18,MEDIUM,train
+Scholarship Application,1,2,,2,100,0,19,0,0,0,0,,HIGH,train
+Events,0,0,,1,100,0,13,0,0.5154065939598802,0,0,18,MEDIUM,train
+Grievance Submission,0,2,,2,80,1,23,0,0,1,0,26,MEDIUM,train
+Scholarship Application,0,48,1,0,100,2,22,0,0,0,0,,LOW,train
+Documents,0,31,,1,100,0,22,0,0,1,1,16,LOW,train
+Equipment Request,2,2,,0,65,0,5,0,0,0,0,1,CRITICAL,train
+Internship Application,0,23,21,2,100,2,14,0,0,0,1,,LOW,train
+Grievance Submission,0,1,,2,100,1,3,0,0,0,0,,MEDIUM,train
+Scholarship Application,3,4,32,0,100,0,3,0,0,0,0,21,CRITICAL,train
+General,3,4,34,2,100,0,6,0,0,0,0,,CRITICAL,train
+Purchasing,0,4,11,0,100,0,5,1.821837193528501,0,0,0,,MEDIUM,train
+Grievance Submission,0,50,6,2,100,1,1,0,0,0,0,8,LOW,train
+Scholarship Application,2,14,1,2,100,0,2,0,0,0,0,,MEDIUM,train
+Leave,0,,,0,100,0,10,0,0,0,1,10,LOW,train
+Equipment Request,1,3,7,1,100,2,5,0,0,1,1,,HIGH,train
+General,3,28,,2,80,1,22,0,0,0,0,,HIGH,train
+Student Registration and Admission,0,0,4,2,80,2,17,0,0,0,0,23,MEDIUM,train
+Scholarship Application,2,42,9,0,100,0,19,0,0,0,0,,MEDIUM,train
+Documents,0,,21,0,100,0,0,0,0,0,0,7,MEDIUM,train
+Events,1,2,,2,100,2,6,0,0.6874763599305795,0,0,,HIGH,train
+Membership,1,2,9,2,80,0,0,0,0,0,0,12,MEDIUM,train
+Equipment Request,2,4,4,2,80,0,18,0,0,0,1,5,HIGH,train
+Student Registration and Admission,1,,3,2,100,2,14,0,0,0,0,23,LOW,train
+Purchasing,2,15,12,1,100,0,12,0.6862225458344567,0,0,0,,HIGH,train
+Scholarship Application,0,0,1,0,100,0,14,0,0,1,0,0,MEDIUM,train
+Student Registration and Admission,3,49,,2,100,0,6,0,0,0,0,,HIGH,train
+Internship Application,0,43,1,0,100,2,2,0,0,0,0,,LOW,train
+Events,1,25,,1,100,2,11,0,0.6377632511569125,1,0,,LOW,train
+Events,0,-2,,1,100,0,19,0,0.6358432086051335,0,0,,HIGH,train
+Scholarship Application,2,40,,1,100,0,5,0,0,0,0,,HIGH,train
+Purchasing,1,6,4,2,80,1,9,0.39656974044695215,0,0,0,19,MEDIUM,train
+Scholarship Application,2,5,21,1,80,0,16,0,0,0,0,,HIGH,train
+Scholarship Application,0,0,6,1,100,0,18,0,0,0,0,,HIGH,train
+Membership,0,21,22,2,100,0,2,0,0,0,0,,LOW,train
+Leave,2,3,21,1,100,0,1,0,0,0,1,12,CRITICAL,train
+Leave,2,3,1,2,80,0,1,0,0,1,0,20,CRITICAL,train
+Equipment Request,1,17,,1,100,0,3,0,0,0,0,,MEDIUM,train
+Membership,2,-2,2,0,100,0,23,0,0,0,0,,CRITICAL,train
+Leave,3,23,17,1,100,0,7,0,0,0,0,27,CRITICAL,train
+Purchasing,1,2,27,0,65,0,23,0.4138576399986571,0,1,0,,CRITICAL,train
+Purchasing,0,5,,2,100,0,3,0.918970670420247,0,0,0,,MEDIUM,train
+Internship Application,0,26,23,0,80,0,2,0,0,0,0,26,LOW,train
+Equipment Request,1,5,12,0,100,0,10,0,0,1,0,,HIGH,train
+Documents,3,-1,1,0,100,1,19,0,0,0,0,,CRITICAL,train
+Membership,0,45,,2,100,0,10,0,0,1,1,,LOW,train
+General,2,,2,1,100,0,18,0,0,0,0,19,HIGH,train
+Equipment Request,2,27,2,2,80,1,10,0,0,0,0,18,MEDIUM,train
+Scholarship Application,2,5,2,2,100,1,13,0,0,0,0,,HIGH,train
+Leave,0,46,,2,100,0,2,0,0,0,0,6,LOW,train
+Events,1,5,3,2,80,0,22,0,0.5283189468207156,0,0,,MEDIUM,train
+Grievance Submission,0,0,4,2,100,1,18,0,0,0,1,,MEDIUM,train
+Internship Application,0,12,,1,100,0,2,0,0,1,0,,LOW,train
+Grievance Submission,2,,4,2,65,0,22,0,0,0,0,19,HIGH,train
+Membership,1,,,0,100,0,21,0,0,0,0,,LOW,train
+Purchasing,2,4,4,0,100,0,22,1.0059402862583853,0,0,0,,CRITICAL,train
+Scholarship Application,0,4,2,0,80,0,3,0,0,0,1,,LOW,train
+Events,1,3,4,0,100,2,11,0,0.6303009696221222,0,0,,HIGH,train
+Equipment Request,1,0,,0,100,0,11,0,0,1,0,,HIGH,train
+Grievance Submission,1,1,19,0,100,0,9,0,0,0,0,10,HIGH,train
+Grievance Submission,1,13,1,0,65,0,9,0,0,0,0,,MEDIUM,train
+Leave,1,26,,1,100,2,0,0,0,0,0,,LOW,train
+Membership,0,5,13,1,100,0,6,0,0,0,1,18,MEDIUM,train
+Purchasing,1,22,,2,100,0,2,1.2929071776690861,0,1,0,,MEDIUM,train
+Equipment Request,0,1,,2,100,0,17,0,0,0,0,,MEDIUM,train
+Events,1,32,,1,80,1,19,0,0.7067596334888712,0,0,15,MEDIUM,train
+Grievance Submission,0,42,8,0,100,0,21,0,0,1,0,,LOW,train
+Purchasing,0,47,,1,100,0,4,1.1154195256371142,0,0,0,30,LOW,train
+Events,2,0,19,1,100,0,1,0,0.0688238177791104,0,0,,CRITICAL,train
+Equipment Request,0,5,33,1,65,0,17,0,0,0,0,8,MEDIUM,train
+Purchasing,0,16,,1,80,2,10,2.138199165447725,0,0,0,,MEDIUM,train
+Membership,0,0,18,0,100,0,9,0,0,0,1,6,MEDIUM,train
+Grievance Submission,0,4,25,2,100,1,10,0,0,0,1,,MEDIUM,train
+Grievance Submission,1,,20,2,80,0,14,0,0,0,1,13,MEDIUM,train
+Events,1,1,2,2,65,0,4,0,0.34716773958086355,1,0,,HIGH,train
+Purchasing,2,4,8,2,100,0,22,0.8405986738344631,0,1,0,21,CRITICAL,train
+Internship Application,1,22,17,1,100,2,13,0,0,0,0,,MEDIUM,train
+Grievance Submission,2,48,2,1,80,0,22,0,0,0,0,12,MEDIUM,train
+Documents,0,1,,2,100,0,21,0,0,0,0,,MEDIUM,train
+Student Registration and Admission,2,21,,2,100,0,12,0,0,0,0,3,MEDIUM,train
+General,0,5,15,2,100,1,1,0,0,0,0,27,LOW,train
+Grievance Submission,0,49,,2,100,0,18,0,0,0,0,,LOW,train
+Documents,0,41,25,1,100,1,13,0,0,0,1,5,LOW,train
+Student Registration and Admission,0,30,,0,80,2,10,0,0,0,0,,LOW,train
+Scholarship Application,1,-1,18,0,100,0,4,0,0,1,1,10,HIGH,train
+Purchasing,1,5,29,0,100,0,13,2.8370962170476433,0,0,1,9,HIGH,train
+Scholarship Application,1,-1,,1,80,0,1,0,0,0,0,0,HIGH,train
+Purchasing,3,39,33,2,80,0,0,0.7351686990753971,0,0,0,,HIGH,train
+Internship Application,0,4,2,0,100,0,21,0,0,1,0,22,MEDIUM,train
+Events,2,-1,3,1,65,0,19,0,0.5771337617428932,0,1,,CRITICAL,train
+Documents,2,7,,2,100,2,0,0,0,0,0,,MEDIUM,train
+Events,3,11,3,1,100,0,20,0,0.2036707826868831,0,0,,HIGH,train
+Equipment Request,3,5,22,0,100,0,0,0,0,1,0,,CRITICAL,train
+Events,0,,,1,100,0,14,0,0.20721021902170422,0,0,6,LOW,train
+Leave,1,19,,0,65,1,10,0,0,0,0,,LOW,train
+Equipment Request,0,0,13,0,100,0,15,0,0,1,0,,HIGH,train
+Equipment Request,2,5,4,1,65,0,7,0,0,0,0,,HIGH,train
+Membership,0,5,,0,100,2,6,0,0,1,0,,LOW,train
+Equipment Request,1,-1,2,0,80,0,5,0,0,0,0,3,HIGH,train
+Grievance Submission,3,29,2,2,80,0,15,0,0,0,0,8,HIGH,train
+Membership,0,16,,2,100,2,4,0,0,0,0,,LOW,train
+Membership,2,15,5,1,65,0,1,0,0,1,1,,MEDIUM,train
+Events,0,-2,,0,100,0,14,0,0.7408654345689655,0,0,28,HIGH,train
+Purchasing,1,,,0,80,0,18,0.5938867398501367,0,0,0,5,MEDIUM,train
+Internship Application,0,-2,3,0,80,0,16,0,0,0,0,,MEDIUM,train
+General,3,4,,0,100,0,21,0,0,0,0,21,CRITICAL,train
+Purchasing,1,-2,27,2,80,0,8,3.5428158910716214,0,1,0,14,CRITICAL,train
+General,1,-1,,0,100,1,14,0,0,1,0,,MEDIUM,train
+Purchasing,0,35,,1,100,0,18,0.7131980935369999,0,1,0,,LOW,train
+Documents,0,3,29,1,100,0,4,0,0,0,0,,MEDIUM,train
+Equipment Request,3,0,25,1,100,0,12,0,0,0,0,7,CRITICAL,train
+Equipment Request,0,,3,0,100,1,3,0,0,0,0,11,LOW,train
+Grievance Submission,2,46,,0,100,2,19,0,0,0,0,,MEDIUM,train
+Grievance Submission,0,,3,2,80,0,18,0,0,0,0,,LOW,train
+Leave,0,1,,1,100,0,2,0,0,1,0,0,HIGH,train
+Leave,2,50,28,2,100,0,17,0,0,0,0,,CRITICAL,train
+Documents,2,1,29,2,80,2,23,0,0,0,0,,HIGH,train
+Membership,0,0,10,1,100,0,6,0,0,0,0,4,MEDIUM,train
+Purchasing,2,49,29,0,100,0,2,1.5818941210918935,0,0,0,,CRITICAL,train
+Documents,0,1,18,2,100,0,7,0,0,0,0,,HIGH,train
+Internship Application,3,18,,2,100,0,17,0,0,0,0,,MEDIUM,train
+Equipment Request,1,-2,,1,100,0,13,0,0,0,0,,HIGH,train
+Documents,2,4,,0,80,0,5,0,0,1,0,,HIGH,train
+Student Registration and Admission,1,12,6,2,100,0,15,0,0,0,0,,MEDIUM,train
+Internship Application,3,8,,1,100,0,20,0,0,0,1,,HIGH,train
+Leave,1,0,21,2,100,0,0,0,0,0,0,25,HIGH,train
+Scholarship Application,1,38,2,0,100,0,23,0,0,0,0,0,MEDIUM,train
+General,0,2,30,0,100,0,8,0,0,0,0,,MEDIUM,train
+Equipment Request,0,33,4,0,100,0,6,0,0,0,0,,LOW,train
+Documents,1,26,1,1,100,0,4,0,0,0,0,,MEDIUM,train
+Events,2,1,12,2,80,0,21,0,0.8123482064034796,1,1,,CRITICAL,train
+Grievance Submission,1,5,35,2,100,0,20,0,0,0,0,,MEDIUM,train
+Equipment Request,0,,,1,100,0,22,0,0,0,0,,LOW,train
+Internship Application,2,46,1,0,100,1,2,0,0,0,0,,MEDIUM,train
+Internship Application,3,21,,2,100,0,0,0,0,1,0,,HIGH,train
+Internship Application,3,0,,2,100,0,10,0,0,1,0,22,CRITICAL,train
+Grievance Submission,0,-2,3,1,100,0,11,0,0,0,0,,MEDIUM,train
+Membership,2,21,,2,100,1,21,0,0,0,0,,MEDIUM,train
+Membership,0,0,1,0,100,0,8,0,0,0,0,10,MEDIUM,train
+Events,0,12,3,1,100,0,2,0,0.6160925457837437,0,0,,LOW,train
+Leave,1,12,,0,65,0,2,0,0,0,1,3,LOW,train
+Events,2,39,,0,100,0,8,0,0.2979464289029863,0,0,6,MEDIUM,train
+Documents,1,49,1,1,100,0,16,0,0,0,0,,LOW,train
+Events,1,-1,7,1,80,0,18,0,0.7799720454523262,0,0,26,HIGH,train
+General,1,44,,0,100,0,18,0,0,0,1,,LOW,train
+Membership,2,-1,2,2,65,0,19,0,0,0,0,,CRITICAL,train
+Internship Application,0,4,25,2,100,1,6,0,0,0,0,,MEDIUM,train
+Events,0,17,,1,100,2,6,0,0.879066548873756,0,0,,LOW,train
+Leave,0,4,35,1,80,0,21,0,0,0,0,10,LOW,train
+Membership,0,2,1,2,100,1,22,0,0,0,0,,LOW,train
+Equipment Request,3,4,15,2,100,0,7,0,0,0,0,,CRITICAL,train
+Leave,2,14,,1,80,0,17,0,0,0,0,,MEDIUM,train
+Student Registration and Admission,1,46,,2,100,0,15,0,0,1,0,15,MEDIUM,train
+Membership,0,14,17,0,80,0,4,0,0,0,0,1,LOW,train
+Scholarship Application,0,38,,0,100,0,21,0,0,0,0,,LOW,train
+Grievance Submission,3,46,,2,100,1,23,0,0,1,0,,HIGH,train
+Events,2,4,3,0,100,0,20,0,0.032055482848396766,0,0,,HIGH,train
+Internship Application,0,-2,,1,100,2,4,0,0,0,0,,HIGH,train
+Scholarship Application,0,0,1,0,100,0,9,0,0,0,0,,MEDIUM,train
+Scholarship Application,0,,31,0,100,0,4,0,0,0,0,,LOW,train
+Purchasing,1,-1,29,2,100,0,17,1.6997324195837946,0,1,0,,CRITICAL,train
+General,1,32,3,0,80,0,19,0,0,0,0,12,MEDIUM,train
+Purchasing,0,42,35,0,80,0,16,0.29826858133733297,0,0,0,,MEDIUM,train
+Equipment Request,2,1,4,1,100,0,23,0,0,0,0,,CRITICAL,train
+Equipment Request,1,2,4,0,65,0,0,0,0,0,0,,MEDIUM,train
+Equipment Request,2,2,1,1,100,2,11,0,0,0,0,28,MEDIUM,train
+Membership,0,0,3,2,100,0,21,0,0,0,0,,MEDIUM,train
+Leave,3,20,5,2,100,0,13,0,0,0,0,,CRITICAL,train
+Purchasing,1,38,22,2,100,0,4,0.3119600644966321,0,0,0,,MEDIUM,train
+Leave,1,23,34,2,80,0,5,0,0,0,0,,MEDIUM,train
+Membership,2,-2,1,1,100,0,21,0,0,0,0,,CRITICAL,train
+Leave,0,17,,2,100,0,12,0,0,0,0,11,LOW,train
+Equipment Request,3,6,,1,100,2,11,0,0,1,0,,HIGH,train
+Grievance Submission,3,4,,2,100,0,18,0,0,0,0,25,HIGH,train
+General,1,0,,1,65,0,9,0,0,0,0,,MEDIUM,train
+Scholarship Application,3,3,2,0,80,2,13,0,0,1,0,,HIGH,train
+Equipment Request,0,43,3,1,100,1,16,0,0,0,0,,LOW,train
+Internship Application,3,10,2,0,80,2,15,0,0,0,0,,HIGH,train
+Leave,1,34,,2,100,0,23,0,0,0,0,11,MEDIUM,train
+General,0,27,10,2,100,0,0,0,0,0,0,,LOW,train
+Equipment Request,0,3,2,0,100,0,13,0,0,0,0,,MEDIUM,train
+Scholarship Application,2,4,2,1,80,0,9,0,0,1,0,,MEDIUM,train
+Events,0,24,,0,80,0,16,0,0.2532592775884823,0,0,,LOW,train
+Internship Application,3,4,,0,100,0,5,0,0,0,0,,HIGH,train
+Documents,0,9,,1,80,0,9,0,0,0,0,17,LOW,train
+Internship Application,1,10,1,1,100,0,16,0,0,1,0,,MEDIUM,train
+Internship Application,2,7,,2,100,0,4,0,0,1,1,23,HIGH,train
+Internship Application,0,-1,3,0,100,0,23,0,0,0,0,,MEDIUM,train
+Scholarship Application,0,13,4,0,100,0,6,0,0,0,1,,LOW,train
+Student Registration and Admission,0,32,4,2,100,0,9,0,0,0,0,16,LOW,train
+Grievance Submission,2,13,,0,100,1,13,0,0,0,0,21,MEDIUM,train
+General,0,8,,1,65,1,17,0,0,0,1,,LOW,train
+Documents,0,32,,1,80,0,16,0,0,0,0,5,LOW,train
+General,1,1,26,2,100,0,11,0,0,1,0,,CRITICAL,train
+Scholarship Application,3,3,23,2,100,0,20,0,0,0,0,,CRITICAL,train
+Student Registration and Admission,2,13,,0,80,0,3,0,0,0,0,,MEDIUM,train
+Membership,1,50,,2,100,0,7,0,0,0,0,,MEDIUM,train
+Documents,1,1,2,1,80,1,22,0,0,0,0,7,HIGH,train
+Grievance Submission,0,2,17,1,100,1,7,0,0,0,0,13,MEDIUM,train
+Events,2,2,,0,100,0,13,0,0.8913488614723211,0,0,,CRITICAL,train
+Scholarship Application,2,3,,1,100,0,7,0,0,0,0,25,CRITICAL,train
+Documents,0,,3,1,100,0,0,0,0,0,0,,LOW,train
+Events,0,49,8,0,100,1,6,0,0.7502900385628398,1,0,13,LOW,train
+Grievance Submission,1,0,1,2,100,0,21,0,0,0,0,,HIGH,train
+Grievance Submission,1,5,,2,100,0,12,0,0,0,0,,MEDIUM,train
+Student Registration and Admission,0,4,3,1,100,0,23,0,0,0,0,,MEDIUM,train
+Grievance Submission,1,2,19,1,100,0,16,0,0,0,1,,CRITICAL,train
+Purchasing,3,-1,,0,100,1,10,0.8212656273319875,0,0,0,,CRITICAL,train
+Leave,2,35,3,1,100,0,7,0,0,0,0,,HIGH,train
+Purchasing,0,28,4,0,65,2,5,0.6928910597432087,0,0,0,26,LOW,train
+Internship Application,1,2,,2,100,0,5,0,0,0,1,7,HIGH,train
+Scholarship Application,1,,34,2,100,1,7,0,0,0,0,,MEDIUM,train
+Documents,2,2,1,2,100,0,20,0,0,0,0,,HIGH,train
+Membership,2,4,4,2,100,1,0,0,0,0,0,,CRITICAL,train
+Student Registration and Admission,1,,23,1,80,0,13,0,0,0,0,,MEDIUM,train
+Grievance Submission,1,2,9,2,100,1,20,0,0,0,0,,HIGH,train
+Grievance Submission,3,5,15,0,100,2,12,0,0,0,0,,HIGH,train
+Grievance Submission,1,4,,1,100,0,1,0,0,0,0,7,HIGH,train
+Scholarship Application,0,11,3,2,100,0,6,0,0,0,0,1,LOW,train
+Documents,2,-2,,0,80,1,7,0,0,0,0,,CRITICAL,train
+General,1,-2,,1,100,0,12,0,0,0,0,24,HIGH,train
+General,3,-2,6,0,100,0,10,0,0,0,1,28,CRITICAL,train
+Documents,2,0,,0,65,0,16,0,0,0,1,20,CRITICAL,train
+Internship Application,0,,2,0,100,0,12,0,0,0,0,,LOW,train
+Grievance Submission,0,3,,1,100,0,9,0,0,0,0,,LOW,train
+Scholarship Application,3,0,2,1,80,0,14,0,0,0,0,6,CRITICAL,train
+Membership,0,1,4,2,80,2,7,0,0,0,0,,MEDIUM,train
+Equipment Request,2,4,3,0,65,1,2,0,0,0,0,,HIGH,train
+Events,1,45,3,2,100,1,21,0,0.7578207770444761,1,0,,MEDIUM,train
+Events,0,,28,2,65,0,11,0,0.5692366383896175,1,0,,MEDIUM,train
+Purchasing,0,4,,2,100,0,0,0.3328369415776999,0,1,0,1,MEDIUM,train
+Grievance Submission,0,4,3,2,80,1,13,0,0,0,1,,MEDIUM,train
+Events,1,5,35,2,100,0,21,0,0.6891282443099714,0,0,17,MEDIUM,train
+Membership,1,35,3,1,100,0,15,0,0,0,0,,LOW,train
+Equipment Request,3,3,34,2,100,0,3,0,0,0,0,27,CRITICAL,train
+Scholarship Application,0,1,2,0,65,2,21,0,0,0,0,1,MEDIUM,train
+Membership,0,44,10,1,65,0,10,0,0,0,0,16,LOW,train
+Documents,0,,,1,100,1,18,0,0,0,0,,LOW,train
+Events,2,33,3,2,80,0,11,0,0.6354323481252815,0,0,,HIGH,train
+Documents,0,21,,0,100,0,2,0,0,0,0,,LOW,train
+Documents,0,4,8,2,100,0,18,0,0,0,0,20,MEDIUM,train
+Leave,2,15,2,2,100,0,14,0,0,0,0,0,HIGH,train
+Leave,2,18,16,2,65,0,18,0,0,0,1,,HIGH,train
+Leave,1,10,,0,100,0,23,0,0,0,0,29,LOW,train
+Membership,1,5,15,2,65,0,0,0,0,0,0,,MEDIUM,train
+Events,0,3,27,0,100,0,1,0,0.8290630557158675,1,0,6,MEDIUM,train
+Equipment Request,1,1,2,0,65,0,8,0,0,1,0,,MEDIUM,train
+Student Registration and Admission,3,3,,2,100,0,3,0,0,0,0,,CRITICAL,train
+Student Registration and Admission,0,50,7,2,65,0,6,0,0,0,0,,LOW,train
+Grievance Submission,0,4,15,2,100,0,1,0,0,0,0,,MEDIUM,train
+Grievance Submission,2,4,2,2,100,0,13,0,0,0,0,,HIGH,train
+Internship Application,0,31,30,2,100,1,4,0,0,0,0,3,LOW,train
+Equipment Request,0,-1,27,0,100,0,3,0,0,0,0,,MEDIUM,train
+General,1,4,3,0,100,0,5,0,0,0,0,,MEDIUM,train
+Events,0,-2,23,2,80,0,1,0,0.38399566502275506,1,0,,MEDIUM,train
+Leave,0,-1,19,2,100,0,7,0,0,1,0,19,HIGH,train
+Student Registration and Admission,0,4,3,2,100,0,12,0,0,0,0,1,MEDIUM,train
+Scholarship Application,0,0,,1,100,1,7,0,0,0,0,,MEDIUM,train
+General,0,22,1,2,100,0,15,0,0,0,0,7,LOW,train
+Internship Application,0,37,11,1,100,0,11,0,0,0,0,9,MEDIUM,train
+Grievance Submission,2,0,1,2,80,0,2,0,0,0,0,12,HIGH,train
+Internship Application,1,32,,0,100,2,8,0,0,0,1,,LOW,train
+Leave,1,,17,1,80,0,3,0,0,1,0,,MEDIUM,train
+Purchasing,0,-2,,1,80,2,12,0.5132884796400813,0,0,0,18,MEDIUM,train
+Internship Application,3,2,10,0,80,2,13,0,0,0,0,,CRITICAL,train
+Documents,0,20,1,2,100,0,0,0,0,1,0,,LOW,train
+General,2,0,1,0,80,1,21,0,0,0,1,,CRITICAL,train
+Scholarship Application,1,-2,2,1,100,0,8,0,0,1,0,,HIGH,train
+Internship Application,1,-2,,2,100,0,20,0,0,1,0,15,HIGH,train
+Grievance Submission,0,18,,2,100,0,0,0,0,0,0,5,LOW,train
+Documents,1,,,0,100,1,13,0,0,0,1,25,LOW,train
+Events,2,4,3,2,80,0,15,0,0.8393269110313497,0,0,8,CRITICAL,train
+Internship Application,0,14,,1,100,0,2,0,0,0,0,1,LOW,train
+Scholarship Application,1,5,4,2,80,0,18,0,0,0,0,,MEDIUM,train
+Leave,1,4,20,1,100,1,9,0,0,0,0,28,MEDIUM,train
+Documents,0,46,1,0,100,0,12,0,0,0,0,,LOW,train
+Leave,0,25,4,0,80,0,3,0,0,0,1,11,LOW,train
+Purchasing,0,-2,2,1,100,0,13,0.41487503455790675,0,1,0,,HIGH,train
+Grievance Submission,2,-1,28,1,100,0,4,0,0,1,1,25,CRITICAL,train
+General,1,-1,4,2,100,1,2,0,0,0,0,,HIGH,train
+Membership,0,1,1,2,100,0,23,0,0,0,0,23,MEDIUM,train
+Events,0,0,,1,100,0,14,0,0.7562135510066537,1,0,,MEDIUM,train
+Grievance Submission,3,4,1,2,100,1,23,0,0,0,0,5,CRITICAL,train
+Equipment Request,0,4,2,2,100,0,15,0,0,0,0,,MEDIUM,train
+General,1,7,3,1,100,1,4,0,0,0,0,24,LOW,train
+Membership,0,50,3,1,100,0,16,0,0,0,0,24,MEDIUM,train
+General,0,40,3,0,80,0,8,0,0,0,0,,LOW,train
+Equipment Request,2,1,23,2,100,2,14,0,0,0,0,,HIGH,train
+General,0,32,21,1,100,0,7,0,0,0,0,,LOW,train
+Equipment Request,2,,1,2,100,0,10,0,0,0,0,,MEDIUM,train
+Equipment Request,0,50,,1,100,0,2,0,0,0,1,,LOW,train
+Grievance Submission,0,35,2,2,65,0,2,0,0,0,0,,LOW,train
+Events,0,18,3,1,65,2,10,0,0.30136775877299926,0,0,13,LOW,train
+Scholarship Application,3,15,,0,100,2,1,0,0,0,0,,HIGH,train
+Leave,2,50,,2,100,0,20,0,0,0,0,,HIGH,train
+Events,2,20,2,0,100,1,19,0,0.19093779950147394,0,0,,MEDIUM,train
+Student Registration and Admission,0,3,,0,65,1,9,0,0,0,0,,LOW,train
+General,0,33,29,2,100,1,6,0,0,0,0,,LOW,train
+Scholarship Application,0,3,,0,80,1,1,0,0,0,0,25,LOW,train
+Student Registration and Admission,3,7,,0,100,0,22,0,0,0,0,,CRITICAL,train
+Events,2,0,5,1,100,1,14,0,0.8064332636505736,1,0,,CRITICAL,train
+Scholarship Application,0,3,4,2,80,0,22,0,0,0,0,,MEDIUM,train
+Scholarship Application,0,,,2,100,0,3,0,0,0,0,,LOW,train
+Purchasing,2,4,20,1,100,0,9,3.1207538330369187,0,0,0,,CRITICAL,train
+Internship Application,2,42,,2,100,0,7,0,0,1,0,3,MEDIUM,train
+Internship Application,3,36,16,2,100,0,11,0,0,0,0,12,HIGH,train
+Internship Application,1,2,3,1,80,2,16,0,0,0,0,28,MEDIUM,train
+Membership,3,2,3,0,80,2,17,0,0,0,0,,CRITICAL,train
+Events,0,34,,0,100,1,2,0,0.6280065736741397,0,0,,LOW,train
+Leave,3,1,3,0,100,0,16,0,0,0,0,17,CRITICAL,train
+General,0,29,4,0,65,0,7,0,0,1,0,24,LOW,train
+Events,1,2,14,2,100,0,5,0,0.3078356164028597,0,0,20,HIGH,train
+Student Registration and Admission,2,,7,1,100,0,1,0,0,1,0,,MEDIUM,train
+Documents,2,1,1,0,80,0,9,0,0,0,0,,CRITICAL,train
+Leave,0,-2,16,1,65,0,13,0,0,0,0,,MEDIUM,train
+Events,1,-2,,2,100,0,7,0,0.6251065565841069,0,0,,HIGH,train
+Scholarship Application,0,34,,0,100,0,0,0,0,0,0,,LOW,train
+Scholarship Application,1,38,1,2,100,0,7,0,0,0,0,,LOW,train
+Purchasing,0,9,1,0,80,0,4,0.7534648538242963,0,0,0,,LOW,train
+Purchasing,0,24,,0,100,0,16,2.5886424946863493,0,0,0,27,MEDIUM,train
+Membership,2,47,31,2,100,1,3,0,0,1,0,,MEDIUM,train
+Equipment Request,1,46,27,2,100,0,7,0,0,0,1,5,MEDIUM,train
+Scholarship Application,0,16,5,1,100,0,5,0,0,0,0,,LOW,train
+Purchasing,0,-2,1,1,80,0,2,0.3200011668241131,0,0,0,,MEDIUM,train
+Grievance Submission,2,37,26,2,100,0,18,0,0,0,0,13,HIGH,train
+Scholarship Application,0,21,2,0,80,0,4,0,0,0,0,,LOW,train
+Documents,0,3,4,0,100,1,16,0,0,0,1,,MEDIUM,train
+General,1,3,4,2,100,1,1,0,0,0,0,,MEDIUM,train
+Equipment Request,0,-1,23,2,100,0,15,0,0,0,0,,MEDIUM,train
+Internship Application,0,-2,4,1,100,0,12,0,0,0,0,,MEDIUM,train
+Scholarship Application,0,-1,4,2,100,2,14,0,0,0,0,,MEDIUM,train
+Documents,2,47,3,2,80,0,19,0,0,0,0,,MEDIUM,train
+Membership,0,4,19,2,100,0,16,0,0,0,0,,MEDIUM,train
+Events,2,34,31,2,100,0,8,0,0.5835820101127273,1,0,,CRITICAL,train
+Membership,1,,2,2,100,0,4,0,0,1,0,,MEDIUM,train
+Scholarship Application,1,21,3,2,100,0,11,0,0,0,0,,LOW,train
+Membership,2,11,14,0,80,0,3,0,0,1,0,14,HIGH,train
+Grievance Submission,2,3,,2,80,0,13,0,0,0,0,,HIGH,train
+Purchasing,1,,3,2,80,1,22,0.17634715709091967,0,0,0,18,LOW,train
+Scholarship Application,1,-2,2,0,80,0,15,0,0,0,0,,HIGH,train
+Internship Application,2,26,3,1,100,0,14,0,0,0,0,28,MEDIUM,train
+Scholarship Application,1,26,15,1,100,0,10,0,0,1,0,,MEDIUM,train
+Grievance Submission,2,5,3,0,80,0,7,0,0,0,0,,HIGH,train
+General,1,1,,2,65,0,11,0,0,0,0,,MEDIUM,train
+Leave,2,35,,1,100,2,6,0,0,0,0,,MEDIUM,train
+Internship Application,2,0,2,1,100,2,22,0,0,0,0,,HIGH,train
+Membership,0,-2,,2,100,0,8,0,0,0,0,12,MEDIUM,train
+Scholarship Application,0,25,7,1,100,2,16,0,0,0,0,14,LOW,train
+Equipment Request,1,2,14,1,100,1,4,0,0,0,0,,HIGH,train
+Documents,2,26,2,0,100,0,21,0,0,0,0,,MEDIUM,train
+Equipment Request,1,16,4,1,100,1,21,0,0,1,0,,MEDIUM,train
+Scholarship Application,1,9,30,0,100,1,9,0,0,0,1,23,MEDIUM,train
+Student Registration and Admission,0,-1,,1,65,0,15,0,0,0,0,,MEDIUM,train
+Grievance Submission,1,11,4,1,100,1,19,0,0,0,0,,MEDIUM,train
+Events,0,3,27,0,100,0,17,0,0.0686838483420259,0,0,,MEDIUM,train
+Membership,2,24,2,1,100,2,14,0,0,1,0,,MEDIUM,train
+Scholarship Application,1,11,1,2,100,1,15,0,0,1,1,4,MEDIUM,train
+Purchasing,2,,3,2,80,0,18,1.6579757278174347,0,0,0,,HIGH,train
+Scholarship Application,2,,34,1,65,0,8,0,0,0,0,20,MEDIUM,train
+Membership,0,43,19,0,80,1,10,0,0,0,0,26,LOW,train
+Equipment Request,2,5,,1,100,1,5,0,0,0,1,,MEDIUM,train
+Documents,0,5,1,1,100,0,12,0,0,0,0,,LOW,train
+Events,1,,,1,100,1,23,0,0.09024948693048396,0,0,,LOW,train
+Internship Application,1,38,32,2,80,0,11,0,0,0,0,21,MEDIUM,train
+Grievance Submission,2,1,29,0,100,0,9,0,0,0,1,,CRITICAL,train
+Documents,0,46,3,1,65,1,12,0,0,1,0,,LOW,train
+General,1,28,2,2,100,1,6,0,0,0,0,,MEDIUM,train
+Purchasing,0,4,5,0,65,0,7,1.2658630614329682,0,0,0,16,MEDIUM,train
+Equipment Request,0,-1,30,1,100,0,16,0,0,0,0,,MEDIUM,train
+Leave,2,,3,1,80,0,17,0,0,0,0,,HIGH,train
+General,1,50,32,0,65,0,2,0,0,0,1,,LOW,train
+Internship Application,0,2,,0,80,2,15,0,0,0,0,,LOW,train
+Membership,2,0,23,2,65,1,20,0,0,1,0,,CRITICAL,train
+Student Registration and Admission,2,2,,2,100,0,10,0,0,1,0,,CRITICAL,train
+Equipment Request,0,47,2,0,100,0,23,0,0,0,0,,LOW,train
+Membership,0,5,,1,100,1,16,0,0,0,0,27,LOW,train
+Student Registration and Admission,2,1,,1,100,0,8,0,0,0,0,12,CRITICAL,train
+General,0,22,15,1,100,1,4,0,0,0,0,,LOW,train
+Equipment Request,1,20,,1,65,2,14,0,0,1,0,,LOW,train
+Leave,1,-2,3,0,100,2,21,0,0,1,0,,HIGH,train
+Student Registration and Admission,2,0,9,2,100,0,7,0,0,0,0,9,CRITICAL,train
+Scholarship Application,0,-1,,1,100,1,21,0,0,0,0,,MEDIUM,train
+Leave,0,46,1,0,100,0,11,0,0,0,0,14,LOW,train
+Student Registration and Admission,1,5,33,0,100,2,10,0,0,1,0,19,MEDIUM,train
+Documents,2,2,4,1,80,0,10,0,0,0,1,,HIGH,train
+Leave,0,11,33,0,100,0,19,0,0,0,0,,LOW,train
+Grievance Submission,2,4,17,1,80,2,19,0,0,0,0,,HIGH,train
+Documents,3,-2,26,1,100,0,5,0,0,0,0,,CRITICAL,train
+Student Registration and Admission,0,3,2,1,100,0,9,0,0,0,0,,MEDIUM,train
+Purchasing,2,0,,0,100,0,3,1.1826488479945827,0,0,0,,CRITICAL,train
+Events,0,3,21,1,80,0,13,0,0.7456158742551728,0,0,,MEDIUM,train
+Documents,3,33,10,2,100,0,21,0,0,0,0,8,HIGH,train
+Membership,2,42,18,1,100,0,11,0,0,1,1,,CRITICAL,train
+Internship Application,1,5,30,2,100,0,2,0,0,0,0,,MEDIUM,train
+Events,0,,20,1,100,0,22,0,0.1640019134540478,0,0,,LOW,train
+Internship Application,3,0,,0,100,0,12,0,0,1,0,,CRITICAL,train
+Internship Application,2,1,3,0,80,0,18,0,0,1,0,,HIGH,train
+Purchasing,1,,1,0,100,0,20,3.395652344207746,0,1,0,,MEDIUM,train
+Internship Application,0,3,2,0,100,0,12,0,0,1,0,,LOW,train
+Events,0,6,,1,100,2,3,0,0.7922402605340546,0,0,17,LOW,train
+Leave,0,43,,2,100,0,4,0,0,0,0,,LOW,train
+General,0,30,,1,80,0,5,0,0,0,1,17,LOW,train
+Scholarship Application,3,,27,0,100,1,16,0,0,0,0,12,CRITICAL,train
+Documents,1,4,31,2,80,1,3,0,0,0,0,,HIGH,train
+Scholarship Application,2,-2,34,2,100,0,12,0,0,1,0,,CRITICAL,train
+Purchasing,0,7,,1,100,0,7,0.8227075300212694,0,0,0,,LOW,train
+Leave,2,3,22,0,80,0,11,0,0,0,0,,HIGH,train
+Internship Application,0,38,,0,100,0,10,0,0,0,0,12,LOW,train
+Grievance Submission,0,42,3,2,100,1,14,0,0,0,1,18,LOW,train
+Scholarship Application,0,,,1,100,2,16,0,0,1,0,,LOW,train
+Equipment Request,1,4,,1,100,0,4,0,0,0,0,17,MEDIUM,train
+Grievance Submission,0,5,,1,80,0,23,0,0,0,0,27,MEDIUM,train
+Leave,0,,4,2,100,1,22,0,0,0,0,,LOW,train
+Leave,1,47,,2,80,0,18,0,0,0,0,14,LOW,train
+Grievance Submission,2,,30,0,80,0,0,0,0,1,1,21,MEDIUM,train
+Documents,2,0,,0,100,0,19,0,0,0,0,,CRITICAL,train
+Equipment Request,1,41,24,2,100,0,17,0,0,0,0,,MEDIUM,train
+Grievance Submission,0,,25,1,100,0,11,0,0,0,0,1,LOW,train
+Internship Application,3,4,4,2,100,0,22,0,0,0,0,27,CRITICAL,train
+Events,2,28,,0,100,0,21,0,0.8638375972318565,0,0,19,MEDIUM,train
+General,1,6,1,2,80,1,6,0,0,0,0,26,MEDIUM,train
+Student Registration and Admission,2,-2,,1,100,2,20,0,0,0,0,,CRITICAL,train
+Purchasing,2,3,28,2,100,0,23,0.7064629747909619,0,0,1,,CRITICAL,train
+Equipment Request,3,27,35,2,100,0,21,0,0,1,0,,CRITICAL,train
+Grievance Submission,2,0,1,0,100,0,12,0,0,0,0,,CRITICAL,train
+General,3,-1,2,0,80,1,4,0,0,0,1,,CRITICAL,train
+Internship Application,3,5,,1,80,0,10,0,0,0,0,,HIGH,train
+Grievance Submission,1,,19,0,100,0,23,0,0,1,0,,MEDIUM,train
+Documents,3,34,15,0,100,0,0,0,0,0,0,,CRITICAL,train
+Grievance Submission,1,27,,1,65,0,17,0,0,0,0,,LOW,train
+Membership,2,,3,0,80,0,22,0,0,0,0,,MEDIUM,train
+Scholarship Application,2,0,1,1,80,1,16,0,0,0,0,,CRITICAL,train
+Leave,3,2,2,2,65,0,1,0,0,0,0,20,CRITICAL,train
+General,2,43,,0,100,0,0,0,0,0,0,,MEDIUM,train
+Purchasing,0,1,10,1,100,0,8,0.17581466033680185,0,0,0,16,HIGH,train
+Scholarship Application,0,0,21,0,100,2,8,0,0,1,0,,MEDIUM,train
+Internship Application,0,,26,0,100,1,10,0,0,0,0,,LOW,train
+Scholarship Application,1,,3,1,100,0,2,0,0,0,0,,MEDIUM,train
+Documents,2,23,,1,80,1,13,0,0,0,0,,MEDIUM,train
+Purchasing,1,-2,,2,100,0,18,0.2684693023919328,0,0,0,,HIGH,train
+Equipment Request,2,37,,1,100,0,16,0,0,1,0,,HIGH,train
+Scholarship Application,3,-2,9,0,100,0,22,0,0,0,0,13,CRITICAL,train
+Internship Application,3,30,29,0,100,0,8,0,0,0,0,,HIGH,train
+Equipment Request,0,,,1,100,0,16,0,0,1,0,11,LOW,train
+Scholarship Application,2,,,2,100,1,5,0,0,0,0,20,MEDIUM,train
+Documents,1,4,,1,100,0,13,0,0,1,0,,HIGH,train
+Events,1,1,8,1,100,0,17,0,0.5517738374827964,1,0,,HIGH,train
+Purchasing,2,4,31,2,100,0,5,2.129624900333459,0,1,0,5,CRITICAL,train
+Scholarship Application,1,4,22,0,80,0,17,0,0,0,0,,MEDIUM,train
+Equipment Request,0,12,4,0,100,0,14,0,0,0,0,,LOW,train
+Equipment Request,0,,4,1,100,0,8,0,0,0,0,7,LOW,train
+Events,2,11,4,0,80,0,15,0,0.1923453568550264,1,0,,HIGH,train
+Scholarship Application,1,17,3,1,80,0,17,0,0,0,0,9,MEDIUM,train
+Purchasing,0,2,2,1,100,0,16,0.7242951693927445,0,0,0,20,MEDIUM,train
+Equipment Request,2,44,,2,100,0,23,0,0,0,0,,HIGH,train
+Leave,1,7,12,2,100,0,9,0,0,0,1,5,MEDIUM,train
+Documents,2,45,,0,100,0,18,0,0,0,0,,MEDIUM,train
+Leave,0,-1,34,0,65,0,8,0,0,0,0,,MEDIUM,train
+General,1,-1,20,2,100,2,13,0,0,0,0,27,HIGH,train
+Student Registration and Admission,0,5,1,0,100,0,7,0,0,0,0,28,LOW,train
+Purchasing,1,,15,2,100,2,16,0.3345861414184013,0,0,0,2,MEDIUM,train
+General,0,5,22,1,100,0,5,0,0,0,0,,MEDIUM,train
+Scholarship Application,1,43,,2,80,1,20,0,0,0,0,26,MEDIUM,train
+Grievance Submission,2,35,4,1,100,0,14,0,0,1,0,,MEDIUM,train
+General,2,-2,6,0,100,1,0,0,0,0,0,15,HIGH,train
+Membership,1,47,,1,100,0,23,0,0,0,0,,MEDIUM,train
+Scholarship Application,1,28,,2,100,0,6,0,0,1,0,26,MEDIUM,train
+Membership,0,27,,1,100,1,19,0,0,0,0,20,LOW,train
+Purchasing,1,2,2,2,100,0,11,1.155520161224587,0,0,0,,HIGH,train
+Purchasing,2,-2,1,1,100,0,19,2.3503526923302447,0,1,0,,CRITICAL,train
+Grievance Submission,1,0,3,0,100,0,9,0,0,0,0,16,MEDIUM,train
+Equipment Request,3,,4,1,100,0,9,0,0,0,1,14,CRITICAL,train
+Scholarship Application,1,2,,1,100,0,18,0,0,0,0,,HIGH,train
+Membership,1,12,24,0,100,0,9,0,0,0,0,21,MEDIUM,train
+Internship Application,2,5,13,1,100,0,12,0,0,1,0,,HIGH,train
+Membership,1,12,,2,80,0,21,0,0,0,0,5,MEDIUM,train
+Purchasing,2,2,,0,80,2,13,1.2599518869024708,0,0,0,,HIGH,train
+Internship Application,0,9,32,2,100,0,10,0,0,0,0,14,LOW,train
+Events,0,1,,2,100,0,9,0,0.6439162123566878,0,0,5,MEDIUM,train
+Internship Application,1,4,24,2,65,1,1,0,0,1,1,,HIGH,train
+Student Registration and Admission,0,49,,0,100,0,20,0,0,0,0,,LOW,train
+Scholarship Application,1,39,,1,80,0,12,0,0,0,0,,LOW,train
+Student Registration and Admission,2,3,1,1,80,0,3,0,0,0,0,,HIGH,train
+Student Registration and Admission,1,50,22,1,100,0,12,0,0,0,0,,MEDIUM,train
+Documents,0,2,22,1,100,0,11,0,0,0,0,8,MEDIUM,train
+General,2,4,,0,100,0,15,0,0,0,0,19,HIGH,train
+Scholarship Application,1,10,3,2,65,0,19,0,0,0,0,18,MEDIUM,train
+Purchasing,3,5,4,0,65,1,18,0.7268997829172275,0,0,0,,CRITICAL,train
+Documents,0,39,19,2,100,0,21,0,0,0,0,4,MEDIUM,train
+Documents,3,,4,2,100,0,4,0,0,0,0,,MEDIUM,train
+Purchasing,0,5,9,0,100,0,2,0.8753317229417418,0,0,0,,MEDIUM,train
+Student Registration and Admission,0,50,,2,100,1,2,0,0,0,0,15,LOW,train
+Purchasing,0,7,22,0,100,0,4,3.7992628257272267,0,1,0,3,MEDIUM,train
+Internship Application,1,50,,0,100,2,19,0,0,1,0,27,LOW,train
+Membership,0,6,,2,100,0,5,0,0,0,0,,LOW,train
+Purchasing,1,38,12,1,80,1,9,1.1923771594706978,0,0,1,8,MEDIUM,train
+Internship Application,2,5,11,2,100,0,12,0,0,0,0,,CRITICAL,train
+Internship Application,3,35,,1,100,0,5,0,0,0,0,12,HIGH,train
+General,0,0,,1,80,2,22,0,0,0,0,2,MEDIUM,train
+General,2,0,2,0,100,1,11,0,0,1,0,,CRITICAL,train
+Scholarship Application,0,49,13,2,100,0,18,0,0,0,0,,LOW,train
+Student Registration and Admission,0,39,,2,100,0,3,0,0,1,0,,MEDIUM,train
+Grievance Submission,1,1,4,1,100,0,3,0,0,0,1,,HIGH,train
+Leave,1,1,3,2,100,0,5,0,0,0,0,29,HIGH,train
+Membership,1,0,6,2,80,0,2,0,0,0,0,,CRITICAL,train
+Grievance Submission,3,23,4,0,100,0,18,0,0,0,0,,CRITICAL,train
+Leave,1,5,4,0,100,1,10,0,0,0,0,25,MEDIUM,train
+Scholarship Application,0,,,2,100,1,4,0,0,0,1,,LOW,train
+Documents,0,6,,2,100,0,22,0,0,0,0,,LOW,train
+Leave,2,3,2,0,100,0,12,0,0,0,0,24,HIGH,train
+Student Registration and Admission,0,2,,2,80,2,2,0,0,0,0,18,MEDIUM,train
+Documents,3,10,,0,65,0,4,0,0,0,0,9,HIGH,train
+Membership,0,-2,,2,100,1,6,0,0,0,0,,MEDIUM,train
+Grievance Submission,2,,4,2,65,0,4,0,0,0,0,,MEDIUM,train
+Grievance Submission,3,0,29,1,65,1,1,0,0,1,0,,CRITICAL,train
+Equipment Request,2,1,15,0,100,0,3,0,0,0,0,,HIGH,train
+Equipment Request,0,36,,0,100,0,8,0,0,0,0,1,LOW,train
+Student Registration and Admission,0,13,3,0,65,0,6,0,0,0,0,,LOW,train
+Internship Application,0,12,1,0,80,0,21,0,0,1,1,,LOW,train
+Events,1,31,1,1,100,0,4,0,0.9235616398978482,0,0,28,MEDIUM,train
+Membership,0,,34,0,65,0,21,0,0,0,0,,LOW,train
+Leave,1,20,2,2,80,1,15,0,0,0,1,,LOW,train
+Scholarship Application,1,30,22,1,100,0,17,0,0,0,0,,MEDIUM,train
+General,3,48,,0,100,0,13,0,0,1,0,,CRITICAL,train
+Grievance Submission,0,-1,28,1,65,0,22,0,0,0,0,,MEDIUM,train
+General,0,3,20,2,100,0,8,0,0,1,0,13,HIGH,train
+Membership,0,,1,1,100,1,6,0,0,0,0,,LOW,train
+Documents,1,-2,29,2,80,1,9,0,0,0,0,,HIGH,train
+Student Registration and Admission,0,21,,2,100,0,22,0,0,0,1,,LOW,train
+General,2,4,26,0,100,0,3,0,0,0,0,,CRITICAL,train
+Student Registration and Admission,3,-1,1,1,100,0,6,0,0,0,0,30,CRITICAL,train
+Events,2,27,4,0,100,0,16,0,0.8784526335686212,0,0,,MEDIUM,train
+Purchasing,3,49,22,2,100,1,5,0.3281533723050394,0,1,0,,CRITICAL,train
+Membership,1,23,,0,100,0,2,0,0,0,0,4,MEDIUM,train
+Scholarship Application,1,22,22,2,100,0,3,0,0,0,0,24,MEDIUM,train
+Membership,0,4,1,2,100,2,0,0,0,0,0,,LOW,train
+Documents,0,3,2,2,100,0,10,0,0,0,0,,MEDIUM,train
+Events,0,20,25,2,80,1,21,0,0.12757385322643544,0,0,24,LOW,train
+Events,1,4,,1,100,0,2,0,0.665695208936929,1,0,6,HIGH,train
+Scholarship Application,0,30,,2,100,0,9,0,0,0,0,,LOW,train
+Documents,0,0,,2,80,0,4,0,0,1,0,25,MEDIUM,train
+Internship Application,0,8,4,1,65,0,7,0,0,0,0,,LOW,train
+Membership,0,41,2,1,100,0,0,0,0,0,0,29,LOW,train
+Equipment Request,0,3,,1,65,0,2,0,0,0,0,,LOW,train
+Internship Application,2,-2,4,0,100,0,21,0,0,1,0,,CRITICAL,train
+General,0,49,2,0,100,0,17,0,0,0,0,,LOW,train
+General,1,,6,0,100,0,0,0,0,0,0,17,LOW,train
+Leave,1,50,3,2,100,0,0,0,0,0,0,17,MEDIUM,train
+General,1,-2,,2,100,2,3,0,0,1,0,,CRITICAL,train
+Membership,2,7,,0,100,0,7,0,0,0,0,,MEDIUM,train
+Student Registration and Admission,0,19,6,0,100,1,17,0,0,0,0,,LOW,train
+Membership,1,0,23,0,65,0,6,0,0,0,0,,CRITICAL,train
+Membership,0,36,29,0,100,0,11,0,0,1,0,,MEDIUM,train
+Purchasing,3,-1,,2,80,0,5,0.2938645373416142,0,0,0,,CRITICAL,train
+Internship Application,2,6,32,2,100,0,10,0,0,0,0,28,HIGH,train
+Events,0,7,,0,65,0,18,0,0.6124448831716786,0,1,13,LOW,train
+Purchasing,1,33,1,2,80,1,5,0.7611977332274712,0,0,0,29,MEDIUM,train
+Membership,1,43,,0,80,0,23,0,0,0,0,,MEDIUM,train
+General,1,4,10,1,65,0,20,0,0,0,0,,MEDIUM,train
+Grievance Submission,0,4,12,0,100,1,22,0,0,0,0,30,MEDIUM,train
+General,2,2,30,0,100,0,0,0,0,0,0,28,CRITICAL,train
+Internship Application,0,-2,,2,80,0,4,0,0,0,0,,MEDIUM,train
+Leave,0,14,,0,100,0,17,0,0,1,0,,LOW,train
+Equipment Request,0,27,2,1,100,0,6,0,0,0,0,,LOW,train
+Internship Application,2,3,32,1,80,0,13,0,0,0,0,,HIGH,train
+Grievance Submission,0,43,1,2,65,0,1,0,0,0,0,2,LOW,train
+Equipment Request,0,,,0,100,0,1,0,0,0,0,,LOW,train
+Leave,1,-2,27,0,100,0,7,0,0,0,1,,CRITICAL,train
+Membership,0,6,3,1,80,1,2,0,0,1,0,,LOW,train
+Purchasing,0,5,,2,80,0,13,2.3453499244793874,0,0,0,8,MEDIUM,train
+Equipment Request,0,0,,0,100,1,7,0,0,0,0,15,MEDIUM,train
+Membership,0,45,3,0,100,0,6,0,0,0,0,,LOW,train
+Student Registration and Admission,0,4,25,1,100,0,15,0,0,0,0,12,MEDIUM,train
+Purchasing,0,30,4,0,80,1,9,0.9005432244533355,0,0,0,,LOW,train
+Grievance Submission,1,33,,2,100,0,0,0,0,0,0,,MEDIUM,train
+Scholarship Application,0,2,3,2,100,0,4,0,0,0,0,,MEDIUM,train
+Membership,0,8,18,1,100,0,3,0,0,0,0,28,LOW,train
+Equipment Request,3,0,12,1,100,0,17,0,0,1,0,24,CRITICAL,train
+Scholarship Application,1,3,2,0,100,0,0,0,0,0,0,,MEDIUM,train
+Events,0,1,,2,80,0,18,0,0.21127799823890792,0,0,28,MEDIUM,train
+Grievance Submission,0,19,1,0,100,0,23,0,0,0,0,,LOW,train
+Student Registration and Admission,1,-2,,0,100,1,9,0,0,0,0,14,HIGH,train
+Grievance Submission,1,45,1,1,100,0,1,0,0,0,0,,MEDIUM,train
+Membership,0,4,,1,100,1,21,0,0,1,0,,MEDIUM,train
+Internship Application,0,,,1,100,0,1,0,0,0,0,,LOW,train
+Student Registration and Admission,0,-1,,0,100,1,8,0,0,0,0,,MEDIUM,train
+Internship Application,2,-2,,1,100,2,23,0,0,0,0,,HIGH,train
+Internship Application,0,2,2,2,100,0,1,0,0,0,0,,MEDIUM,train
+General,1,27,1,1,80,0,17,0,0,1,0,18,MEDIUM,train
+Equipment Request,1,32,3,1,100,0,16,0,0,0,0,,MEDIUM,train
+Scholarship Application,1,3,20,2,100,0,18,0,0,0,0,,MEDIUM,train
+Events,1,34,1,2,65,1,16,0,0.21904200402811036,1,0,,MEDIUM,train
+Events,3,,,0,80,0,13,0,0.026096264183136708,0,0,18,HIGH,train
+General,3,23,2,0,65,0,22,0,0,0,0,15,MEDIUM,train
+Grievance Submission,2,4,3,0,100,0,11,0,0,0,1,,MEDIUM,train
+Events,1,-2,2,0,100,0,14,0,0.5963943644901729,0,0,,HIGH,train
+Grievance Submission,1,32,3,2,100,0,22,0,0,1,1,,MEDIUM,train
+Scholarship Application,0,3,32,2,100,0,21,0,0,0,0,22,MEDIUM,train
+Grievance Submission,1,4,13,1,100,0,9,0,0,0,0,,MEDIUM,train
+General,1,45,34,1,100,0,9,0,0,0,0,23,LOW,train
+Grievance Submission,1,0,6,1,100,0,7,0,0,0,0,,HIGH,train
+Grievance Submission,0,33,2,1,80,2,2,0,0,0,0,,LOW,train
+General,3,-1,,0,100,1,21,0,0,1,0,,CRITICAL,train
+Membership,2,30,8,0,65,0,6,0,0,0,0,,MEDIUM,train
+Grievance Submission,1,1,,2,100,2,16,0,0,1,0,27,MEDIUM,train
+Equipment Request,2,26,4,1,100,0,0,0,0,0,0,4,MEDIUM,train
+Student Registration and Admission,0,49,1,2,80,0,4,0,0,1,1,,LOW,train
+Leave,1,31,,1,100,0,14,0,0,0,0,,LOW,train
+Grievance Submission,1,27,,1,100,0,22,0,0,1,0,15,MEDIUM,train
+Documents,0,14,,1,100,2,21,0,0,0,0,,LOW,train
+Internship Application,0,47,3,1,100,0,20,0,0,0,0,,LOW,train
+General,1,4,,0,100,0,3,0,0,0,0,5,MEDIUM,train
+Student Registration and Admission,1,,,0,100,2,12,0,0,0,0,9,LOW,train
+Grievance Submission,0,45,3,2,100,0,6,0,0,0,0,22,LOW,train
+Purchasing,1,0,2,1,80,0,12,3.8158223992444866,0,1,0,,CRITICAL,train
+Scholarship Application,1,,,2,100,0,17,0,0,0,0,,MEDIUM,train
+Scholarship Application,2,12,,0,100,1,21,0,0,0,0,29,MEDIUM,train
+Leave,1,27,1,1,65,2,22,0,0,0,1,,LOW,train
+Documents,1,24,15,1,100,0,23,0,0,0,0,29,MEDIUM,train
+Membership,0,42,,1,100,0,9,0,0,0,0,,LOW,train
+Grievance Submission,0,25,25,0,100,0,21,0,0,1,0,,MEDIUM,train
+Scholarship Application,0,2,1,0,80,0,12,0,0,0,0,,LOW,train
+Documents,2,2,,2,100,0,7,0,0,0,0,,CRITICAL,train
+Events,3,39,3,2,100,0,8,0,0.5334920977623675,0,0,,MEDIUM,train
+Equipment Request,1,3,3,0,100,0,18,0,0,1,0,25,MEDIUM,train
+Grievance Submission,0,6,,0,80,0,8,0,0,1,0,29,MEDIUM,train
+Equipment Request,0,,3,0,65,0,23,0,0,0,0,,LOW,train
+Documents,1,45,23,1,65,0,15,0,0,0,0,15,MEDIUM,train
+Purchasing,0,0,4,0,80,0,2,0.7721534835185702,0,0,0,25,MEDIUM,train
+Events,0,,,1,100,2,4,0,0.3301286338000051,0,0,,LOW,train
+Student Registration and Admission,2,1,,0,100,0,1,0,0,1,0,,CRITICAL,train
+Leave,1,1,34,2,100,0,6,0,0,1,0,26,CRITICAL,train
+Equipment Request,0,-2,,0,100,0,0,0,0,0,0,,MEDIUM,train
+Documents,0,4,,2,100,0,21,0,0,0,0,,MEDIUM,train
+Scholarship Application,2,-1,,1,65,1,8,0,0,0,0,,CRITICAL,train
+Events,1,2,8,0,100,0,7,0,0.39858697871988125,1,0,,HIGH,train
+Purchasing,1,2,,1,80,0,15,0.23974766252717442,0,0,0,,HIGH,train
+Documents,0,47,,1,100,0,20,0,0,1,0,11,LOW,train
+Documents,2,,1,0,100,0,9,0,0,0,0,,MEDIUM,train
+Internship Application,2,25,4,2,100,0,12,0,0,1,0,9,MEDIUM,train
+Events,2,13,10,1,100,0,13,0,0.5799443642495705,0,0,20,HIGH,train
+Leave,3,2,,0,80,2,10,0,0,0,0,,CRITICAL,train
+Grievance Submission,0,1,15,0,100,1,12,0,0,0,0,9,MEDIUM,train
+Scholarship Application,2,,,0,100,0,23,0,0,0,0,,MEDIUM,train
+General,1,3,2,0,100,0,13,0,0,0,0,16,HIGH,train
+Events,1,2,25,2,100,0,4,0,0.5869594000044599,0,0,,HIGH,train
+Documents,3,30,1,2,100,0,9,0,0,0,0,,HIGH,train
+General,2,4,,0,65,0,10,0,0,0,0,,HIGH,train
+Scholarship Application,2,31,1,0,100,1,7,0,0,0,0,,MEDIUM,train
+Documents,1,4,,2,100,1,15,0,0,0,0,5,HIGH,train
+Scholarship Application,2,4,35,1,100,1,20,0,0,0,0,,HIGH,train
+Documents,3,46,32,1,100,0,22,0,0,0,0,,HIGH,train
+Documents,0,0,18,1,100,0,10,0,0,0,0,8,HIGH,train
+Documents,2,10,,2,80,0,23,0,0,0,0,,MEDIUM,train
+Events,2,17,,1,100,0,22,0,0.8342474846669017,0,0,25,HIGH,train
+Equipment Request,2,1,26,2,100,0,16,0,0,1,0,,CRITICAL,train
+Leave,2,2,16,1,100,0,12,0,0,1,0,9,CRITICAL,train
+Documents,0,2,4,2,100,0,16,0,0,0,0,6,MEDIUM,train
+Equipment Request,1,-1,4,1,100,2,6,0,0,0,1,,MEDIUM,train
+Events,0,3,13,1,100,0,0,0,0.03057961712332813,0,0,,MEDIUM,train
+Grievance Submission,2,50,,0,80,0,0,0,0,0,0,25,MEDIUM,train
+Purchasing,1,13,,0,100,0,22,0.44842412384867225,0,1,0,13,MEDIUM,train
+Purchasing,3,38,,0,100,0,17,0.3075482508377494,0,1,0,,HIGH,train
+Equipment Request,0,,2,2,100,0,7,0,0,0,0,,LOW,train
+Internship Application,0,49,,2,100,0,15,0,0,1,0,,LOW,train
+Student Registration and Admission,2,32,20,1,80,0,15,0,0,0,0,,MEDIUM,train
+Scholarship Application,0,,,1,100,0,3,0,0,0,0,,LOW,train
+Documents,1,2,16,1,100,0,8,0,0,0,0,,HIGH,train
+Internship Application,2,,4,0,100,0,2,0,0,0,0,,MEDIUM,train
+Leave,0,5,,1,100,0,18,0,0,0,0,12,MEDIUM,train
+Internship Application,0,33,1,1,100,1,16,0,0,0,0,,LOW,train
+Scholarship Application,2,23,2,2,80,1,4,0,0,0,0,19,MEDIUM,train
+Scholarship Application,0,-2,3,2,100,0,16,0,0,0,1,,MEDIUM,train
+Events,0,33,1,1,100,0,15,0,0.5224732953519006,1,0,,LOW,train
+Documents,0,-1,2,1,100,0,13,0,0,0,1,0,HIGH,train
+Membership,0,3,30,2,80,0,14,0,0,1,0,,MEDIUM,train
+Scholarship Application,0,43,1,2,100,2,9,0,0,1,0,,LOW,train
+Leave,0,19,21,2,100,2,1,0,0,0,0,,LOW,train
+Membership,0,4,31,1,65,1,5,0,0,0,0,,MEDIUM,train
+Student Registration and Admission,0,4,,2,100,0,3,0,0,0,1,,MEDIUM,train
+Membership,0,3,31,0,80,0,10,0,0,0,0,,MEDIUM,train
+Leave,0,49,2,0,100,0,3,0,0,1,0,,LOW,train
+Student Registration and Admission,0,49,33,0,100,0,3,0,0,0,1,27,LOW,train
+Leave,1,,,0,65,0,19,0,0,0,0,26,MEDIUM,train
+Membership,2,29,17,0,100,1,10,0,0,0,0,26,MEDIUM,train
+Documents,0,,1,2,100,0,10,0,0,0,0,,LOW,train
+Purchasing,3,,2,1,100,2,14,0.16784842710116563,0,0,0,,CRITICAL,train
+Internship Application,2,3,,0,80,0,13,0,0,0,0,12,HIGH,train
+Internship Application,1,2,26,2,100,0,13,0,0,0,0,,HIGH,train
+Internship Application,1,5,3,1,100,0,9,0,0,1,1,,HIGH,train
+Purchasing,0,34,,0,100,0,18,0.3407627168366597,0,1,0,,LOW,train
+Leave,1,,33,2,100,2,12,0,0,0,0,,MEDIUM,train
+Events,1,48,4,2,80,0,19,0,0.8882341203860222,0,0,,MEDIUM,train
+Membership,0,34,,2,100,0,18,0,0,0,0,,LOW,train
+Leave,2,47,,0,100,0,4,0,0,0,0,1,HIGH,train
+Internship Application,0,17,,2,100,1,4,0,0,0,0,,LOW,train
+Student Registration and Admission,0,5,2,0,100,0,8,0,0,1,0,,LOW,train
+Grievance Submission,2,16,16,0,80,0,8,0,0,0,0,25,MEDIUM,train
+Membership,1,2,,1,65,1,17,0,0,1,0,30,MEDIUM,train
+Grievance Submission,2,-2,3,2,65,2,7,0,0,0,0,,HIGH,train
+Equipment Request,0,30,1,2,100,0,16,0,0,0,0,5,LOW,train
+Equipment Request,0,-2,4,0,100,0,6,0,0,0,0,,MEDIUM,train
+Grievance Submission,3,0,,0,100,1,2,0,0,0,0,,CRITICAL,train
+Purchasing,2,-2,,0,100,0,0,0.7793547025739758,0,0,0,10,CRITICAL,train
+Events,1,,,2,100,2,0,0,0.18992619288905366,1,0,,LOW,train
+Documents,0,5,35,1,80,1,8,0,0,0,0,24,LOW,train
+Membership,1,0,18,0,65,0,4,0,0,0,0,15,HIGH,train
+Leave,2,37,18,0,100,2,13,0,0,0,0,,MEDIUM,train
+Scholarship Application,1,3,3,0,80,0,17,0,0,0,0,,MEDIUM,train
+Events,2,19,1,0,100,0,3,0,0.8951888487960312,0,0,,HIGH,train
+Internship Application,3,28,13,0,80,0,18,0,0,1,0,,HIGH,train
+Purchasing,0,46,33,2,100,0,19,0.21710481842296414,0,0,0,,LOW,train
+General,0,4,,2,100,0,16,0,0,0,0,,LOW,train
+Purchasing,1,26,4,0,100,1,2,0.9553868671755783,0,0,0,,MEDIUM,train
+Equipment Request,0,44,12,2,100,0,18,0,0,0,0,30,MEDIUM,train
+Membership,0,18,3,2,100,1,22,0,0,1,0,,LOW,train
+Student Registration and Admission,1,19,10,0,65,0,0,0,0,0,0,26,LOW,train
+Internship Application,2,35,26,2,100,1,12,0,0,0,0,,MEDIUM,train
+General,0,24,1,0,100,0,12,0,0,0,0,14,LOW,train
+Grievance Submission,1,2,,2,100,0,22,0,0,0,0,,HIGH,train
+Equipment Request,0,-1,2,1,80,2,5,0,0,0,0,14,MEDIUM,train
+Student Registration and Admission,1,21,16,2,100,0,12,0,0,0,0,,MEDIUM,train
+Leave,1,5,12,1,100,0,14,0,0,0,0,26,HIGH,train
+Scholarship Application,1,,2,1,100,0,11,0,0,0,0,,MEDIUM,train
+Events,1,30,21,1,80,0,16,0,0.41409613396998113,0,0,,MEDIUM,train
+Membership,0,8,3,2,100,1,3,0,0,0,0,,LOW,train
+Equipment Request,0,5,,2,100,0,6,0,0,1,0,,LOW,train
+General,1,-2,1,2,100,1,6,0,0,0,0,,HIGH,train
+Membership,0,5,,2,100,0,5,0,0,0,1,,LOW,train
+Membership,0,33,,0,80,1,13,0,0,0,1,,LOW,train
+Membership,0,,,1,100,1,20,0,0,0,0,,LOW,train
+Student Registration and Admission,1,,,1,100,0,1,0,0,1,0,,MEDIUM,train
+Membership,2,15,20,1,100,0,11,0,0,0,0,24,HIGH,train
+Events,0,-2,11,1,100,0,15,0,0.7659237233149031,0,0,,MEDIUM,train
+Events,1,17,7,0,80,1,5,0,0.9381865506601742,1,0,0,MEDIUM,train
+Scholarship Application,0,43,2,0,100,0,15,0,0,0,0,,LOW,train
+Scholarship Application,3,41,16,1,100,0,16,0,0,1,0,,CRITICAL,train
+Student Registration and Admission,1,12,2,2,65,2,11,0,0,0,0,27,LOW,train
+Internship Application,1,5,,2,80,0,23,0,0,0,1,,MEDIUM,train
+Student Registration and Admission,0,42,3,2,100,0,21,0,0,0,1,21,LOW,train
+Leave,1,47,2,1,100,2,12,0,0,0,0,,LOW,train
+Equipment Request,1,-1,,1,100,0,22,0,0,0,0,,HIGH,train
+Scholarship Application,3,25,4,0,100,0,11,0,0,0,0,28,HIGH,train
+Documents,0,5,3,1,100,1,9,0,0,1,0,,MEDIUM,train
+General,1,0,2,0,100,0,19,0,0,0,0,,CRITICAL,train
+Membership,1,5,,0,100,0,9,0,0,1,0,22,MEDIUM,train
+Equipment Request,0,1,21,2,100,2,19,0,0,0,0,,MEDIUM,train
+Documents,0,-2,26,0,100,0,1,0,0,0,1,,MEDIUM,train
+Scholarship Application,1,5,1,2,80,0,19,0,0,0,0,22,LOW,train
+Internship Application,0,1,30,2,100,0,5,0,0,0,0,,MEDIUM,train
+Scholarship Application,2,0,,2,65,0,17,0,0,1,0,,HIGH,train
+Membership,1,24,4,1,65,1,9,0,0,0,0,,MEDIUM,train
+Events,0,-2,26,0,100,0,6,0,0.5291749496518962,0,0,,MEDIUM,train
+Student Registration and Admission,1,45,2,1,100,1,8,0,0,0,0,,LOW,train
+Grievance Submission,2,22,13,0,100,0,7,0,0,0,0,,HIGH,train
+Events,1,5,4,2,100,0,0,0,0.2922324282200508,0,0,,MEDIUM,train
+Scholarship Application,0,-1,16,1,100,0,13,0,0,0,0,,MEDIUM,train
+Purchasing,0,5,4,2,100,1,9,1.0141352644855528,0,0,0,,MEDIUM,train
+Documents,2,28,,1,100,1,4,0,0,0,0,,MEDIUM,train
+Scholarship Application,0,34,,0,100,0,20,0,0,0,0,10,LOW,train
+Events,2,2,4,0,65,0,19,0,0.02894393119783334,0,1,,HIGH,train
+Student Registration and Admission,1,4,31,1,100,0,13,0,0,0,0,13,MEDIUM,train
+Grievance Submission,0,4,1,1,100,0,11,0,0,0,0,,MEDIUM,train
+Grievance Submission,0,5,6,1,65,0,14,0,0,1,0,,MEDIUM,train
+Equipment Request,0,2,19,0,80,0,21,0,0,0,0,22,MEDIUM,train
+Purchasing,0,45,18,0,100,0,5,0.945734544977283,0,0,0,,LOW,train
+Grievance Submission,2,,4,1,100,0,10,0,0,0,0,,MEDIUM,train
+Internship Application,0,2,,2,100,0,13,0,0,1,1,0,MEDIUM,train
+Membership,0,24,33,1,100,0,2,0,0,0,0,,LOW,train
+Events,2,13,2,1,65,0,13,0,0.7800611434900966,0,0,,MEDIUM,train
+General,3,39,,1,100,0,10,0,0,0,1,3,HIGH,train
+Events,3,0,,0,65,0,17,0,0.5780311044399606,0,0,,CRITICAL,train
+Purchasing,0,45,18,1,100,0,9,0.15727718704749244,0,0,0,,MEDIUM,train
+Purchasing,0,2,,0,100,0,12,0.8240338271716005,0,0,0,,HIGH,train
+Student Registration and Admission,3,16,1,1,80,0,1,0,0,0,0,,HIGH,train
+Equipment Request,0,17,2,2,100,1,19,0,0,0,0,14,LOW,train
+Leave,2,41,,2,100,0,22,0,0,0,0,,MEDIUM,train
+Leave,2,4,,1,100,2,11,0,0,0,0,20,MEDIUM,train
+Student Registration and Admission,0,1,8,2,65,0,20,0,0,0,0,25,MEDIUM,train
+Leave,1,49,10,0,80,0,7,0,0,1,0,,MEDIUM,train
+Membership,0,,27,0,100,1,11,0,0,1,0,18,MEDIUM,train
+Internship Application,0,25,11,2,65,0,13,0,0,1,0,3,MEDIUM,train
+Grievance Submission,0,2,30,1,100,0,20,0,0,0,0,,MEDIUM,train
+Leave,0,40,30,0,100,0,10,0,0,0,0,20,MEDIUM,train
+Student Registration and Admission,0,5,,1,100,0,2,0,0,0,0,,MEDIUM,train
+Events,0,-1,1,1,80,2,18,0,0.7064390451755485,0,0,,MEDIUM,train
+Leave,0,2,,0,100,0,20,0,0,0,0,11,LOW,train
+General,0,,31,0,80,0,15,0,0,0,0,,LOW,train
+Events,0,-1,,1,100,0,20,0,0.9320651503855061,0,0,18,HIGH,train
+Leave,0,-2,,2,100,1,23,0,0,0,0,,MEDIUM,train
+Leave,0,-1,32,0,100,0,23,0,0,1,0,18,HIGH,train
+Scholarship Application,2,2,1,0,100,0,12,0,0,0,0,1,HIGH,train
+Student Registration and Admission,2,-1,,0,100,0,21,0,0,1,0,,MEDIUM,train
+Grievance Submission,0,,,1,100,1,11,0,0,0,0,,LOW,train
+Documents,1,23,32,1,100,2,23,0,0,1,1,19,MEDIUM,train
+Events,1,-1,1,2,100,2,16,0,0.6492973162227048,1,0,,HIGH,train
+Internship Application,0,-1,4,0,100,0,23,0,0,0,0,20,MEDIUM,train
+Documents,0,2,,2,65,2,17,0,0,0,1,1,MEDIUM,train
+Events,2,1,,0,100,0,3,0,0.40298350480249967,0,0,5,CRITICAL,train
+Documents,3,2,5,2,100,0,17,0,0,1,0,,CRITICAL,train
+Student Registration and Admission,0,4,2,0,100,1,3,0,0,0,0,,MEDIUM,train
+Documents,1,2,18,1,100,0,8,0,0,0,0,,MEDIUM,train
+General,0,2,,0,100,0,21,0,0,1,0,,MEDIUM,train
+Internship Application,2,0,2,0,100,0,8,0,0,0,0,,CRITICAL,train
+Student Registration and Admission,1,11,1,0,100,0,8,0,0,0,0,25,LOW,train
+Student Registration and Admission,1,,17,1,100,2,11,0,0,1,0,19,LOW,train
+Student Registration and Admission,1,,1,0,100,0,16,0,0,0,0,26,MEDIUM,train
+Internship Application,2,10,20,2,100,1,16,0,0,0,0,30,HIGH,train
+Internship Application,1,39,10,2,100,0,11,0,0,0,0,,MEDIUM,train
+Equipment Request,2,46,30,1,80,0,5,0,0,0,1,28,MEDIUM,train
+Purchasing,1,-1,3,2,100,2,21,1.1183139784250837,0,0,0,,HIGH,train
+Purchasing,0,,1,0,100,1,11,0.14277444918631602,0,0,0,,LOW,train
+General,1,4,2,2,65,0,8,0,0,0,0,14,MEDIUM,train
+Purchasing,1,45,20,2,80,0,17,0.9902348058111397,0,1,0,,HIGH,train
+Events,0,47,1,2,100,1,13,0,0.3799298277303841,0,0,16,LOW,train
+Documents,3,18,,2,80,0,23,0,0,0,0,,HIGH,train
+Membership,2,,1,1,100,0,6,0,0,1,0,,CRITICAL,train
+General,0,-2,1,2,80,1,10,0,0,1,0,,MEDIUM,train
+Events,0,43,31,1,80,0,18,0,0.9804211182248077,0,0,,MEDIUM,train
+Purchasing,2,2,28,2,100,0,18,0.7175230350038808,0,0,0,,CRITICAL,train
+Purchasing,0,-2,,1,100,0,13,0.9462800361108089,0,0,0,,MEDIUM,train
+General,1,38,2,2,80,0,5,0,0,0,0,,LOW,train
+Equipment Request,0,25,18,2,100,0,1,0,0,1,0,,MEDIUM,train
+Equipment Request,2,-2,4,2,80,0,16,0,0,0,0,,CRITICAL,train
+Equipment Request,0,1,,0,100,0,2,0,0,0,0,,MEDIUM,train
+Documents,3,-2,,0,100,0,22,0,0,0,0,,CRITICAL,train
+Purchasing,1,,3,0,100,0,21,1.2300268768615412,0,1,0,,MEDIUM,train
+Membership,1,3,,2,100,0,9,0,0,0,0,10,MEDIUM,train
+Purchasing,0,22,,1,80,0,20,0.3172119025080161,0,0,0,10,LOW,train
+Student Registration and Admission,0,23,29,2,100,0,17,0,0,0,0,,LOW,train
+Membership,1,33,,1,100,0,16,0,0,0,0,1,MEDIUM,train
+Documents,0,3,,1,100,0,0,0,0,0,0,23,MEDIUM,train
+Membership,0,2,,2,100,1,10,0,0,0,0,2,MEDIUM,train
+Student Registration and Admission,3,-1,,1,65,0,5,0,0,0,0,,CRITICAL,train
+Membership,2,2,1,0,100,0,22,0,0,0,0,,HIGH,train
+Internship Application,2,6,28,1,100,0,17,0,0,0,0,,CRITICAL,train
+Documents,0,1,,2,100,1,19,0,0,0,0,,MEDIUM,train
+Membership,0,22,,0,100,0,13,0,0,0,0,15,LOW,train
+Student Registration and Admission,0,0,19,1,80,0,8,0,0,0,0,,HIGH,train
+General,0,35,,1,80,0,17,0,0,0,0,0,LOW,train
+Membership,1,46,3,2,100,1,13,0,0,0,0,,LOW,train
+Internship Application,2,,,0,100,0,20,0,0,0,0,16,MEDIUM,train
+Membership,2,10,4,1,100,0,10,0,0,0,0,,MEDIUM,train
+Scholarship Application,1,2,1,1,100,2,13,0,0,0,0,,MEDIUM,train
+Grievance Submission,0,2,4,1,100,2,17,0,0,1,0,13,MEDIUM,train
+Student Registration and Admission,2,29,8,0,100,1,2,0,0,1,0,,MEDIUM,train
+Scholarship Application,2,25,1,0,100,2,14,0,0,0,0,,MEDIUM,train
+Internship Application,0,3,32,0,100,0,19,0,0,1,0,,MEDIUM,train
+Scholarship Application,0,-2,4,2,80,1,1,0,0,0,0,,MEDIUM,train
+Events,1,23,,2,65,0,5,0,0.09240897713818397,0,0,,MEDIUM,train
+Grievance Submission,0,0,5,2,100,0,18,0,0,1,0,,MEDIUM,train
+Grievance Submission,1,32,24,2,100,0,4,0,0,0,0,12,MEDIUM,train
+Events,0,3,24,0,100,0,5,0,0.14148906001730333,0,1,30,MEDIUM,train
+Leave,0,-1,4,1,100,2,11,0,0,0,0,26,MEDIUM,train
+Purchasing,3,0,,2,100,1,3,0.9184927977638974,0,1,0,,CRITICAL,train
+Purchasing,0,5,23,2,80,0,14,3.7906030795309884,0,0,0,17,MEDIUM,train
+Documents,2,-1,,2,100,0,20,0,0,0,0,,CRITICAL,train
+Student Registration and Admission,2,-1,,0,100,0,11,0,0,0,0,,HIGH,train
+Student Registration and Admission,2,1,2,1,100,0,10,0,0,1,0,,CRITICAL,train
+Internship Application,1,22,,1,100,0,12,0,0,0,0,24,MEDIUM,train
+Membership,2,43,,2,100,2,20,0,0,0,1,19,MEDIUM,train
+Equipment Request,1,,1,0,100,0,1,0,0,1,0,3,LOW,train
+Internship Application,2,34,,2,80,0,8,0,0,1,0,,MEDIUM,train
+Equipment Request,1,40,21,0,65,0,16,0,0,0,0,12,MEDIUM,train
+Membership,0,1,26,1,100,0,6,0,0,0,0,26,MEDIUM,train
+Grievance Submission,1,2,13,1,100,0,22,0,0,0,0,,HIGH,train
+Leave,1,3,1,1,100,0,5,0,0,0,0,,MEDIUM,train
+Events,0,41,,2,100,0,8,0,0.23529268708139406,0,0,,LOW,train
+Events,0,2,3,2,80,0,8,0,0.1520635361906607,1,0,13,MEDIUM,train
+Scholarship Application,1,15,,0,80,2,7,0,0,1,0,16,MEDIUM,train
+Scholarship Application,1,3,,2,100,0,20,0,0,1,0,30,MEDIUM,train
+Scholarship Application,1,4,19,0,100,0,9,0,0,0,0,22,HIGH,train
+Membership,0,40,3,2,100,0,0,0,0,0,0,4,LOW,train
+Purchasing,2,4,,2,80,1,6,0.7053184443823761,0,1,0,16,CRITICAL,train
+Equipment Request,1,-1,2,0,100,0,6,0,0,0,0,25,HIGH,train
+Internship Application,1,48,2,1,80,0,23,0,0,0,0,11,MEDIUM,train
+Documents,3,17,,1,100,1,15,0,0,0,0,,HIGH,train
+Purchasing,1,4,,2,100,2,9,0.41023908555549027,0,0,0,17,MEDIUM,train
+Grievance Submission,2,-2,34,0,100,0,22,0,0,0,0,2,CRITICAL,train
+Documents,2,3,,1,100,1,6,0,0,0,0,,HIGH,train
+Purchasing,0,29,4,0,100,0,18,0.3627891506816204,0,1,0,,MEDIUM,train
+Scholarship Application,1,3,2,0,100,0,2,0,0,0,0,19,HIGH,train
+Internship Application,0,10,22,1,100,0,14,0,0,0,0,,LOW,train
+Grievance Submission,1,-2,3,2,100,1,0,0,0,0,0,20,MEDIUM,train
+Scholarship Application,0,2,,2,65,0,11,0,0,0,0,,LOW,train
+General,2,1,12,2,100,0,12,0,0,0,1,,CRITICAL,train
+Grievance Submission,2,2,5,0,100,0,16,0,0,0,0,19,HIGH,train
+General,0,1,,0,100,0,12,0,0,0,0,,MEDIUM,train
+Purchasing,0,27,,2,100,0,6,1.0366108626114197,0,1,0,,MEDIUM,train
+Internship Application,2,47,14,1,65,0,14,0,0,0,0,,MEDIUM,train
+Leave,0,0,18,1,100,0,1,0,0,0,0,19,MEDIUM,train
+Grievance Submission,0,5,3,2,100,0,18,0,0,0,0,,MEDIUM,train
+Leave,0,31,,0,65,0,15,0,0,0,0,1,LOW,train
+Equipment Request,0,-1,10,2,65,0,14,0,0,1,0,,HIGH,train
+Documents,1,1,,2,100,0,0,0,0,0,0,,HIGH,train
+Internship Application,0,34,4,2,100,0,15,0,0,0,0,,LOW,train
+Documents,2,25,6,2,100,0,13,0,0,0,0,,HIGH,train
+General,0,,30,1,100,2,12,0,0,1,0,,LOW,train
+General,1,7,,0,100,0,3,0,0,0,0,,MEDIUM,train
+Documents,1,45,,1,100,2,15,0,0,0,0,,LOW,train
+Equipment Request,0,3,,1,100,0,3,0,0,0,0,,LOW,train
+Grievance Submission,0,37,33,1,80,0,1,0,0,0,0,,LOW,train
+Purchasing,1,12,,0,100,0,11,1.6523244022015744,0,0,1,10,MEDIUM,train
+Documents,1,3,,0,100,0,18,0,0,0,0,,HIGH,train
+Purchasing,1,13,27,0,80,0,6,0.7455442981327757,0,1,0,,MEDIUM,train
+General,1,1,,0,100,0,2,0,0,0,0,,HIGH,train
+Leave,1,2,,0,100,1,14,0,0,1,0,18,MEDIUM,train
+Purchasing,3,34,,2,100,0,11,0.5516182623323583,0,0,0,,HIGH,train
+General,1,4,1,1,100,2,12,0,0,0,1,17,MEDIUM,train
+Student Registration and Admission,0,2,3,2,100,0,3,0,0,1,0,30,MEDIUM,train
+Events,1,,,1,100,0,13,0,0.5768754262354723,0,0,,MEDIUM,train
+Grievance Submission,2,,13,2,100,0,3,0,0,0,0,19,HIGH,train
+Documents,0,18,,1,100,0,3,0,0,1,0,,LOW,train
+Grievance Submission,0,10,,1,80,2,6,0,0,0,0,,LOW,train
+Purchasing,0,,3,2,100,0,11,2.5458333825576203,0,0,0,18,MEDIUM,train
+Purchasing,2,43,4,1,100,1,14,0.617899445743001,0,1,0,,MEDIUM,train
+Events,2,-2,3,0,100,1,20,0,0.8719451493107653,0,0,,CRITICAL,train
+Documents,0,,4,1,100,0,6,0,0,0,0,,LOW,train
+Leave,0,5,1,1,80,1,17,0,0,0,0,28,LOW,train
+Purchasing,1,0,3,0,100,0,15,1.3757398936768106,0,0,0,20,HIGH,train
+Internship Application,1,2,2,0,100,0,0,0,0,0,0,22,MEDIUM,train
+Membership,0,,1,1,100,0,13,0,0,0,0,7,LOW,train
+Internship Application,1,-2,6,0,100,0,12,0,0,0,0,22,HIGH,train
+Membership,1,4,20,1,100,2,15,0,0,0,0,,MEDIUM,train
+General,1,3,19,0,80,0,14,0,0,0,0,29,HIGH,train
+Documents,1,2,3,1,100,1,2,0,0,0,0,24,MEDIUM,train
+Events,3,5,,1,100,0,2,0,0.3501438316145743,0,0,,CRITICAL,train
+Grievance Submission,1,48,2,0,65,0,0,0,0,0,1,0,LOW,train
+Internship Application,0,4,14,1,100,0,20,0,0,1,0,5,MEDIUM,train
+Documents,3,-1,29,2,100,1,11,0,0,0,0,30,CRITICAL,train
+Purchasing,2,1,10,2,100,0,4,0.4926980824975548,0,0,0,,CRITICAL,train
+Equipment Request,0,6,3,1,65,2,8,0,0,1,0,24,LOW,train
+Membership,0,24,3,0,80,0,15,0,0,0,0,,LOW,train
+Membership,2,,30,0,100,0,18,0,0,1,0,6,MEDIUM,train
+Membership,1,21,34,2,100,0,20,0,0,0,0,,HIGH,train
+Purchasing,0,18,27,2,100,0,9,3.2149801709359376,0,0,1,,LOW,train
+Internship Application,1,5,,0,100,0,5,0,0,0,0,,MEDIUM,train
+Student Registration and Admission,2,3,1,0,80,0,17,0,0,1,0,7,HIGH,train
+Events,0,-1,23,2,100,0,23,0,0.7448310785954056,1,0,27,HIGH,train
+Grievance Submission,0,5,,1,100,0,16,0,0,0,1,,MEDIUM,train
+Leave,0,-2,18,2,100,0,22,0,0,1,0,,HIGH,train
+Scholarship Application,0,1,18,2,100,1,14,0,0,0,0,20,MEDIUM,train
+Student Registration and Admission,0,2,2,2,100,0,10,0,0,1,0,,MEDIUM,train
+Internship Application,1,-2,3,2,100,0,19,0,0,0,0,,HIGH,train
+Scholarship Application,2,,,1,80,0,0,0,0,1,0,,HIGH,train
+Membership,2,5,2,0,80,0,21,0,0,0,0,8,MEDIUM,train
+Scholarship Application,3,1,28,1,80,0,10,0,0,0,0,,CRITICAL,train
+Events,3,0,3,0,100,0,7,0,0.40114563266301917,0,0,,CRITICAL,train
+Internship Application,0,28,,1,100,0,4,0,0,0,0,,LOW,train
+Student Registration and Admission,1,18,5,0,100,0,12,0,0,0,0,23,MEDIUM,train
+Grievance Submission,0,2,2,0,100,0,20,0,0,0,0,,MEDIUM,train
+Leave,2,5,,2,100,0,19,0,0,0,0,29,HIGH,train
+General,2,17,4,0,100,1,18,0,0,1,0,1,HIGH,train
+Grievance Submission,3,0,,0,100,0,4,0,0,0,0,6,CRITICAL,train
+General,1,19,,1,100,0,13,0,0,0,0,,LOW,train
+Student Registration and Admission,0,1,3,2,100,0,0,0,0,0,0,,HIGH,train
+Membership,0,4,10,0,100,0,15,0,0,0,0,,MEDIUM,train
+Internship Application,0,37,29,0,80,1,7,0,0,0,0,,LOW,train
+Equipment Request,2,27,,2,100,0,16,0,0,0,0,,HIGH,train
+Student Registration and Admission,0,46,1,1,100,0,17,0,0,0,0,,LOW,train
+Student Registration and Admission,0,34,10,1,100,0,14,0,0,0,0,,MEDIUM,train
+General,1,,11,1,65,0,1,0,0,1,0,8,MEDIUM,train
+General,1,49,28,2,65,2,9,0,0,0,0,,MEDIUM,train
+Internship Application,1,25,2,1,100,0,10,0,0,1,0,,MEDIUM,train
+Leave,1,11,11,1,100,0,0,0,0,0,0,,MEDIUM,train
+Documents,3,37,15,1,100,0,20,0,0,0,0,23,HIGH,train
+Scholarship Application,1,2,9,2,100,1,8,0,0,0,0,,MEDIUM,train
+Documents,0,21,,1,80,0,13,0,0,0,0,,LOW,train
+Grievance Submission,0,42,4,1,100,0,19,0,0,0,0,,LOW,train
+Purchasing,0,13,21,0,100,0,2,0.4502117710091238,0,1,0,24,MEDIUM,train
+Purchasing,3,-2,,0,100,0,11,0.7612462104382314,0,0,0,,CRITICAL,train
+Purchasing,0,3,1,1,100,1,9,0.896736843977757,0,0,0,,MEDIUM,train
+Documents,3,,2,2,100,0,19,0,0,0,1,,MEDIUM,train
+Events,1,5,1,2,80,1,9,0,0.22289459751459206,0,0,,MEDIUM,train
+Internship Application,3,18,1,0,100,0,14,0,0,0,0,1,CRITICAL,train
+Internship Application,0,-2,,1,100,2,14,0,0,0,0,,MEDIUM,train
+Student Registration and Admission,1,24,,2,100,1,7,0,0,0,0,20,LOW,train
+Scholarship Application,0,-1,31,2,80,0,16,0,0,0,0,,MEDIUM,train
+Grievance Submission,1,-2,,2,100,2,9,0,0,0,0,17,MEDIUM,train
+Purchasing,1,2,1,1,80,2,10,1.9075817934672878,0,1,0,,HIGH,train
+Equipment Request,2,-1,1,2,100,0,19,0,0,1,0,,CRITICAL,train
+Purchasing,3,-1,12,0,80,1,5,1.0481347100524527,0,0,0,1,CRITICAL,train
+Events,0,45,4,1,80,0,5,0,0.9544615379242053,1,0,,MEDIUM,train
+Membership,0,3,2,2,100,0,16,0,0,1,0,,MEDIUM,train
+Internship Application,2,30,,2,80,1,11,0,0,0,0,18,MEDIUM,train
+Membership,0,14,,0,100,0,17,0,0,0,0,18,LOW,train
+Membership,0,1,,0,100,0,23,0,0,0,0,,MEDIUM,train
+General,1,4,2,2,80,0,23,0,0,0,0,27,MEDIUM,train
+Membership,3,35,3,2,100,2,2,0,0,1,0,,CRITICAL,train
+Documents,2,23,16,1,80,1,11,0,0,1,0,7,MEDIUM,train
+Internship Application,0,-2,,2,100,1,8,0,0,1,0,,HIGH,train
+Events,1,5,,0,100,0,17,0,0.8106739116180973,0,0,,MEDIUM,train
+Membership,0,45,,2,100,1,2,0,0,0,0,,LOW,train
+Student Registration and Admission,1,2,,0,80,0,19,0,0,0,0,,MEDIUM,train
+Equipment Request,0,5,3,1,100,0,5,0,0,0,0,,LOW,train
+Events,0,-2,,2,100,0,19,0,0.29870060119192954,0,0,,MEDIUM,train
+Grievance Submission,0,36,4,1,100,1,22,0,0,0,0,6,LOW,validation
+Leave,1,,4,2,80,0,14,0,0,0,0,14,MEDIUM,validation
+Documents,0,-1,16,1,100,0,1,0,0,0,0,0,HIGH,validation
+Student Registration and Admission,1,-1,,2,100,0,16,0,0,0,0,2,HIGH,validation
+General,1,14,29,1,100,0,4,0,0,1,1,,MEDIUM,validation
+Student Registration and Admission,1,50,,1,100,0,19,0,0,0,0,,MEDIUM,validation
+Purchasing,0,5,3,0,80,2,23,0.5061496599731604,0,0,0,17,LOW,validation
+Documents,0,3,,0,65,0,17,0,0,0,0,20,MEDIUM,validation
+Grievance Submission,3,3,,1,100,0,10,0,0,0,0,,CRITICAL,validation
+Equipment Request,0,-1,25,1,65,1,6,0,0,0,0,,HIGH,validation
+Student Registration and Admission,1,,1,2,100,1,8,0,0,0,0,17,MEDIUM,validation
+Student Registration and Admission,1,-2,3,0,80,0,9,0,0,1,1,,HIGH,validation
+Documents,1,4,19,0,100,1,8,0,0,0,0,29,MEDIUM,validation
+Leave,0,34,2,1,100,1,12,0,0,0,0,29,LOW,validation
+Purchasing,0,49,2,2,100,0,13,0.24127368480871006,0,0,0,,LOW,validation
+Purchasing,1,-2,1,0,100,0,12,0.4677973839046451,0,0,0,,CRITICAL,validation
+Leave,1,46,,1,100,0,22,0,0,0,0,,LOW,validation
+Grievance Submission,0,1,1,1,80,2,3,0,0,1,0,,MEDIUM,validation
+Membership,0,1,,0,100,1,19,0,0,0,0,,MEDIUM,validation
+Membership,3,24,,1,80,0,15,0,0,0,0,,HIGH,validation
+Purchasing,1,40,4,1,65,1,18,0.6841928969427662,0,0,1,,LOW,validation
+Grievance Submission,0,9,,1,100,0,3,0,0,0,0,,LOW,validation
+Student Registration and Admission,3,3,,1,65,0,16,0,0,0,0,,HIGH,validation
+Internship Application,0,,14,0,100,1,16,0,0,0,1,,LOW,validation
+Grievance Submission,0,3,3,2,100,0,19,0,0,0,0,,MEDIUM,validation
+Grievance Submission,3,4,,0,100,0,8,0,0,1,0,,CRITICAL,validation
+Internship Application,2,,1,1,100,1,4,0,0,1,0,,MEDIUM,validation
+Leave,1,8,,1,100,2,1,0,0,0,0,22,LOW,validation
+Equipment Request,0,,15,0,100,0,5,0,0,1,0,23,LOW,validation
+Scholarship Application,2,11,30,1,100,0,12,0,0,0,0,,MEDIUM,validation
+Internship Application,0,,3,2,80,0,1,0,0,0,0,6,LOW,validation
+General,1,8,,0,100,0,5,0,0,0,0,12,LOW,validation
+Purchasing,0,1,10,2,100,0,16,0.3305445669408403,0,0,0,7,MEDIUM,validation
+Events,1,0,2,1,80,0,8,0,0.8144869846762904,1,0,23,CRITICAL,validation
+Purchasing,0,2,27,0,80,1,15,0.40617910333174545,0,0,0,,MEDIUM,validation
+Leave,2,4,,0,100,2,16,0,0,0,0,,HIGH,validation
+Membership,0,27,4,2,80,0,9,0,0,1,0,,LOW,validation
+Grievance Submission,1,3,3,2,80,2,13,0,0,0,0,,MEDIUM,validation
+Leave,1,0,26,2,100,0,2,0,0,0,0,,HIGH,validation
+Documents,3,1,1,2,65,0,6,0,0,1,0,,CRITICAL,validation
+General,0,44,1,2,100,0,23,0,0,0,0,,LOW,validation
+Membership,0,30,4,1,80,1,14,0,0,0,0,,LOW,validation
+Scholarship Application,1,,3,0,100,0,14,0,0,1,0,,MEDIUM,validation
+Scholarship Application,2,-1,,1,80,0,14,0,0,0,0,,CRITICAL,validation
+Leave,2,-1,31,1,100,0,21,0,0,0,0,,CRITICAL,validation
+General,0,2,22,1,80,0,7,0,0,1,0,,HIGH,validation
+Student Registration and Admission,3,3,,0,80,0,1,0,0,1,0,23,CRITICAL,validation
+General,0,0,17,1,100,0,18,0,0,0,0,29,MEDIUM,validation
+Student Registration and Admission,0,1,24,0,80,0,6,0,0,1,0,,HIGH,validation
+Student Registration and Admission,0,17,2,0,100,0,7,0,0,0,0,,LOW,validation
+Events,3,27,13,1,100,0,0,0,0.7053464949689012,0,0,,HIGH,validation
+Student Registration and Admission,1,11,,0,65,0,22,0,0,0,0,0,MEDIUM,validation
+Purchasing,1,-2,3,2,100,0,10,0.16249988651816516,0,0,0,,HIGH,validation
+Student Registration and Admission,2,4,,0,100,0,19,0,0,0,0,,MEDIUM,validation
+Membership,0,30,35,0,100,0,15,0,0,0,0,,LOW,validation
+Purchasing,2,-2,16,2,100,1,3,0.7308107726128467,0,0,0,25,CRITICAL,validation
+Leave,2,32,,2,100,0,5,0,0,0,0,,HIGH,validation
+Internship Application,0,43,17,0,100,1,19,0,0,0,0,,LOW,validation
+Student Registration and Admission,0,1,,1,100,0,17,0,0,0,0,,MEDIUM,validation
+Internship Application,0,,14,0,80,0,1,0,0,0,0,,LOW,validation
+Leave,0,2,2,1,100,0,12,0,0,0,0,0,MEDIUM,validation
+General,2,-1,4,0,100,0,3,0,0,0,0,,CRITICAL,validation
+General,0,4,7,0,100,0,3,0,0,0,0,22,MEDIUM,validation
+Student Registration and Admission,1,,3,1,80,0,3,0,0,0,0,28,MEDIUM,validation
+Internship Application,1,,5,2,65,0,0,0,0,1,0,,MEDIUM,validation
+Events,0,28,8,2,100,0,22,0,0.4837058245030046,0,0,30,LOW,validation
+Events,2,-2,,2,80,0,8,0,0.6829645911555203,1,0,,CRITICAL,validation
+Purchasing,2,1,,2,100,0,6,1.3654852567990374,0,0,0,,CRITICAL,validation
+Purchasing,0,-2,,1,100,1,8,1.2397707254453094,0,0,1,23,MEDIUM,validation
+Purchasing,1,21,23,0,65,2,8,0.34666123742496774,0,0,0,,MEDIUM,validation
+Equipment Request,0,28,32,2,100,0,0,0,0,1,0,,MEDIUM,validation
+Leave,0,4,,2,100,0,8,0,0,0,0,0,MEDIUM,validation
+Events,0,5,1,2,80,0,22,0,0.7937487941438964,0,0,,MEDIUM,validation
+Student Registration and Admission,0,29,35,1,80,0,3,0,0,1,1,,MEDIUM,validation
+Membership,0,24,,0,100,0,1,0,0,1,0,,MEDIUM,validation
+Leave,3,2,2,0,65,1,13,0,0,1,0,,CRITICAL,validation
+Scholarship Application,1,4,4,1,80,0,22,0,0,0,0,,MEDIUM,validation
+Equipment Request,0,,20,2,65,0,11,0,0,0,0,7,LOW,validation
+General,0,47,23,2,65,0,17,0,0,0,0,,LOW,validation
+Events,1,-1,10,2,100,0,23,0,0.8187521860164668,0,0,15,CRITICAL,validation
+Internship Application,0,20,24,0,100,2,4,0,0,0,0,,LOW,validation
+General,0,2,19,2,100,0,20,0,0,0,0,,MEDIUM,validation
+Events,2,29,,0,100,0,4,0,0.24736027833418717,0,0,,MEDIUM,validation
+Membership,0,3,2,2,100,0,3,0,0,0,0,,MEDIUM,validation
+Scholarship Application,1,2,2,2,100,0,14,0,0,0,0,,MEDIUM,validation
+Grievance Submission,3,4,4,0,80,0,13,0,0,1,0,18,CRITICAL,validation
+General,1,2,1,2,100,0,6,0,0,1,0,,HIGH,validation
+Events,0,4,,1,100,2,3,0,0.07826351209746607,1,0,,MEDIUM,validation
+Grievance Submission,2,27,1,2,100,0,19,0,0,0,0,,HIGH,validation
+Internship Application,0,3,1,0,65,0,19,0,0,0,0,,MEDIUM,validation
+Internship Application,2,14,,2,100,0,15,0,0,0,0,25,MEDIUM,validation
+Equipment Request,0,43,26,0,100,0,0,0,0,0,0,,LOW,validation
+Leave,0,33,,0,100,0,18,0,0,0,0,,LOW,validation
+Membership,2,2,2,0,100,0,20,0,0,0,0,20,CRITICAL,validation
+Documents,1,-1,11,1,100,0,19,0,0,0,0,,HIGH,validation
+Purchasing,1,24,4,1,100,0,9,2.96214651980436,0,1,0,12,MEDIUM,validation
+Grievance Submission,1,4,4,0,100,0,19,0,0,0,0,,HIGH,validation
+Student Registration and Admission,2,50,,0,100,0,18,0,0,0,0,24,MEDIUM,validation
+Documents,1,29,23,0,100,0,19,0,0,0,0,,MEDIUM,validation
+Membership,0,-1,4,0,100,0,3,0,0,0,0,0,MEDIUM,validation
+Internship Application,1,1,,1,100,0,20,0,0,0,0,,MEDIUM,validation
+Grievance Submission,3,44,2,2,80,1,16,0,0,0,0,,MEDIUM,validation
+Student Registration and Admission,1,-1,34,1,65,1,6,0,0,0,0,26,CRITICAL,validation
+Student Registration and Admission,1,0,1,2,100,0,1,0,0,0,0,17,HIGH,validation
+Purchasing,2,2,23,1,65,0,13,0.8110142306021997,0,1,0,,CRITICAL,validation
+General,1,3,,0,80,0,1,0,0,0,0,,MEDIUM,validation
+Leave,1,38,4,1,100,0,16,0,0,1,0,,MEDIUM,validation
+Documents,0,2,15,1,100,0,7,0,0,0,0,,HIGH,validation
+Purchasing,0,42,2,2,100,0,10,1.8173793559881612,0,0,0,,MEDIUM,validation
+Membership,0,3,18,0,100,2,6,0,0,0,0,19,MEDIUM,validation
+Student Registration and Admission,1,5,,1,100,0,1,0,0,0,0,8,MEDIUM,validation
+Events,0,2,9,1,100,0,21,0,0.30383826501647027,0,0,6,MEDIUM,validation
+Grievance Submission,2,37,,1,80,1,23,0,0,0,0,7,MEDIUM,validation
+Leave,3,41,3,2,100,1,11,0,0,0,0,,HIGH,validation
+Equipment Request,1,-1,,2,100,0,7,0,0,0,1,12,HIGH,validation
+Membership,1,,34,1,100,0,17,0,0,0,0,,HIGH,validation
+Student Registration and Admission,0,2,6,0,100,0,8,0,0,0,1,,MEDIUM,validation
+Student Registration and Admission,2,44,32,2,65,0,14,0,0,0,0,8,MEDIUM,validation
+Membership,0,33,,2,100,0,5,0,0,0,0,10,LOW,validation
+Equipment Request,0,47,13,2,80,0,14,0,0,0,0,,LOW,validation
+General,0,,13,0,100,1,15,0,0,0,0,,LOW,validation
+Membership,2,3,,2,100,2,23,0,0,0,0,22,HIGH,validation
+Events,0,2,4,1,100,0,11,0,0.7908647689598534,0,0,,MEDIUM,validation
+Scholarship Application,3,2,,1,100,1,9,0,0,0,0,,CRITICAL,validation
+Events,1,27,1,0,100,0,2,0,0.5412641900369867,0,0,,MEDIUM,validation
+Scholarship Application,2,2,3,1,100,0,5,0,0,0,0,,HIGH,validation
+Events,1,1,28,0,100,0,18,0,0.13650176785950774,0,0,15,HIGH,validation
+Leave,0,5,10,1,100,2,14,0,0,0,0,,LOW,validation
+Leave,2,14,15,1,80,0,0,0,0,0,1,,MEDIUM,validation
+Documents,0,42,24,0,80,1,14,0,0,1,0,,LOW,validation
+Internship Application,0,13,,0,100,0,1,0,0,0,0,,LOW,validation
+Leave,2,4,32,0,100,1,15,0,0,0,0,,MEDIUM,validation
+Documents,2,5,29,2,65,1,16,0,0,0,0,21,CRITICAL,validation
+Student Registration and Admission,0,11,,2,80,1,12,0,0,0,0,16,LOW,validation
+Student Registration and Admission,2,25,,1,80,1,11,0,0,0,0,25,LOW,validation
+Purchasing,0,48,4,0,100,0,3,0.17747811521862358,0,0,0,18,LOW,validation
+Events,1,2,4,2,100,1,4,0,0.7825557083834174,0,0,11,HIGH,validation
+Events,3,5,1,0,100,0,1,0,0.452491365804354,0,0,9,CRITICAL,validation
+General,0,35,4,0,100,0,5,0,0,0,0,,LOW,validation
+Internship Application,1,31,,2,100,0,14,0,0,0,0,22,MEDIUM,validation
+Events,2,-1,1,2,100,1,4,0,0.4212053870209512,0,0,,CRITICAL,validation
+Student Registration and Admission,1,3,35,2,100,1,18,0,0,0,1,,MEDIUM,validation
+Internship Application,0,-1,,0,100,0,5,0,0,0,0,29,MEDIUM,validation
+Internship Application,0,-1,10,0,65,1,2,0,0,0,0,,HIGH,validation
+General,0,14,1,1,100,0,17,0,0,0,0,,LOW,validation
+Events,2,-2,29,2,100,0,1,0,0.8545787199119631,0,0,23,CRITICAL,validation
+Scholarship Application,2,47,1,0,100,1,21,0,0,0,0,,MEDIUM,validation
+Events,1,21,,0,65,2,7,0,0.5281117389836865,0,0,,LOW,validation
+Grievance Submission,1,1,2,1,100,0,3,0,0,0,1,,HIGH,validation
+General,3,23,,1,100,0,2,0,0,0,0,,HIGH,validation
+Membership,1,5,1,0,100,0,13,0,0,1,0,,MEDIUM,validation
+Membership,1,50,,1,100,0,22,0,0,0,0,,MEDIUM,validation
+Equipment Request,2,21,26,0,100,0,15,0,0,0,1,,MEDIUM,validation
+Scholarship Application,1,,3,2,100,0,2,0,0,0,1,,MEDIUM,validation
+Membership,0,31,,1,80,0,20,0,0,0,0,17,LOW,validation
+Leave,1,2,5,1,100,0,14,0,0,1,0,21,MEDIUM,validation
+Equipment Request,0,2,3,1,80,0,22,0,0,1,0,,MEDIUM,validation
+Student Registration and Admission,0,19,,1,100,1,16,0,0,0,0,,LOW,validation
+Leave,0,5,27,2,100,0,7,0,0,0,1,,MEDIUM,validation
+Student Registration and Admission,2,-1,20,0,80,2,7,0,0,0,0,,CRITICAL,validation
+Equipment Request,0,12,28,1,80,0,12,0,0,0,0,,LOW,validation
+Internship Application,0,4,9,0,80,0,12,0,0,0,0,,MEDIUM,validation
+Student Registration and Admission,1,11,3,1,100,0,1,0,0,0,0,16,LOW,validation
+Scholarship Application,0,,4,2,100,2,8,0,0,0,0,,LOW,validation
+Student Registration and Admission,0,5,27,0,100,0,14,0,0,0,0,,MEDIUM,validation
+Membership,0,2,2,0,65,0,17,0,0,0,0,,MEDIUM,validation
+Internship Application,0,27,2,2,100,0,16,0,0,0,0,,LOW,validation
+Events,1,0,1,1,100,0,8,0,0.5546353202735326,1,0,,HIGH,validation
+Leave,1,39,23,2,100,0,21,0,0,1,0,,HIGH,validation
+Leave,0,43,,1,100,0,7,0,0,0,0,,LOW,validation
+Leave,0,8,1,0,100,0,16,0,0,1,0,,LOW,validation
+Documents,2,4,3,1,80,1,19,0,0,0,0,21,HIGH,validation
+Documents,0,0,15,0,100,0,6,0,0,0,0,,MEDIUM,validation
+Grievance Submission,3,2,10,0,100,0,16,0,0,0,0,21,CRITICAL,validation
+Internship Application,0,4,,0,100,0,2,0,0,0,1,12,LOW,validation
+Grievance Submission,0,40,4,2,100,0,1,0,0,1,0,,LOW,validation
+Membership,0,4,22,2,80,0,2,0,0,1,0,,MEDIUM,validation
+Purchasing,0,-2,,1,100,0,14,1.3575555917094217,0,0,0,,HIGH,validation
+Membership,1,1,,1,100,0,23,0,0,0,0,,HIGH,validation
+Documents,2,-2,24,0,65,2,16,0,0,0,1,27,CRITICAL,validation
+Documents,0,19,,2,100,0,21,0,0,0,0,,LOW,validation
+Purchasing,0,0,,2,100,1,15,0.4174279931324541,0,0,0,29,MEDIUM,validation
+Equipment Request,0,3,2,2,100,1,21,0,0,1,0,,MEDIUM,validation
+Purchasing,0,16,1,1,100,0,8,0.37622661553576725,0,0,1,,LOW,validation
+Documents,0,2,1,1,65,0,5,0,0,0,1,,MEDIUM,validation
+Leave,1,20,3,0,100,0,4,0,0,0,0,,LOW,validation
+Documents,1,33,1,2,100,2,3,0,0,0,0,7,MEDIUM,validation
+Events,0,21,24,1,100,0,19,0,0.5505998506657843,0,0,,LOW,validation
+Equipment Request,0,0,1,1,100,1,1,0,0,0,0,,MEDIUM,validation
+General,0,27,,1,80,0,11,0,0,0,0,,LOW,validation
+Membership,0,0,3,1,100,1,23,0,0,0,0,7,MEDIUM,validation
+Grievance Submission,3,3,6,1,100,0,20,0,0,0,0,28,CRITICAL,validation
+Documents,0,0,18,2,100,2,13,0,0,1,0,19,MEDIUM,validation
+Grievance Submission,0,46,18,0,65,0,1,0,0,1,1,7,LOW,validation
+Internship Application,0,25,23,1,80,0,15,0,0,1,0,,LOW,validation
+Internship Application,0,18,4,0,100,1,1,0,0,0,0,0,LOW,validation
+Internship Application,0,48,,2,100,0,12,0,0,0,0,,LOW,validation
+Internship Application,2,4,2,1,80,2,19,0,0,0,0,16,MEDIUM,validation
+Scholarship Application,2,9,,0,100,0,7,0,0,0,0,,MEDIUM,validation
+Membership,0,2,4,0,100,0,15,0,0,1,0,,MEDIUM,validation
+Documents,0,-1,30,1,65,1,1,0,0,1,0,,MEDIUM,validation
+Events,0,-2,,0,100,2,4,0,0.3022777986374017,0,1,15,MEDIUM,validation
+Grievance Submission,0,0,11,2,100,0,4,0,0,0,0,,HIGH,validation
+Grievance Submission,1,17,1,2,100,2,9,0,0,0,1,19,LOW,validation
+Internship Application,1,10,2,0,100,1,17,0,0,0,0,27,LOW,validation
+Events,2,18,3,0,100,0,15,0,0.3484273230165831,1,0,,MEDIUM,validation
+Leave,1,5,,1,80,1,11,0,0,1,0,,HIGH,validation
+Leave,1,1,,0,100,0,1,0,0,0,0,,HIGH,validation
+Membership,2,23,2,2,100,0,21,0,0,0,0,28,MEDIUM,validation
+Equipment Request,0,-2,20,1,100,0,2,0,0,0,0,,MEDIUM,validation
+Grievance Submission,1,25,29,1,100,1,12,0,0,0,0,16,MEDIUM,validation
+Documents,0,10,,1,65,1,11,0,0,1,0,27,LOW,validation
+Scholarship Application,0,5,34,2,100,0,0,0,0,0,0,,MEDIUM,validation
+Internship Application,2,36,2,0,100,0,16,0,0,1,0,,MEDIUM,validation
+General,1,5,9,1,100,0,2,0,0,0,0,,MEDIUM,validation
+Membership,0,35,2,0,100,0,10,0,0,0,0,,MEDIUM,validation
+General,0,2,4,2,65,0,13,0,0,0,1,,MEDIUM,validation
+Purchasing,0,,,0,100,0,22,2.2339387814492375,0,1,0,11,LOW,validation
+Grievance Submission,2,42,,2,100,0,16,0,0,1,0,8,MEDIUM,validation
+Membership,1,-2,,0,100,0,18,0,0,0,0,,MEDIUM,validation
+Grievance Submission,0,,,1,100,0,14,0,0,0,0,,LOW,validation
+Leave,2,5,11,0,100,0,6,0,0,0,0,,HIGH,validation
+Grievance Submission,2,3,2,1,100,0,13,0,0,0,0,,CRITICAL,validation
+Equipment Request,1,0,3,1,80,0,13,0,0,0,0,29,HIGH,validation
+Internship Application,1,-2,,0,100,1,17,0,0,0,0,,HIGH,validation
+Events,0,0,14,1,100,0,7,0,0.6466881513788166,0,0,,HIGH,validation
+Internship Application,1,3,4,0,80,0,11,0,0,0,0,,CRITICAL,validation
+Grievance Submission,2,-1,1,0,100,0,22,0,0,0,0,,HIGH,validation
+Student Registration and Admission,2,3,24,2,65,0,15,0,0,1,0,16,HIGH,validation
+Events,1,,,1,100,1,16,0,0.3663547613725284,0,0,3,MEDIUM,validation
+Documents,2,2,,2,65,0,13,0,0,0,0,,CRITICAL,validation
+Documents,0,3,,0,100,1,8,0,0,0,0,,LOW,validation
+Scholarship Application,1,5,15,2,100,0,11,0,0,0,0,19,HIGH,validation
+Purchasing,1,21,30,1,100,0,17,0.8802433322293071,0,0,0,11,MEDIUM,validation
+Purchasing,0,15,26,0,100,1,16,0.8730729599075426,0,0,0,,MEDIUM,validation
+Student Registration and Admission,0,38,1,1,100,1,16,0,0,0,0,26,LOW,validation
+Internship Application,2,3,2,1,100,0,5,0,0,0,0,4,HIGH,validation
+Events,1,-1,4,0,100,0,6,0,0.5207840187842715,1,0,1,CRITICAL,validation
+Student Registration and Admission,0,27,,2,100,0,13,0,0,1,0,16,LOW,validation
+Scholarship Application,0,,10,0,100,0,21,0,0,0,0,,LOW,validation
+Scholarship Application,0,10,,0,100,0,3,0,0,0,0,,LOW,validation
+Documents,0,1,9,2,100,0,22,0,0,0,0,26,HIGH,validation
+Student Registration and Admission,0,-1,1,1,100,2,10,0,0,0,0,,MEDIUM,validation
+Equipment Request,2,2,,1,100,2,14,0,0,1,0,6,HIGH,validation
+Documents,3,21,9,2,100,2,16,0,0,0,0,24,HIGH,validation
+Membership,2,7,18,0,100,0,15,0,0,0,0,0,HIGH,validation
+General,0,50,,2,100,0,16,0,0,0,0,,LOW,validation
+Equipment Request,2,48,27,2,100,0,11,0,0,0,0,5,HIGH,validation
+Events,1,27,,1,100,0,17,0,0.2960581487478403,1,0,25,MEDIUM,validation
+Scholarship Application,0,-2,,2,65,0,15,0,0,0,0,,MEDIUM,validation
+Purchasing,3,23,22,2,100,0,8,0.6816361096779504,0,0,0,,CRITICAL,validation
+Membership,0,0,2,0,80,1,22,0,0,0,0,,MEDIUM,validation
+Grievance Submission,0,36,1,0,80,2,19,0,0,0,0,,LOW,validation
+Equipment Request,0,-2,1,0,100,0,17,0,0,0,0,,LOW,validation
+Scholarship Application,1,2,3,0,100,0,7,0,0,0,0,,MEDIUM,validation
+Purchasing,1,-2,18,0,80,0,2,0.2701601660565268,0,0,0,5,CRITICAL,validation
+Purchasing,2,2,15,0,100,0,7,0.6025348071926591,0,0,0,14,CRITICAL,validation
+Internship Application,1,5,,0,100,0,14,0,0,0,0,,MEDIUM,validation
+Purchasing,3,-1,3,1,65,0,20,0.7970302148339186,0,1,0,,CRITICAL,validation
+Equipment Request,2,17,,0,100,0,17,0,0,0,1,,MEDIUM,validation
+Internship Application,0,22,3,1,100,0,8,0,0,1,0,,LOW,validation
+Leave,0,3,22,2,100,0,1,0,0,1,0,,MEDIUM,validation
+Purchasing,2,39,26,0,100,1,13,0.560334147356814,0,0,0,3,HIGH,validation
+Membership,1,13,13,1,100,1,16,0,0,0,0,14,MEDIUM,validation
+Grievance Submission,3,21,,0,100,0,15,0,0,0,0,,HIGH,validation
+Equipment Request,2,47,18,0,100,1,18,0,0,0,0,,HIGH,validation
+Purchasing,2,4,,0,100,1,3,0.6541694209495318,0,1,0,,HIGH,validation
+Membership,2,0,,2,100,1,22,0,0,1,0,,CRITICAL,validation
+Membership,2,29,,2,100,0,19,0,0,1,1,0,MEDIUM,validation
+Membership,2,49,1,0,100,0,13,0,0,0,0,,MEDIUM,validation
+Events,0,13,3,0,100,2,19,0,0.003009975392915143,0,0,14,LOW,test
+Student Registration and Admission,0,-2,1,0,100,0,15,0,0,1,0,,HIGH,test
+Equipment Request,0,17,,2,80,2,10,0,0,1,0,4,LOW,test
+General,3,2,,0,80,0,3,0,0,0,0,,CRITICAL,test
+Events,0,5,,1,100,0,15,0,0.2783931779671882,1,0,,LOW,test
+Scholarship Application,0,2,,2,100,0,22,0,0,1,0,,MEDIUM,test
+Internship Application,0,13,1,0,100,0,11,0,0,0,0,28,LOW,test
+Documents,1,35,27,2,80,0,5,0,0,0,0,,MEDIUM,test
+General,1,37,,0,100,0,17,0,0,0,0,,LOW,test
+Leave,0,27,4,0,100,0,12,0,0,0,0,,LOW,test
+General,0,2,3,0,80,0,11,0,0,0,0,,MEDIUM,test
+Leave,2,44,3,0,100,0,20,0,0,1,0,18,MEDIUM,test
+Grievance Submission,3,,17,2,80,0,4,0,0,0,0,,CRITICAL,test
+Equipment Request,2,43,33,0,100,0,3,0,0,1,0,30,HIGH,test
+Equipment Request,0,,,0,100,2,23,0,0,0,0,20,LOW,test
+Internship Application,1,,24,2,100,2,9,0,0,0,1,,MEDIUM,test
+Documents,2,-2,2,0,100,0,21,0,0,0,0,14,HIGH,test
+Equipment Request,2,4,,2,100,0,5,0,0,0,0,,HIGH,test
+Purchasing,3,29,,2,100,2,19,0.3130396997029587,0,1,1,,HIGH,test
+Purchasing,2,5,,0,100,0,13,2.9171573816028027,0,0,0,,HIGH,test
+Grievance Submission,2,3,,0,100,0,16,0,0,1,0,22,HIGH,test
+Student Registration and Admission,1,-2,24,0,100,0,11,0,0,0,0,,HIGH,test
+Scholarship Application,3,21,,2,100,0,17,0,0,0,0,,MEDIUM,test
+Scholarship Application,0,3,2,2,100,1,23,0,0,0,0,0,MEDIUM,test
+Student Registration and Admission,0,40,4,1,100,0,12,0,0,0,0,,MEDIUM,test
+Internship Application,1,4,1,2,100,0,21,0,0,0,0,21,MEDIUM,test
+General,0,3,2,2,80,2,3,0,0,0,0,26,MEDIUM,test
+Leave,3,17,27,2,100,0,23,0,0,0,0,,CRITICAL,test
+Purchasing,0,-2,29,0,100,0,8,0.9506751845196569,0,0,0,,HIGH,test
+Student Registration and Admission,0,29,1,1,100,0,16,0,0,0,0,,LOW,test
+General,3,4,,1,100,0,7,0,0,0,0,,HIGH,test
+Equipment Request,3,-2,4,1,80,1,22,0,0,0,0,,CRITICAL,test
+Events,2,-1,4,0,100,1,12,0,0.7158756959886804,0,0,,HIGH,test
+Membership,0,2,33,1,100,0,2,0,0,0,0,,HIGH,test
+Membership,0,39,18,2,100,0,23,0,0,0,0,,LOW,test
+Membership,1,9,3,1,100,0,19,0,0,1,0,,HIGH,test
+Leave,2,,28,1,100,0,18,0,0,1,1,,HIGH,test
+Documents,0,,,1,100,0,0,0,0,0,0,7,LOW,test
+Equipment Request,2,-1,3,1,100,0,23,0,0,1,0,,CRITICAL,test
+Equipment Request,1,1,8,1,65,0,20,0,0,0,0,,CRITICAL,test
+Events,0,6,32,0,100,1,13,0,0.9783726443501721,0,0,,MEDIUM,test
+Documents,0,42,,0,100,2,18,0,0,0,0,6,LOW,test
+Documents,0,,26,0,80,0,21,0,0,0,0,,LOW,test
+Scholarship Application,3,0,7,2,80,0,20,0,0,0,0,,CRITICAL,test
+Internship Application,3,47,,1,80,0,7,0,0,0,0,26,HIGH,test
+Leave,1,1,35,1,100,0,11,0,0,0,0,26,HIGH,test
+Grievance Submission,1,1,,1,100,0,6,0,0,0,0,,MEDIUM,test
+Leave,0,44,,2,100,2,23,0,0,0,0,,LOW,test
+Events,3,3,,0,100,0,17,0,0.8729620574031576,0,0,18,CRITICAL,test
+Membership,0,,35,1,100,0,10,0,0,0,0,,LOW,test
+Documents,0,50,17,1,100,0,5,0,0,0,0,16,MEDIUM,test
+Internship Application,1,4,,1,100,0,9,0,0,0,0,,MEDIUM,test
+Grievance Submission,0,5,,0,100,0,3,0,0,0,0,,LOW,test
+Scholarship Application,0,,5,1,100,0,9,0,0,1,0,,LOW,test
+Leave,1,5,,1,100,1,23,0,0,0,0,16,MEDIUM,test
+Internship Application,0,7,3,0,100,0,6,0,0,1,0,,LOW,test
+General,3,50,,1,100,0,14,0,0,1,0,,HIGH,test
+Grievance Submission,1,2,3,0,100,0,8,0,0,0,1,,MEDIUM,test
+Equipment Request,0,8,1,2,80,2,20,0,0,1,0,,LOW,test
+Events,2,-2,2,0,100,0,6,0,0.4503778709594255,0,1,20,HIGH,test
+Documents,0,2,3,1,80,2,19,0,0,0,0,,MEDIUM,test
+Membership,0,26,1,2,80,0,17,0,0,0,0,30,LOW,test
+General,1,48,13,0,100,1,1,0,0,0,0,30,MEDIUM,test
+Membership,3,-2,,2,100,0,11,0,0,0,0,,CRITICAL,test
+Internship Application,0,2,4,1,100,0,15,0,0,1,1,,MEDIUM,test
+Purchasing,1,4,4,2,100,0,8,0.8287666652818679,0,0,0,,CRITICAL,test
+Documents,1,14,,0,100,0,10,0,0,0,0,,LOW,test
+Purchasing,1,,,2,100,0,6,1.5331301449876864,0,0,0,,MEDIUM,test
+Internship Application,0,-1,,2,100,0,0,0,0,0,0,,MEDIUM,test
+Equipment Request,2,45,3,1,100,0,17,0,0,0,0,4,HIGH,test
+Events,0,4,23,0,100,0,2,0,0.3825019207551609,1,0,,MEDIUM,test
+Student Registration and Admission,2,2,15,0,100,0,9,0,0,0,0,,CRITICAL,test
+Scholarship Application,0,-2,,1,100,0,22,0,0,0,0,18,MEDIUM,test
+Student Registration and Admission,0,24,,0,80,1,19,0,0,1,0,,LOW,test
+General,0,26,3,1,65,0,6,0,0,1,0,2,LOW,test
+Purchasing,1,-1,11,1,80,0,1,1.4511080040986237,0,0,0,3,HIGH,test
+Purchasing,1,30,,0,80,0,16,0.6642146435002989,0,0,0,,LOW,test
+Purchasing,1,-1,15,2,100,0,9,0.3356277914796275,0,0,0,27,HIGH,test
+Student Registration and Admission,3,-1,3,1,100,0,17,0,0,1,1,,CRITICAL,test
+Student Registration and Admission,3,50,,1,100,0,16,0,0,1,0,,HIGH,test
+Scholarship Application,3,26,9,1,100,0,16,0,0,0,0,,CRITICAL,test
+Membership,1,,,0,80,0,15,0,0,0,0,,LOW,test
+Purchasing,0,2,12,0,100,0,17,0.5047072867915791,0,1,0,,MEDIUM,test
+Leave,0,17,3,0,100,0,11,0,0,0,0,8,LOW,test
+Events,1,14,2,0,65,1,22,0,0.4113177682151089,1,0,,MEDIUM,test
+General,2,-2,,2,80,0,13,0,0,0,0,9,CRITICAL,test
+Scholarship Application,0,,4,2,100,0,9,0,0,1,0,,LOW,test
+Leave,2,5,,1,80,0,0,0,0,0,0,,HIGH,test
+Equipment Request,3,5,16,0,100,0,18,0,0,1,1,,CRITICAL,test
+Membership,0,3,4,2,100,2,12,0,0,0,0,11,MEDIUM,test
+Documents,0,4,4,0,100,0,23,0,0,0,0,10,MEDIUM,test
+Documents,0,50,1,0,100,1,14,0,0,0,0,,LOW,test
+Internship Application,0,43,28,1,100,0,9,0,0,1,1,,MEDIUM,test
+Purchasing,0,47,3,1,100,0,10,0.5460056781790822,0,0,0,22,MEDIUM,test
+Equipment Request,2,2,4,1,100,0,11,0,0,0,0,,HIGH,test
+Membership,1,2,,2,100,0,1,0,0,0,0,,HIGH,test
+General,1,,,0,80,0,0,0,0,0,1,29,LOW,test
+Leave,0,25,,2,100,0,17,0,0,0,0,10,LOW,test
+Events,0,,6,1,100,1,16,0,0.12755101594827534,1,0,,LOW,test
+Events,1,-2,18,0,100,0,9,0,0.684744120270845,0,0,,CRITICAL,test
+Purchasing,0,4,2,1,100,0,10,0.4141124881775311,0,0,0,,MEDIUM,test
+Grievance Submission,0,,10,0,100,0,5,0,0,1,0,,LOW,test
+Documents,0,-2,,2,100,0,3,0,0,1,0,,MEDIUM,test
+Purchasing,0,39,,2,65,0,17,2.4222766682886125,0,0,0,0,MEDIUM,test
+Grievance Submission,2,35,3,2,100,1,16,0,0,0,1,25,MEDIUM,test
+Grievance Submission,0,33,27,2,100,0,14,0,0,0,0,,MEDIUM,test
+Documents,0,1,12,1,100,0,1,0,0,0,0,,MEDIUM,test
+Documents,1,,,0,100,0,16,0,0,0,0,30,LOW,test
+Membership,0,5,1,0,100,1,14,0,0,0,0,,LOW,test
+Events,1,-2,1,0,65,0,4,0,0.07653081438141673,0,0,5,HIGH,test
+Scholarship Application,0,14,,0,100,0,5,0,0,0,0,,LOW,test
+Membership,0,41,4,2,80,0,5,0,0,0,0,,LOW,test
+Purchasing,0,1,3,1,100,0,19,0.5578248700301714,0,1,0,1,HIGH,test
+Scholarship Application,2,42,1,2,100,0,2,0,0,0,0,,MEDIUM,test
+Equipment Request,0,6,,2,100,0,20,0,0,0,0,,LOW,test
+Leave,0,,35,0,80,1,1,0,0,0,0,,LOW,test
+Membership,0,23,,0,100,0,13,0,0,0,0,,LOW,test
+Internship Application,0,4,,1,100,1,8,0,0,0,0,,LOW,test
+Membership,1,3,32,2,100,0,13,0,0,0,0,,HIGH,test
+Student Registration and Admission,0,1,4,1,100,0,9,0,0,0,0,,MEDIUM,test
+Leave,2,0,,1,100,0,8,0,0,0,0,1,CRITICAL,test
+Internship Application,0,-1,,0,100,0,18,0,0,0,0,11,MEDIUM,test
+Grievance Submission,2,19,16,1,100,0,9,0,0,0,0,,MEDIUM,test
+Scholarship Application,0,-2,,0,80,2,19,0,0,0,0,14,MEDIUM,test
+Equipment Request,1,0,1,1,80,0,5,0,0,0,0,,MEDIUM,test
+Student Registration and Admission,0,-2,,1,100,0,17,0,0,0,0,,MEDIUM,test
+Scholarship Application,0,0,,1,100,0,20,0,0,0,0,,MEDIUM,test
+Documents,0,29,4,1,80,0,19,0,0,1,0,2,LOW,test
+Student Registration and Admission,0,-1,8,0,100,1,14,0,0,1,1,,MEDIUM,test
+Leave,3,6,4,2,100,1,22,0,0,1,0,,CRITICAL,test
+Membership,2,17,33,2,65,0,13,0,0,0,1,,HIGH,test
+Student Registration and Admission,2,1,9,0,100,0,0,0,0,0,0,,HIGH,test
+Purchasing,0,44,,0,100,1,4,0.9265479641863928,0,0,0,,LOW,test
+Student Registration and Admission,0,,2,0,100,2,18,0,0,0,1,,LOW,test
+General,1,,12,0,100,0,0,0,0,0,0,13,MEDIUM,test
+Student Registration and Admission,0,2,2,2,65,0,9,0,0,1,0,,MEDIUM,test
+General,0,34,33,0,80,0,18,0,0,1,0,21,LOW,test
+Membership,3,,,1,100,0,8,0,0,0,1,,HIGH,test
+Grievance Submission,0,32,17,1,100,0,0,0,0,0,0,,LOW,test
+General,2,29,2,1,100,1,19,0,0,0,0,,MEDIUM,test
+Grievance Submission,0,-2,3,0,100,0,11,0,0,0,0,,MEDIUM,test
+Membership,1,36,,1,100,0,22,0,0,1,0,18,MEDIUM,test
+Student Registration and Admission,0,0,31,0,100,0,16,0,0,0,0,,MEDIUM,test
+Documents,2,-1,24,2,100,0,13,0,0,0,0,,CRITICAL,test
+Scholarship Application,2,25,,2,100,0,17,0,0,0,0,7,MEDIUM,test
+Events,0,27,3,1,100,0,1,0,0.31698032490176065,1,0,,LOW,test
+Grievance Submission,3,30,25,1,100,1,15,0,0,1,0,,CRITICAL,test
+Documents,0,47,2,1,100,0,6,0,0,0,0,28,LOW,test
+Grievance Submission,2,4,25,1,100,0,8,0,0,0,0,,CRITICAL,test
+Membership,3,4,33,2,100,0,3,0,0,1,0,,CRITICAL,test
+Student Registration and Admission,0,1,4,0,100,0,1,0,0,0,0,9,MEDIUM,test
+Leave,2,4,6,1,100,1,13,0,0,0,1,,HIGH,test
+Scholarship Application,2,0,35,0,100,2,8,0,0,0,0,,CRITICAL,test
+Leave,2,22,1,2,100,0,16,0,0,1,0,24,MEDIUM,test
+Events,0,50,2,2,65,0,13,0,0.659734476498627,0,0,,LOW,test
+Student Registration and Admission,0,8,,1,80,2,4,0,0,0,0,,LOW,test
+Student Registration and Admission,1,3,18,0,100,0,10,0,0,0,1,,MEDIUM,test
+Events,2,43,17,2,100,0,10,0,0.21713423826005696,0,0,,MEDIUM,test
+Internship Application,0,2,,1,80,0,5,0,0,1,0,,MEDIUM,test
+Student Registration and Admission,1,5,26,1,100,0,14,0,0,0,0,,MEDIUM,test
+General,0,,,2,100,0,5,0,0,0,0,17,LOW,test
+Documents,0,5,34,1,100,0,3,0,0,0,0,15,MEDIUM,test
+General,0,10,3,2,80,0,13,0,0,0,0,,LOW,test
+Internship Application,2,22,,2,80,0,0,0,0,0,0,,MEDIUM,test
+Student Registration and Admission,1,23,30,1,65,0,14,0,0,1,0,,MEDIUM,test
+Grievance Submission,0,3,7,0,80,1,17,0,0,0,0,3,MEDIUM,test
+Internship Application,0,18,30,2,100,0,12,0,0,0,0,,LOW,test
+General,1,-2,1,0,100,2,15,0,0,0,0,18,MEDIUM,test
+Grievance Submission,0,0,4,2,100,0,15,0,0,1,0,,MEDIUM,test
+Equipment Request,0,34,,0,100,0,19,0,0,0,0,,LOW,test
+Leave,1,9,2,1,100,0,18,0,0,0,0,1,MEDIUM,test
+Documents,1,12,25,1,100,0,17,0,0,0,0,,MEDIUM,test
+Grievance Submission,3,22,4,0,80,0,2,0,0,0,0,23,HIGH,test
+Equipment Request,1,1,1,0,100,0,7,0,0,0,0,,MEDIUM,test
+Equipment Request,1,2,3,1,80,1,3,0,0,1,1,,HIGH,test
+Internship Application,0,23,1,1,100,2,5,0,0,1,0,,LOW,test
+Purchasing,3,4,4,0,100,1,13,0.9596222752397012,0,0,0,,HIGH,test
+Purchasing,0,3,1,1,100,1,0,0.6668049591865629,0,0,0,,MEDIUM,test
+General,1,42,32,1,100,1,2,0,0,0,0,,MEDIUM,test
+Scholarship Application,0,0,,2,100,0,23,0,0,0,0,20,HIGH,test
+Grievance Submission,0,-1,1,0,100,0,22,0,0,0,0,22,MEDIUM,test
+Internship Application,0,-2,25,0,100,0,6,0,0,0,0,,MEDIUM,test
+Membership,2,-1,2,1,100,0,13,0,0,0,1,29,CRITICAL,test
+Events,1,2,2,0,80,0,0,0,0.5960132868017145,0,0,,MEDIUM,test
+Events,2,50,3,2,100,2,12,0,0.41556196928326783,0,1,,MEDIUM,test
+Grievance Submission,3,5,4,1,100,1,23,0,0,0,0,22,HIGH,test
+Documents,0,0,24,0,80,0,21,0,0,1,0,,MEDIUM,test
+Equipment Request,0,23,,2,100,2,9,0,0,0,0,,MEDIUM,test
+Grievance Submission,0,-2,35,1,100,1,16,0,0,0,0,,MEDIUM,test
+Membership,0,35,30,0,100,0,10,0,0,0,0,,MEDIUM,test
+Internship Application,0,34,,0,100,0,19,0,0,0,0,,LOW,test
+Leave,1,37,3,1,80,0,23,0,0,0,1,16,MEDIUM,test
+Membership,1,-1,,2,100,1,3,0,0,1,0,,HIGH,test
+Internship Application,2,,,1,80,0,4,0,0,0,1,,MEDIUM,test
+Internship Application,0,5,17,0,100,0,3,0,0,0,0,,MEDIUM,test
+Scholarship Application,0,34,,2,80,0,21,0,0,0,0,24,LOW,test
+Equipment Request,0,17,1,2,100,0,8,0,0,0,1,,LOW,test
+Equipment Request,2,2,,0,100,0,10,0,0,0,0,11,HIGH,test
+Equipment Request,2,2,30,0,100,1,7,0,0,0,0,,CRITICAL,test
+Scholarship Application,1,2,34,1,100,0,11,0,0,0,0,,HIGH,test
+Equipment Request,0,10,20,2,65,2,23,0,0,0,0,,MEDIUM,test
+Purchasing,3,2,24,2,80,0,13,3.595007317882831,0,0,0,,CRITICAL,test
+Student Registration and Admission,1,23,1,0,100,0,1,0,0,1,0,,MEDIUM,test
+Membership,0,7,29,2,100,0,19,0,0,0,0,,MEDIUM,test
+Internship Application,1,3,,0,80,0,12,0,0,0,1,,MEDIUM,test
+Scholarship Application,0,31,3,2,100,0,2,0,0,0,0,,LOW,test
+Equipment Request,0,-1,,0,100,0,9,0,0,0,0,,MEDIUM,test
+Documents,1,46,14,2,100,1,4,0,0,0,0,,MEDIUM,test
+Equipment Request,2,3,3,0,100,0,18,0,0,0,0,,HIGH,test
+Leave,2,2,4,2,100,0,19,0,0,0,1,,CRITICAL,test
+Grievance Submission,0,5,,1,80,0,9,0,0,0,0,,LOW,test
+Leave,1,49,2,1,80,0,12,0,0,1,0,,MEDIUM,test
+Leave,1,-2,,1,100,1,12,0,0,0,0,25,MEDIUM,test
+Events,0,0,19,1,80,0,16,0,0.06878218941246506,0,0,,HIGH,test
+General,3,47,,0,100,0,11,0,0,0,0,24,HIGH,test
+Equipment Request,0,39,,1,100,0,10,0,0,0,0,,LOW,test
+Events,0,,2,1,100,0,0,0,0.7301927347443867,0,0,,MEDIUM,test
+Documents,2,33,26,0,80,1,14,0,0,1,0,6,HIGH,test
+Documents,2,20,2,0,100,2,10,0,0,1,0,,MEDIUM,test
+Student Registration and Admission,0,32,2,2,100,1,7,0,0,0,0,24,LOW,test
+Purchasing,2,5,,1,100,0,19,0.33905574176099307,0,0,0,,CRITICAL,test
+Internship Application,1,32,3,1,100,0,8,0,0,0,0,,MEDIUM,test
+Leave,0,5,4,0,100,1,1,0,0,1,0,,MEDIUM,test
+Student Registration and Admission,0,45,,2,100,2,7,0,0,0,0,0,LOW,test
+Membership,0,1,,1,100,0,12,0,0,0,0,3,MEDIUM,test
+Membership,2,1,1,0,100,2,0,0,0,0,0,25,MEDIUM,test
+Events,0,15,27,0,65,2,0,0,0.8726118059549683,0,0,,LOW,test
+Equipment Request,1,1,,0,100,0,4,0,0,0,0,,MEDIUM,test
+General,1,1,31,1,100,1,16,0,0,0,0,5,HIGH,test
+General,0,,,0,80,0,6,0,0,0,0,19,LOW,test
+General,1,2,30,2,100,0,17,0,0,0,0,,HIGH,test
+Leave,1,35,18,2,100,0,13,0,0,0,0,,HIGH,test
+Documents,0,,1,0,100,1,10,0,0,0,0,,LOW,test
+Documents,2,3,,1,100,2,9,0,0,0,0,,MEDIUM,test
+Documents,0,0,32,2,100,1,0,0,0,1,0,28,HIGH,test
+Documents,3,,,2,100,0,3,0,0,0,0,,CRITICAL,test
+Purchasing,2,1,6,0,100,2,0,2.2812895735567262,0,0,0,2,CRITICAL,test
+Membership,0,18,16,1,100,1,9,0,0,0,0,,LOW,test
+Scholarship Application,2,15,1,2,100,0,20,0,0,1,0,,MEDIUM,test
+Membership,1,3,2,0,100,0,1,0,0,0,0,,MEDIUM,test
+Student Registration and Admission,0,15,7,2,100,1,13,0,0,0,0,2,LOW,test
+Events,0,10,1,1,100,0,5,0,0.4162249616433238,0,0,6,MEDIUM,test
+Purchasing,3,26,,2,100,0,0,0.5249114139841392,0,1,0,,CRITICAL,test
+Student Registration and Admission,3,4,,2,100,1,22,0,0,0,0,0,CRITICAL,test
+Internship Application,1,-2,13,2,100,1,18,0,0,1,0,,HIGH,test
+Events,0,1,,1,100,0,3,0,0.5630125245992299,0,0,12,MEDIUM,test
+Scholarship Application,0,39,1,2,80,1,10,0,0,1,0,,LOW,test
+General,2,,28,0,80,0,11,0,0,0,0,,HIGH,test
+Student Registration and Admission,0,13,30,2,100,0,16,0,0,0,0,,LOW,test
+General,1,32,4,0,65,0,18,0,0,0,0,,LOW,test
+Leave,2,1,,1,100,0,6,0,0,0,0,,CRITICAL,test
+Purchasing,1,8,,1,100,1,19,0.754716314260984,0,0,0,,LOW,test
+General,3,-1,31,1,100,0,14,0,0,0,0,,CRITICAL,test
+Grievance Submission,0,0,,0,100,0,21,0,0,0,0,30,MEDIUM,test
+Grievance Submission,0,5,,0,100,0,5,0,0,0,1,28,MEDIUM,test
+Events,0,0,1,0,65,0,1,0,0.12735638800802684,0,0,0,HIGH,test
+Internship Application,0,5,,2,100,0,20,0,0,0,0,5,MEDIUM,test
+Equipment Request,2,44,15,2,65,1,11,0,0,1,0,,MEDIUM,test
+Membership,1,34,,0,100,0,10,0,0,1,1,,MEDIUM,test
+Events,0,-2,5,0,100,0,2,0,0.17131863293899408,1,1,,HIGH,test
+Documents,0,-2,1,0,80,0,21,0,0,0,0,,MEDIUM,test
+Scholarship Application,1,-2,11,0,100,0,3,0,0,0,0,,HIGH,test
+Internship Application,0,5,,2,80,0,8,0,0,0,0,,MEDIUM,test
+Scholarship Application,2,0,4,1,100,0,10,0,0,0,0,4,CRITICAL,test
+Internship Application,0,0,2,1,80,0,16,0,0,0,0,,MEDIUM,test
+Student Registration and Admission,1,-1,30,2,100,0,17,0,0,0,0,13,MEDIUM,test
+Grievance Submission,1,,12,2,100,0,1,0,0,1,0,5,HIGH,test
+Purchasing,1,5,24,0,100,0,18,2.4949080679541424,0,0,1,,CRITICAL,test
+Documents,1,,31,2,100,0,11,0,0,0,0,25,MEDIUM,test
+Membership,0,3,16,0,80,0,17,0,0,1,0,,MEDIUM,test

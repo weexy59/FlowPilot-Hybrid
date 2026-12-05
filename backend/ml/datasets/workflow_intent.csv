@@ -1,0 +1,393 @@
+text,label,group,split
+Please create a new workflow for purchases.,create,create-1,train
+Can you create a new workflow for purchases for me?,create,create-1,train
+I need to create a new workflow for purchases.,create,create-1,train
+"In FlowPilot, create a new workflow for purchases.",create,create-1,train
+"create a new workflow for purchases, if possible.",create,create-1,train
+I want to create a new workflow for purchases now.,create,create-1,train
+create a new workflow for purchases using this workspace.,create,create-1,train
+Please create a new workflow for registration.,create,create-2,train
+Can you create a new workflow for registration for me?,create,create-2,train
+I need to create a new workflow for registration.,create,create-2,train
+"In FlowPilot, create a new workflow for registration.",create,create-2,train
+"create a new workflow for registration, if possible.",create,create-2,train
+I want to create a new workflow for registration now.,create,create-2,train
+create a new workflow for registration using this workspace.,create,create-2,train
+Please create a new workflow for grievances.,create,create-5,train
+Can you create a new workflow for grievances for me?,create,create-5,train
+I need to create a new workflow for grievances.,create,create-5,train
+"In FlowPilot, create a new workflow for grievances.",create,create-5,train
+"create a new workflow for grievances, if possible.",create,create-5,train
+I want to create a new workflow for grievances now.,create,create-5,train
+create a new workflow for grievances using this workspace.,create,create-5,train
+Please create a new workflow for scholarships.,create,create-6,train
+Can you create a new workflow for scholarships for me?,create,create-6,train
+I need to create a new workflow for scholarships.,create,create-6,train
+"In FlowPilot, create a new workflow for scholarships.",create,create-6,train
+"create a new workflow for scholarships, if possible.",create,create-6,train
+I want to create a new workflow for scholarships now.,create,create-6,train
+create a new workflow for scholarships using this workspace.,create,create-6,train
+Please create a new workflow for event seats.,create,create-7,train
+Can you create a new workflow for event seats for me?,create,create-7,train
+I need to create a new workflow for event seats.,create,create-7,train
+"In FlowPilot, create a new workflow for event seats.",create,create-7,train
+"create a new workflow for event seats, if possible.",create,create-7,train
+I want to create a new workflow for event seats now.,create,create-7,train
+create a new workflow for event seats using this workspace.,create,create-7,train
+Please modify the existing workflow to add a reviewer.,modify,modify-0,train
+Can you modify the existing workflow to add a reviewer for me?,modify,modify-0,train
+I need to modify the existing workflow to add a reviewer.,modify,modify-0,train
+"In FlowPilot, modify the existing workflow to add a reviewer.",modify,modify-0,train
+"modify the existing workflow to add a reviewer, if possible.",modify,modify-0,train
+I want to modify the existing workflow to add a reviewer now.,modify,modify-0,train
+modify the existing workflow to add a reviewer using this workspace.,modify,modify-0,train
+Please modify the existing workflow to change form fields.,modify,modify-1,train
+Can you modify the existing workflow to change form fields for me?,modify,modify-1,train
+I need to modify the existing workflow to change form fields.,modify,modify-1,train
+"In FlowPilot, modify the existing workflow to change form fields.",modify,modify-1,train
+"modify the existing workflow to change form fields, if possible.",modify,modify-1,train
+I want to modify the existing workflow to change form fields now.,modify,modify-1,train
+modify the existing workflow to change form fields using this workspace.,modify,modify-1,train
+Please modify the existing workflow to change an approval.,modify,modify-5,train
+Can you modify the existing workflow to change an approval for me?,modify,modify-5,train
+I need to modify the existing workflow to change an approval.,modify,modify-5,train
+"In FlowPilot, modify the existing workflow to change an approval.",modify,modify-5,train
+"modify the existing workflow to change an approval, if possible.",modify,modify-5,train
+I want to modify the existing workflow to change an approval now.,modify,modify-5,train
+modify the existing workflow to change an approval using this workspace.,modify,modify-5,train
+Please modify the existing workflow to add a delay.,modify,modify-6,train
+Can you modify the existing workflow to add a delay for me?,modify,modify-6,train
+I need to modify the existing workflow to add a delay.,modify,modify-6,train
+"In FlowPilot, modify the existing workflow to add a delay.",modify,modify-6,train
+"modify the existing workflow to add a delay, if possible.",modify,modify-6,train
+I want to modify the existing workflow to add a delay now.,modify,modify-6,train
+modify the existing workflow to add a delay using this workspace.,modify,modify-6,train
+Please modify the existing workflow to rename a stage.,modify,modify-7,train
+Can you modify the existing workflow to rename a stage for me?,modify,modify-7,train
+I need to modify the existing workflow to rename a stage.,modify,modify-7,train
+"In FlowPilot, modify the existing workflow to rename a stage.",modify,modify-7,train
+"modify the existing workflow to rename a stage, if possible.",modify,modify-7,train
+I want to modify the existing workflow to rename a stage now.,modify,modify-7,train
+modify the existing workflow to rename a stage using this workspace.,modify,modify-7,train
+Please optimize the workflow by checking bottlenecks.,optimize,optimize-0,train
+Can you optimize the workflow by checking bottlenecks for me?,optimize,optimize-0,train
+I need to optimize the workflow by checking bottlenecks.,optimize,optimize-0,train
+"In FlowPilot, optimize the workflow by checking bottlenecks.",optimize,optimize-0,train
+"optimize the workflow by checking bottlenecks, if possible.",optimize,optimize-0,train
+I want to optimize the workflow by checking bottlenecks now.,optimize,optimize-0,train
+optimize the workflow by checking bottlenecks using this workspace.,optimize,optimize-0,train
+Please optimize the workflow by checking redundant approvals.,optimize,optimize-1,train
+Can you optimize the workflow by checking redundant approvals for me?,optimize,optimize-1,train
+I need to optimize the workflow by checking redundant approvals.,optimize,optimize-1,train
+"In FlowPilot, optimize the workflow by checking redundant approvals.",optimize,optimize-1,train
+"optimize the workflow by checking redundant approvals, if possible.",optimize,optimize-1,train
+I want to optimize the workflow by checking redundant approvals now.,optimize,optimize-1,train
+optimize the workflow by checking redundant approvals using this workspace.,optimize,optimize-1,train
+Please optimize the workflow by checking rejection paths.,optimize,optimize-2,train
+Can you optimize the workflow by checking rejection paths for me?,optimize,optimize-2,train
+I need to optimize the workflow by checking rejection paths.,optimize,optimize-2,train
+"In FlowPilot, optimize the workflow by checking rejection paths.",optimize,optimize-2,train
+"optimize the workflow by checking rejection paths, if possible.",optimize,optimize-2,train
+I want to optimize the workflow by checking rejection paths now.,optimize,optimize-2,train
+optimize the workflow by checking rejection paths using this workspace.,optimize,optimize-2,train
+Please optimize the workflow by checking unused transitions.,optimize,optimize-3,train
+Can you optimize the workflow by checking unused transitions for me?,optimize,optimize-3,train
+I need to optimize the workflow by checking unused transitions.,optimize,optimize-3,train
+"In FlowPilot, optimize the workflow by checking unused transitions.",optimize,optimize-3,train
+"optimize the workflow by checking unused transitions, if possible.",optimize,optimize-3,train
+I want to optimize the workflow by checking unused transitions now.,optimize,optimize-3,train
+optimize the workflow by checking unused transitions using this workspace.,optimize,optimize-3,train
+Please optimize the workflow by checking unreachable nodes.,optimize,optimize-4,train
+Can you optimize the workflow by checking unreachable nodes for me?,optimize,optimize-4,train
+I need to optimize the workflow by checking unreachable nodes.,optimize,optimize-4,train
+"In FlowPilot, optimize the workflow by checking unreachable nodes.",optimize,optimize-4,train
+"optimize the workflow by checking unreachable nodes, if possible.",optimize,optimize-4,train
+I want to optimize the workflow by checking unreachable nodes now.,optimize,optimize-4,train
+optimize the workflow by checking unreachable nodes using this workspace.,optimize,optimize-4,train
+Please analyze this application for priority.,analyze,analyze-1,train
+Can you analyze this application for priority for me?,analyze,analyze-1,train
+I need to analyze this application for priority.,analyze,analyze-1,train
+"In FlowPilot, analyze this application for priority.",analyze,analyze-1,train
+"analyze this application for priority, if possible.",analyze,analyze-1,train
+I want to analyze this application for priority now.,analyze,analyze-1,train
+analyze this application for priority using this workspace.,analyze,analyze-1,train
+Please analyze this application for anomalies.,analyze,analyze-2,train
+Can you analyze this application for anomalies for me?,analyze,analyze-2,train
+I need to analyze this application for anomalies.,analyze,analyze-2,train
+"In FlowPilot, analyze this application for anomalies.",analyze,analyze-2,train
+"analyze this application for anomalies, if possible.",analyze,analyze-2,train
+I want to analyze this application for anomalies now.,analyze,analyze-2,train
+analyze this application for anomalies using this workspace.,analyze,analyze-2,train
+Please analyze this application for duplicate signals.,analyze,analyze-3,train
+Can you analyze this application for duplicate signals for me?,analyze,analyze-3,train
+I need to analyze this application for duplicate signals.,analyze,analyze-3,train
+"In FlowPilot, analyze this application for duplicate signals.",analyze,analyze-3,train
+"analyze this application for duplicate signals, if possible.",analyze,analyze-3,train
+I want to analyze this application for duplicate signals now.,analyze,analyze-3,train
+analyze this application for duplicate signals using this workspace.,analyze,analyze-3,train
+Please analyze this application for validation errors.,analyze,analyze-4,train
+Can you analyze this application for validation errors for me?,analyze,analyze-4,train
+I need to analyze this application for validation errors.,analyze,analyze-4,train
+"In FlowPilot, analyze this application for validation errors.",analyze,analyze-4,train
+"analyze this application for validation errors, if possible.",analyze,analyze-4,train
+I want to analyze this application for validation errors now.,analyze,analyze-4,train
+analyze this application for validation errors using this workspace.,analyze,analyze-4,train
+Please analyze this application for missing documents.,analyze,analyze-5,train
+Can you analyze this application for missing documents for me?,analyze,analyze-5,train
+I need to analyze this application for missing documents.,analyze,analyze-5,train
+"In FlowPilot, analyze this application for missing documents.",analyze,analyze-5,train
+"analyze this application for missing documents, if possible.",analyze,analyze-5,train
+I want to analyze this application for missing documents now.,analyze,analyze-5,train
+analyze this application for missing documents using this workspace.,analyze,analyze-5,train
+Please list applications with missing fields.,retrieve,retrieve-0,train
+Can you list applications with missing fields for me?,retrieve,retrieve-0,train
+I need to list applications with missing fields.,retrieve,retrieve-0,train
+"In FlowPilot, list applications with missing fields.",retrieve,retrieve-0,train
+"list applications with missing fields, if possible.",retrieve,retrieve-0,train
+I want to list applications with missing fields now.,retrieve,retrieve-0,train
+list applications with missing fields using this workspace.,retrieve,retrieve-0,train
+Please list applications with pending status.,retrieve,retrieve-1,train
+Can you list applications with pending status for me?,retrieve,retrieve-1,train
+I need to list applications with pending status.,retrieve,retrieve-1,train
+"In FlowPilot, list applications with pending status.",retrieve,retrieve-1,train
+"list applications with pending status, if possible.",retrieve,retrieve-1,train
+I want to list applications with pending status now.,retrieve,retrieve-1,train
+list applications with pending status using this workspace.,retrieve,retrieve-1,train
+Please list applications with duplicate flags.,retrieve,retrieve-2,train
+Can you list applications with duplicate flags for me?,retrieve,retrieve-2,train
+I need to list applications with duplicate flags.,retrieve,retrieve-2,train
+"In FlowPilot, list applications with duplicate flags.",retrieve,retrieve-2,train
+"list applications with duplicate flags, if possible.",retrieve,retrieve-2,train
+I want to list applications with duplicate flags now.,retrieve,retrieve-2,train
+list applications with duplicate flags using this workspace.,retrieve,retrieve-2,train
+Please list applications with unusual activity.,retrieve,retrieve-5,train
+Can you list applications with unusual activity for me?,retrieve,retrieve-5,train
+I need to list applications with unusual activity.,retrieve,retrieve-5,train
+"In FlowPilot, list applications with unusual activity.",retrieve,retrieve-5,train
+"list applications with unusual activity, if possible.",retrieve,retrieve-5,train
+I want to list applications with unusual activity now.,retrieve,retrieve-5,train
+list applications with unusual activity using this workspace.,retrieve,retrieve-5,train
+Please list applications with a high priority prediction.,retrieve,retrieve-6,train
+Can you list applications with a high priority prediction for me?,retrieve,retrieve-6,train
+I need to list applications with a high priority prediction.,retrieve,retrieve-6,train
+"In FlowPilot, list applications with a high priority prediction.",retrieve,retrieve-6,train
+"list applications with a high priority prediction, if possible.",retrieve,retrieve-6,train
+I want to list applications with a high priority prediction now.,retrieve,retrieve-6,train
+list applications with a high priority prediction using this workspace.,retrieve,retrieve-6,train
+Please count and summarize pending applications.,analytics,analytics-0,train
+Can you count and summarize pending applications for me?,analytics,analytics-0,train
+I need to count and summarize pending applications.,analytics,analytics-0,train
+"In FlowPilot, count and summarize pending applications.",analytics,analytics-0,train
+"count and summarize pending applications, if possible.",analytics,analytics-0,train
+I want to count and summarize pending applications now.,analytics,analytics-0,train
+count and summarize pending applications using this workspace.,analytics,analytics-0,train
+Please count and summarize registrations by event.,analytics,analytics-1,train
+Can you count and summarize registrations by event for me?,analytics,analytics-1,train
+I need to count and summarize registrations by event.,analytics,analytics-1,train
+"In FlowPilot, count and summarize registrations by event.",analytics,analytics-1,train
+"count and summarize registrations by event, if possible.",analytics,analytics-1,train
+I want to count and summarize registrations by event now.,analytics,analytics-1,train
+count and summarize registrations by event using this workspace.,analytics,analytics-1,train
+Please count and summarize event capacity.,analytics,analytics-4,train
+Can you count and summarize event capacity for me?,analytics,analytics-4,train
+I need to count and summarize event capacity.,analytics,analytics-4,train
+"In FlowPilot, count and summarize event capacity.",analytics,analytics-4,train
+"count and summarize event capacity, if possible.",analytics,analytics-4,train
+I want to count and summarize event capacity now.,analytics,analytics-4,train
+count and summarize event capacity using this workspace.,analytics,analytics-4,train
+Please count and summarize workflow usage.,analytics,analytics-5,train
+Can you count and summarize workflow usage for me?,analytics,analytics-5,train
+I need to count and summarize workflow usage.,analytics,analytics-5,train
+"In FlowPilot, count and summarize workflow usage.",analytics,analytics-5,train
+"count and summarize workflow usage, if possible.",analytics,analytics-5,train
+I want to count and summarize workflow usage now.,analytics,analytics-5,train
+count and summarize workflow usage using this workspace.,analytics,analytics-5,train
+Please count and summarize review turnaround.,analytics,analytics-7,train
+Can you count and summarize review turnaround for me?,analytics,analytics-7,train
+I need to count and summarize review turnaround.,analytics,analytics-7,train
+"In FlowPilot, count and summarize review turnaround.",analytics,analytics-7,train
+"count and summarize review turnaround, if possible.",analytics,analytics-7,train
+I want to count and summarize review turnaround now.,analytics,analytics-7,train
+count and summarize review turnaround using this workspace.,analytics,analytics-7,train
+Please explain how to use the reviewer workspace.,assistance,assistance-1,train
+Can you explain how to use the reviewer workspace for me?,assistance,assistance-1,train
+I need to explain how to use the reviewer workspace.,assistance,assistance-1,train
+"In FlowPilot, explain how to use the reviewer workspace.",assistance,assistance-1,train
+"explain how to use the reviewer workspace, if possible.",assistance,assistance-1,train
+I want to explain how to use the reviewer workspace now.,assistance,assistance-1,train
+explain how to use the reviewer workspace using this workspace.,assistance,assistance-1,train
+Please explain how to use the priority label.,assistance,assistance-2,train
+Can you explain how to use the priority label for me?,assistance,assistance-2,train
+I need to explain how to use the priority label.,assistance,assistance-2,train
+"In FlowPilot, explain how to use the priority label.",assistance,assistance-2,train
+"explain how to use the priority label, if possible.",assistance,assistance-2,train
+I want to explain how to use the priority label now.,assistance,assistance-2,train
+explain how to use the priority label using this workspace.,assistance,assistance-2,train
+Please explain how to use the account settings.,assistance,assistance-3,train
+Can you explain how to use the account settings for me?,assistance,assistance-3,train
+I need to explain how to use the account settings.,assistance,assistance-3,train
+"In FlowPilot, explain how to use the account settings.",assistance,assistance-3,train
+"explain how to use the account settings, if possible.",assistance,assistance-3,train
+I want to explain how to use the account settings now.,assistance,assistance-3,train
+explain how to use the account settings using this workspace.,assistance,assistance-3,train
+Please explain how to use the notification page.,assistance,assistance-4,train
+Can you explain how to use the notification page for me?,assistance,assistance-4,train
+I need to explain how to use the notification page.,assistance,assistance-4,train
+"In FlowPilot, explain how to use the notification page.",assistance,assistance-4,train
+"explain how to use the notification page, if possible.",assistance,assistance-4,train
+I want to explain how to use the notification page now.,assistance,assistance-4,train
+explain how to use the notification page using this workspace.,assistance,assistance-4,train
+Please explain how to use the demo.,assistance,assistance-5,train
+Can you explain how to use the demo for me?,assistance,assistance-5,train
+I need to explain how to use the demo.,assistance,assistance-5,train
+"In FlowPilot, explain how to use the demo.",assistance,assistance-5,train
+"explain how to use the demo, if possible.",assistance,assistance-5,train
+I want to explain how to use the demo now.,assistance,assistance-5,train
+explain how to use the demo using this workspace.,assistance,assistance-5,train
+Please explain how to use the model dashboard.,assistance,assistance-7,train
+Can you explain how to use the model dashboard for me?,assistance,assistance-7,train
+I need to explain how to use the model dashboard.,assistance,assistance-7,train
+"In FlowPilot, explain how to use the model dashboard.",assistance,assistance-7,train
+"explain how to use the model dashboard, if possible.",assistance,assistance-7,train
+I want to explain how to use the model dashboard now.,assistance,assistance-7,train
+explain how to use the model dashboard using this workspace.,assistance,assistance-7,train
+Please create a new workflow for leave.,create,create-0,validation
+Can you create a new workflow for leave for me?,create,create-0,validation
+I need to create a new workflow for leave.,create,create-0,validation
+"In FlowPilot, create a new workflow for leave.",create,create-0,validation
+"create a new workflow for leave, if possible.",create,create-0,validation
+I want to create a new workflow for leave now.,create,create-0,validation
+create a new workflow for leave using this workspace.,create,create-0,validation
+Please create a new workflow for equipment loans.,create,create-3,validation
+Can you create a new workflow for equipment loans for me?,create,create-3,validation
+I need to create a new workflow for equipment loans.,create,create-3,validation
+"In FlowPilot, create a new workflow for equipment loans.",create,create-3,validation
+"create a new workflow for equipment loans, if possible.",create,create-3,validation
+I want to create a new workflow for equipment loans now.,create,create-3,validation
+create a new workflow for equipment loans using this workspace.,create,create-3,validation
+Please modify the existing workflow to replace the threshold.,modify,modify-2,validation
+Can you modify the existing workflow to replace the threshold for me?,modify,modify-2,validation
+I need to modify the existing workflow to replace the threshold.,modify,modify-2,validation
+"In FlowPilot, modify the existing workflow to replace the threshold.",modify,modify-2,validation
+"modify the existing workflow to replace the threshold, if possible.",modify,modify-2,validation
+I want to modify the existing workflow to replace the threshold now.,modify,modify-2,validation
+modify the existing workflow to replace the threshold using this workspace.,modify,modify-2,validation
+Please optimize the workflow by checking cycle complexity.,optimize,optimize-7,validation
+Can you optimize the workflow by checking cycle complexity for me?,optimize,optimize-7,validation
+I need to optimize the workflow by checking cycle complexity.,optimize,optimize-7,validation
+"In FlowPilot, optimize the workflow by checking cycle complexity.",optimize,optimize-7,validation
+"optimize the workflow by checking cycle complexity, if possible.",optimize,optimize-7,validation
+I want to optimize the workflow by checking cycle complexity now.,optimize,optimize-7,validation
+optimize the workflow by checking cycle complexity using this workspace.,optimize,optimize-7,validation
+Please analyze this application for completeness.,analyze,analyze-0,validation
+Can you analyze this application for completeness for me?,analyze,analyze-0,validation
+I need to analyze this application for completeness.,analyze,analyze-0,validation
+"In FlowPilot, analyze this application for completeness.",analyze,analyze-0,validation
+"analyze this application for completeness, if possible.",analyze,analyze-0,validation
+I want to analyze this application for completeness now.,analyze,analyze-0,validation
+analyze this application for completeness using this workspace.,analyze,analyze-0,validation
+Please analyze this application for overlapping dates.,analyze,analyze-7,validation
+Can you analyze this application for overlapping dates for me?,analyze,analyze-7,validation
+I need to analyze this application for overlapping dates.,analyze,analyze-7,validation
+"In FlowPilot, analyze this application for overlapping dates.",analyze,analyze-7,validation
+"analyze this application for overlapping dates, if possible.",analyze,analyze-7,validation
+I want to analyze this application for overlapping dates now.,analyze,analyze-7,validation
+analyze this application for overlapping dates using this workspace.,analyze,analyze-7,validation
+Please list applications with unreviewed warnings.,retrieve,retrieve-7,validation
+Can you list applications with unreviewed warnings for me?,retrieve,retrieve-7,validation
+I need to list applications with unreviewed warnings.,retrieve,retrieve-7,validation
+"In FlowPilot, list applications with unreviewed warnings.",retrieve,retrieve-7,validation
+"list applications with unreviewed warnings, if possible.",retrieve,retrieve-7,validation
+I want to list applications with unreviewed warnings now.,retrieve,retrieve-7,validation
+list applications with unreviewed warnings using this workspace.,retrieve,retrieve-7,validation
+Please count and summarize departmental totals.,analytics,analytics-2,validation
+Can you count and summarize departmental totals for me?,analytics,analytics-2,validation
+I need to count and summarize departmental totals.,analytics,analytics-2,validation
+"In FlowPilot, count and summarize departmental totals.",analytics,analytics-2,validation
+"count and summarize departmental totals, if possible.",analytics,analytics-2,validation
+I want to count and summarize departmental totals now.,analytics,analytics-2,validation
+count and summarize departmental totals using this workspace.,analytics,analytics-2,validation
+Please count and summarize failures by category.,analytics,analytics-6,validation
+Can you count and summarize failures by category for me?,analytics,analytics-6,validation
+I need to count and summarize failures by category.,analytics,analytics-6,validation
+"In FlowPilot, count and summarize failures by category.",analytics,analytics-6,validation
+"count and summarize failures by category, if possible.",analytics,analytics-6,validation
+I want to count and summarize failures by category now.,analytics,analytics-6,validation
+count and summarize failures by category using this workspace.,analytics,analytics-6,validation
+Please explain how to use version history.,assistance,assistance-6,validation
+Can you explain how to use version history for me?,assistance,assistance-6,validation
+I need to explain how to use version history.,assistance,assistance-6,validation
+"In FlowPilot, explain how to use version history.",assistance,assistance-6,validation
+"explain how to use version history, if possible.",assistance,assistance-6,validation
+I want to explain how to use version history now.,assistance,assistance-6,validation
+explain how to use version history using this workspace.,assistance,assistance-6,validation
+Please create a new workflow for club intake.,create,create-4,test
+Can you create a new workflow for club intake for me?,create,create-4,test
+I need to create a new workflow for club intake.,create,create-4,test
+"In FlowPilot, create a new workflow for club intake.",create,create-4,test
+"create a new workflow for club intake, if possible.",create,create-4,test
+I want to create a new workflow for club intake now.,create,create-4,test
+create a new workflow for club intake using this workspace.,create,create-4,test
+Please modify the existing workflow to remove a notification.,modify,modify-3,test
+Can you modify the existing workflow to remove a notification for me?,modify,modify-3,test
+I need to modify the existing workflow to remove a notification.,modify,modify-3,test
+"In FlowPilot, modify the existing workflow to remove a notification.",modify,modify-3,test
+"modify the existing workflow to remove a notification, if possible.",modify,modify-3,test
+I want to modify the existing workflow to remove a notification now.,modify,modify-3,test
+modify the existing workflow to remove a notification using this workspace.,modify,modify-3,test
+Please modify the existing workflow to edit the department.,modify,modify-4,test
+Can you modify the existing workflow to edit the department for me?,modify,modify-4,test
+I need to modify the existing workflow to edit the department.,modify,modify-4,test
+"In FlowPilot, modify the existing workflow to edit the department.",modify,modify-4,test
+"modify the existing workflow to edit the department, if possible.",modify,modify-4,test
+I want to modify the existing workflow to edit the department now.,modify,modify-4,test
+modify the existing workflow to edit the department using this workspace.,modify,modify-4,test
+Please optimize the workflow by checking missing escalations.,optimize,optimize-5,test
+Can you optimize the workflow by checking missing escalations for me?,optimize,optimize-5,test
+I need to optimize the workflow by checking missing escalations.,optimize,optimize-5,test
+"In FlowPilot, optimize the workflow by checking missing escalations.",optimize,optimize-5,test
+"optimize the workflow by checking missing escalations, if possible.",optimize,optimize-5,test
+I want to optimize the workflow by checking missing escalations now.,optimize,optimize-5,test
+optimize the workflow by checking missing escalations using this workspace.,optimize,optimize-5,test
+Please optimize the workflow by checking notifications.,optimize,optimize-6,test
+Can you optimize the workflow by checking notifications for me?,optimize,optimize-6,test
+I need to optimize the workflow by checking notifications.,optimize,optimize-6,test
+"In FlowPilot, optimize the workflow by checking notifications.",optimize,optimize-6,test
+"optimize the workflow by checking notifications, if possible.",optimize,optimize-6,test
+I want to optimize the workflow by checking notifications now.,optimize,optimize-6,test
+optimize the workflow by checking notifications using this workspace.,optimize,optimize-6,test
+Please analyze this application for eligibility.,analyze,analyze-6,test
+Can you analyze this application for eligibility for me?,analyze,analyze-6,test
+I need to analyze this application for eligibility.,analyze,analyze-6,test
+"In FlowPilot, analyze this application for eligibility.",analyze,analyze-6,test
+"analyze this application for eligibility, if possible.",analyze,analyze-6,test
+I want to analyze this application for eligibility now.,analyze,analyze-6,test
+analyze this application for eligibility using this workspace.,analyze,analyze-6,test
+Please list applications with critical priority.,retrieve,retrieve-3,test
+Can you list applications with critical priority for me?,retrieve,retrieve-3,test
+I need to list applications with critical priority.,retrieve,retrieve-3,test
+"In FlowPilot, list applications with critical priority.",retrieve,retrieve-3,test
+"list applications with critical priority, if possible.",retrieve,retrieve-3,test
+I want to list applications with critical priority now.,retrieve,retrieve-3,test
+list applications with critical priority using this workspace.,retrieve,retrieve-3,test
+Please list applications with incomplete documents.,retrieve,retrieve-4,test
+Can you list applications with incomplete documents for me?,retrieve,retrieve-4,test
+I need to list applications with incomplete documents.,retrieve,retrieve-4,test
+"In FlowPilot, list applications with incomplete documents.",retrieve,retrieve-4,test
+"list applications with incomplete documents, if possible.",retrieve,retrieve-4,test
+I want to list applications with incomplete documents now.,retrieve,retrieve-4,test
+list applications with incomplete documents using this workspace.,retrieve,retrieve-4,test
+Please count and summarize approval trends.,analytics,analytics-3,test
+Can you count and summarize approval trends for me?,analytics,analytics-3,test
+I need to count and summarize approval trends.,analytics,analytics-3,test
+"In FlowPilot, count and summarize approval trends.",analytics,analytics-3,test
+"count and summarize approval trends, if possible.",analytics,analytics-3,test
+I want to count and summarize approval trends now.,analytics,analytics-3,test
+count and summarize approval trends using this workspace.,analytics,analytics-3,test
+Please explain how to use the workflow editor.,assistance,assistance-0,test
+Can you explain how to use the workflow editor for me?,assistance,assistance-0,test
+I need to explain how to use the workflow editor.,assistance,assistance-0,test
+"In FlowPilot, explain how to use the workflow editor.",assistance,assistance-0,test
+"explain how to use the workflow editor, if possible.",assistance,assistance-0,test
+I want to explain how to use the workflow editor now.,assistance,assistance-0,test
+explain how to use the workflow editor using this workspace.,assistance,assistance-0,test
