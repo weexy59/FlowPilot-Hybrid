@@ -79,8 +79,8 @@ def finish(client, actor, key, verb="approve"):
 
 
 @pytest.mark.parametrize("key", PROMPTS)
-def test_all_categories_compose_without_gemini(client, monkeypatch, key):
-    monkeypatch.setattr(ai_service, "generate", lambda *args: pytest.fail("Gemini should not be called"))
+def test_all_categories_compose_without_groq(client, monkeypatch, key):
+    monkeypatch.setattr(ai_service, "generate", lambda *args: pytest.fail("Groq should not be called"))
     draft = generate(client, login(client), key)
     assert not validate(draft["definition"])[1]
     assert form_of(draft["definition"])["policy"]["category"] == key
@@ -115,7 +115,7 @@ def test_event_capacity_waitlist_and_duplicate(client, app):
     assert client.get(f"/api/student/applications/{second['id']}", headers=student).json["application"]["status"] == "DUPLICATE"
     other = client.post("/api/auth/register", json={"email":"other@flowpilot.test","password":"demo-password123","name":"Other Student"})
     assert other.status_code == 201
-    token = client.post("/api/auth/login", json={"email":"other@flowpilot.test","password":"demo-password123"}).json["token"]
+    token = client.post("/api/auth/login", json={"email":"other@flowpilot.test","password":"demo-password123","role":"STUDENT"}).json["token"]
     third = submit(client, {"Authorization": "Bearer " + token}, workflow, {**answers("event"), "usn": "USN-2"})
     finish(client, faculty, third["id"])
     with app.app_context():
@@ -167,23 +167,23 @@ def test_optimization_proposes_valid_changes_without_mutation(client):
 
 def test_clarification_modes_and_fallback(client, app, monkeypatch):
     admin = login(client)
-    app.config["AI_MODE"] = "gemini_disabled"
+    app.config["AI_MODE"] = "groq_disabled"
     ambiguous = client.post("/api/ml/generate-workflow", headers=admin, json={"prompt": "Build a leave and purchase request workflow"})
     assert ambiguous.status_code == 422 and ambiguous.json["status"] == "clarification"
     unsupported = {"prompt":"Create a purchase workflow with a webhook"}
-    monkeypatch.setattr(ai_service, "generate", lambda *args: pytest.fail("Gemini is disabled"))
+    monkeypatch.setattr(ai_service, "generate", lambda *args: pytest.fail("Groq is disabled"))
     assert client.post("/api/ml/generate-workflow", headers=admin, json=unsupported).status_code == 422
     app.config["AI_MODE"] = "local_only"
     assert generate(client, admin, "leave")
     app.config["AI_MODE"] = "hybrid"
-    app.config["GEMINI_API_KEY"] = "mock-only"
+    app.config["GROQ_API_KEY"] = "mock-only"
     graph = local_workflows.compose("purchase", "purchase")[0]
     monkeypatch.setattr(ai_service, "generate", lambda *args: (graph, []))
     response = client.post("/api/ml/generate-workflow", headers=admin, json=unsupported)
-    assert response.status_code == 201 and response.json["source"] == "gemini"
+    assert response.status_code == 201 and response.json["source"] == "groq"
     counts = client.get("/api/ml/statistics", headers=admin).json
     assert counts["fallbacks"] == 1 and counts["generated"]["local"] == 1
-    assert client.get("/api/ml/history?engine=gemini", headers=admin).json["items"][0]["fallback"]
+    assert client.get("/api/ml/history?engine=groq", headers=admin).json["items"][0]["fallback"]
 
 
 def test_model_artifacts_metrics_and_missing_model(client, monkeypatch):
@@ -203,13 +203,13 @@ def test_quota_and_timeout_are_logged(client, app, monkeypatch):
     from flask import abort
     admin = login(client)
     app.config["AI_MODE"] = "hybrid"
-    app.config["GEMINI_API_KEY"] = "mock-only"
+    app.config["GROQ_API_KEY"] = "mock-only"
     for status in (429, 502, 504):
         def fail(*args):
             abort(status, "Provider request failed")
         monkeypatch.setattr(ai_service, "generate", fail)
         response = client.post("/api/ml/generate-workflow", headers=admin, json={"prompt":"Create a purchase workflow using a webhook"})
-        assert response.status_code == status and response.json["source"] == "gemini"
+        assert response.status_code == status and response.json["source"] == "groq"
     data = client.get("/api/ml/statistics", headers=admin).json
     assert data["status_counts"]["failed"] == 3
 
@@ -241,33 +241,24 @@ def test_choice_rules_and_ineligible_notification(client):
 
 
 def test_invalid_key_is_sanitized_and_local_operations_continue(client, app, monkeypatch):
-    from google.genai import errors
+    import httpx
 
-    class RejectedClient:
-        def __init__(self, **kwargs):
-            self.models = self
-
-        def __enter__(self):
-            return self
-
-        def __exit__(self, *_):
-            return False
-
-        def generate_content(self, **kwargs):
-            raise errors.ClientError(403, {"error": {"message": "DO_NOT_ECHO_PROVIDER_DETAILS", "status": "PERMISSION_DENIED"}})
+    def rejected(url, **kwargs):
+        return httpx.Response(403, request=httpx.Request("POST", url),
+                              text="DO_NOT_ECHO_PROVIDER_DETAILS")
 
     admin = login(client)
-    app.config.update(AI_MODE="gemini_fallback", GEMINI_API_KEY="mock-only")
-    monkeypatch.setattr(ai_service.genai, "Client", RejectedClient)
+    app.config.update(AI_MODE="groq_fallback", GROQ_API_KEY="mock-only")
+    monkeypatch.setattr(ai_service.httpx, "post", rejected)
     response = client.post("/api/ml/generate-workflow", headers=admin, json={"prompt": "Create purchase approval with a webhook"})
     assert response.status_code == 502
     assert "DO_NOT_ECHO_PROVIDER_DETAILS" not in response.get_data(as_text=True)
-    assert response.json["source"] == "gemini"
+    assert response.json["source"] == "groq"
     assert generate(client, admin, "purchase")
 
 
 def test_local_notification_preview_and_model_admin_permissions(client, app, monkeypatch):
-    app.config["AI_MODE"] = "gemini_disabled"
+    app.config["AI_MODE"] = "groq_disabled"
     admin, faculty = login(client), login(client, "faculty")
     monkeypatch.setattr(ai_service, "draft_notification", lambda *_: pytest.fail("Local notification must stay offline"))
     response = client.post("/api/ai/draft-notification", headers=admin, json={"prompt":"Tell the student their request was approved."})
@@ -285,7 +276,7 @@ def test_concurrent_event_review_cannot_overbook(client, app):
     workflow = publish(client, admin, generate(client, admin, "event"))
     registration = dict(email="parallel@flowpilot.test", password="demo-password123", name="Parallel Student")
     assert client.post("/api/auth/register", json=registration).status_code == 201
-    token = client.post("/api/auth/login", json=registration).json["token"]
+    token = client.post("/api/auth/login", json={**registration, "role": "STUDENT"}).json["token"]
     first = submit(client, student, workflow, answers("event"))
     second = submit(client, {"Authorization":"Bearer " + token}, workflow, {**answers("event"), "usn":"USN-2"})
     ids = [get_pending(client, faculty, row["id"])["id"] for row in (first, second)]

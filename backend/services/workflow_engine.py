@@ -16,6 +16,7 @@ from .workflow_schema import form_of
 
 TEMPLATE = re.compile(r"\{\{\s*([A-Za-z][A-Za-z0-9_.]*)\s*\}\}")
 WAITING = ("WAITING_FOR_APPROVAL", "WAITING_FOR_INPUT", "WAITING_FOR_DELAY")
+LEGACY_HOD_GROUP = "HOD"
 
 
 class FlowError(Exception):
@@ -132,18 +133,29 @@ def execute_analysis_node(execution, application, node):
     return "next"
 
 
-def approvers(config):
+def approvers(config, requester_department=None):
     query = db.select(User).filter_by(role=config["assigned_role"], active=True)
+    if config["assigned_role"] == "HOD":
+        query = query.where(User.department != "")
     if config.get("assigned_user"):
         query = query.filter_by(id=config["assigned_user"])
     if config.get("department"):
         query = query.filter_by(department=config["department"])
-    return db.session.scalars(query).all()
+    recipients = list(db.session.scalars(query))
+    if (config["assigned_role"] == "FACULTY" and config.get("department") == LEGACY_HOD_GROUP
+            and not config.get("assigned_user") and requester_department != ""):
+        recipients.extend(approvers({"assigned_role": "HOD", "department": requester_department}))
+    return recipients
 
 
 def execute_approval_node(execution, application, node):
     config = node["config"]
-    recipients = approvers(config)
+    if config["assigned_role"] == "HOD":
+        department = application.student.department
+        if not department or (config["department"] and config["department"] != department):
+            raise FlowError("HOD review requires a requester in the assigned department.")
+        config = {**config, "department": department}
+    recipients = approvers(config, application.student.department)
     if not recipients:
         raise FlowError("No active approver matches this assignment.")
     approval = Approval(execution_id=execution.id, application_id=application.id, node_id=node["id"],

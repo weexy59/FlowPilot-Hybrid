@@ -1,10 +1,10 @@
 # FlowPilot operating guide
 
-Start with a seeded leave request to see the full lifecycle. Then build a workflow, simulate both decision paths, and publish a version that a student can submit. This guide also covers reviewer assignment, dashboards, Gemini, and recovery when a run stops.
+Start with a seeded leave request to see the full lifecycle. Then build a workflow, simulate both decision paths, and publish a version that a student can submit. This guide also covers reviewer assignment, dashboards, Groq, and recovery when a run stops.
 
 ## 1. Open the app and sign in
 
-Open [FlowPilot](http://127.0.0.1:5173/) and select **Log in**. If you can sign in, continue to the walkthrough. If you just extracted the ZIP or the site is unavailable, follow [Start FlowPilot locally](#10-start-flowpilot-locally).
+Open [FlowPilot](http://127.0.0.1:5173/) and select **Log in**. Choose your assigned role under **Login as**, then enter your account email and password. If you can sign in, continue to the walkthrough. If you just extracted the ZIP or the site is unavailable, follow [Start FlowPilot locally](#10-start-flowpilot-locally).
 
 The seeded accounts all use the development password `FlowPilot-demo-2026`.
 
@@ -13,7 +13,7 @@ The seeded accounts all use the development password `FlowPilot-demo-2026`.
 | Administrator | `admin@flowpilot.test` | Create and publish workflows, inspect all runs and approvals, manage users, and open analytics |
 | Student | `student@flowpilot.test` | Submit forms as Rahul Sharma, correct submissions, track requests, and read notifications |
 | Faculty reviewer | `faculty@flowpilot.test` | Review assigned requests as Priya Menon from CSE |
-| HOD reviewer | `hod@flowpilot.test` | Review escalated leave requests as Meera Iyer from the HOD group |
+| HOD reviewer | `hod@flowpilot.test` | Review escalated leave requests as Meera Iyer, the CSE Head of Department |
 
 Use the app in separate browser profiles or a normal and a private window to keep roles open side by side. To rotate through roles in one window, select **Sign out** at the bottom of the sidebar and sign in again. On a small screen, open the sidebar with the menu button in the top bar.
 
@@ -81,7 +81,7 @@ The template library also includes **Student Club Membership Approval** and **Do
 | **Approval** | Set who can review and which decisions are available. Connect each enabled **Approved** or **Rejected** output. Select **Require a rejection reason** when reviewers need to record one. |
 | **Condition** | Enter a context variable, choose an operator and comparison type, and connect **True** and **False**. To escalate longer leave, use `duration_days`, **Greater than**, and the number `3`. Use **Is empty** or **Is not empty** for presence checks. |
 | **Database action** | Use **Set status** to update the application outcome, or **Set record** to write an application record field. A record value can reference a variable such as `{{remarks}}`. **Approved** and **Rejected** statuses require matching human decisions earlier in the path. |
-| **Notification** | Choose **Requester**, **Faculty**, or **Admin**. Enter a title and text. The message can use saved values such as `{{status}}` and `{{data.name}}`. Place the notification after any status update it should display. Use **Draft with Gemini** after configuring a key. |
+| **Notification** | Choose **Requester**, **Faculty**, or **Admin**. Enter a title and text. The message can use saved values such as `{{status}}` and `{{data.name}}`. Place the notification after any status update it should display. Use **Draft with Groq** after configuring a key. |
 | **Delay** | Enter a number of seconds and connect the next step. The runtime saves the resume time and the worker continues the run after it is due. |
 | **End** | Enter a completion message and, where appropriate, a final application status. A completed run may retain an outcome such as Approved, Rejected, Confirmed, or Waitlisted. |
 
@@ -112,11 +112,11 @@ Open **Simulate** on the **Purchase Request and Approval** template or a copy th
 
 ## 5. Generate workflows with local intelligence
 
-In **AI Builder**, enter a supported workflow description and select **Generate workflow**. The app identifies the category, composes a graph and saves it as a draft. Choose a category explicitly if an ambiguous request needs clarification. Select **Review in visual editor** to inspect the generated graph, or **Optimize draft** to preview a validated local improvement. Gemini is optional for supported generation. See the [hybrid setup guide](SETUP_GUIDE.md) for the complete offline walkthrough.
+In **AI Builder**, enter a supported workflow description and select **Generate workflow**. The app identifies the category, composes a graph and saves it as a draft. Choose a category explicitly if an ambiguous request needs clarification. Select **Review in visual editor** to inspect the generated graph, or **Optimize draft** to preview a validated local improvement. Groq is optional for supported generation. See the [hybrid setup guide](SETUP_GUIDE.md) for the complete offline walkthrough.
 
-### Use Gemini fallback
+### Use Groq fallback
 
-Set `GEMINI_API_KEY` in the root `.env` file on your machine and restart the Flask terminal. Set `GEMINI_MODEL` there if your key needs another supported model. The local review, template, and execution exercises can be completed without a key.
+Set `GROQ_API_KEY` in the root `.env` file on your machine and restart the Flask terminal. Set `GROQ_MODEL` there if your key needs another supported model. The local review, template, and execution exercises can be completed without a key.
 
 ### Generate a draft
 
@@ -134,7 +134,7 @@ Use this prompt for a first test.
 2. Enter a concrete change, such as `Add a 10-second delay after intake and before faculty review`. Select **Preview changes**.
 3. Review the list of graph changes. Choose **Accept and save draft** to save a version or **Discard** to close the preview. Validate and publish from the editor when ready.
 4. To ask a question about the current graph, use the **Workflow assistant** icon. Ask which steps run after rejection or which variables a condition can read.
-5. To draft message text, select a Notification node, expand **Draft with Gemini**, enter the intended audience and message, and select **Draft message**. Review the inserted text before saving.
+5. To draft message text, select a Notification node, expand **Draft with Groq**, enter the intended audience and message, and select **Draft message**. Review the inserted text before saving.
 
 ## 6. Use application intelligence and analytics
 
@@ -158,7 +158,7 @@ As Administrator, open **Executions** and filter by status. Open an execution to
 | **Waiting for approval** | A reviewer who matches the step’s assignment settings opens the pending approval and records a decision. |
 | **Waiting for delay** | Check the saved resume time. Start the worker on the same database if it is stopped. |
 | **Completed** | Review the final application status and the recorded path. |
-| **Failed** | Read the failed step and error. Resolve the cause and use **Retry step** as administrator. If Gemini is configured, **Explain error** offers additional context. |
+| **Failed** | Read the failed step and error. Resolve the cause and use **Retry step** as administrator. If Groq is configured, **Explain error** offers additional context. |
 | **Cancelled** | The run has stopped. Submit a fresh application if the process should start again. |
 
 For a safe practice exercise, use a copy of the purchase workflow. Assign its approval step to a dedicated demo faculty user and publish while that user is active. Disable the demo reviewer, then submit an application to that copy. In **Executions**, open the failed run and inspect the missing-approver error. Re-enable the reviewer, use **Retry step**, and confirm that the run moves to **Waiting for approval**. Editing and republishing the workflow affects future submissions, so retry recovery should address the existing run’s actual assignment.
@@ -173,9 +173,9 @@ To stop a waiting or failed run intentionally, open it as administrator, select 
 
 ## 8. Manage access
 
-1. As Administrator, open **User Management → Add user**. Enter a name, email, temporary password, role and, when used for routing, a department such as `CSE` or `HOD`. Choose **Create user**.
-2. Use the role dropdown or **Enable** and **Disable** for existing accounts. A disabled or reassigned reviewer may stop matching pending workflow steps. Check the workflow assignments before making access changes.
-3. For individual assignment, select the reviewer in the Approval node’s **Assigned user** list. For group assignment, leave **Any eligible reviewer** selected and specify the desired role and, optionally, department. If both an individual and department are set, they must match.
+1. As Administrator, open **User Management → Add user**. Enter a name, email, temporary password, role, and the institutional department for Faculty or HOD accounts, such as `CSE`. Choose **Create user**.
+2. Use **Edit** to update an existing account’s role and department together. Use **Enable** and **Disable** to manage access. A disabled or reassigned reviewer may stop matching pending workflow steps. Check the workflow assignments before making access changes.
+3. For individual assignment, select the reviewer in the Approval node’s **Assigned user** list. For group assignment, leave **Any eligible reviewer** selected and specify the desired role and, optionally, department. If both an individual and department are set, they must match. A Head of Department assignment with a blank department routes to the department on the requester’s account.
 4. Use **Settings** or **Profile** to check the role and department of the account signed in. New accounts created from the public registration screen receive the Student role.
 
 ## 9. Troubleshoot common problems
@@ -193,7 +193,7 @@ To stop a waiting or failed run intentionally, open it as administrator, select 
 | File rejected | Use an actual PDF, PNG, or JPEG of up to 1 MB. A renamed file still needs to match the supported format. |
 | Delay remains waiting | Check the resume time and that the worker and API use the same `DATABASE_URL`. Run the worker with `--once` for a single pass over due records. |
 | ML prediction says unavailable | Register the included model with `train-priority --reuse` or train a new copy. The workflow can continue using the rule-based review information. |
-| Gemini says unavailable | Check `GEMINI_API_KEY` and `GEMINI_MODEL` in the backend `.env`, then restart Flask. Review the Google project’s model access if the request still fails. |
+| Groq says unavailable | Check `GROQ_API_KEY` and `GROQ_MODEL` in the backend `.env`, then restart Flask. Review model availability in the Groq Console if the request still fails. |
 
 ## 10. Start FlowPilot locally
 
@@ -265,5 +265,5 @@ On Windows PowerShell, use `py -3.13 -m venv .venv`, use `.\.venv\Scripts\python
 
 - **Postman.** Import [the local demo collection](FlowPilot.postman_collection.json). With the demo API running, run **Health**, each sign-in request, and the remaining requests in collection order. The scripts save local tokens and record IDs as collection variables. The purchase scenario submits a real demo application, approves it and reads the execution logs and notifications.
 - **Automated verification.** From the project root, run `.venv/bin/python -m pytest backend/tests -q` and `npm --prefix frontend run build`. For Playwright setup and browser tests, follow [the testing section of the README](../README.md#testing). Use a demo database for browser tests because the tests submit and decide requests.
-- **Hackathon demo.** Use [the hackathon guide](HACKATHON.md) for the pitch, sample Gemini prompt, live walkthrough, and judge questions. Start with a fresh practice database if you want the seeded approvals available at the start.
+- **Hackathon demo.** Use [the hackathon guide](HACKATHON.md) for the pitch, sample Groq prompt, live walkthrough, and judge questions. Start with a fresh practice database if you want the seeded approvals available at the start.
 - **Deployment.** Use [the README deployment section](../README.md#deployment) to configure the Flask API, a persistent database, the worker when needed, and the Vite frontend. For a hosted environment, create the first real administrator with `flask --app backend.app create-admin` after database initialization and use deployment-specific secrets.

@@ -110,8 +110,7 @@ def optimize(definition, workflow_id=None):
                 fork = add_node("opt_threshold", "CONDITION", "Check escalation threshold", position,
                                 {"variable": variable, "operator": "greater_than", "value": threshold})
                 extra = add_node("opt_reviewer", "APPROVAL", "Escalation review", {**position, "x": position["x"] + 220},
-                                 {"assigned_role": "FACULTY" if category == "leave" else "ADMIN",
-                                  "department": "HOD" if category == "leave" else None})
+                                 {"assigned_role": "HOD" if category == "leave" else "ADMIN"})
                 approved["target"] = fork
                 add_link(fork, original, "false")
                 add_link(fork, extra, "true")

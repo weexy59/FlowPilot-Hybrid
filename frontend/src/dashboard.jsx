@@ -124,8 +124,11 @@ function FacultyDashboard({ user }) {
   const decisions = useData('/approvals?per_page=15', 8000)
   const queue = useData('/intelligence/priority-queue?review=true', 10000)
   const closed = decisions.data?.items.filter(row => row.decision !== 'PENDING') || []
+  const departmentReview = user.role === 'HOD'
   return <>
-    <Greeting user={user} actions={<Button as={Link} to="/approvals" icon={ClipboardCheck}>Review requests</Button>}>Manage assigned requests and review recent decisions.</Greeting>
+    <Greeting user={user} actions={<Button as={Link} to="/approvals" icon={ClipboardCheck}>Review requests</Button>}>
+      {departmentReview ? `Review escalated applications and faculty recommendations for ${user.department}.` : 'Manage assigned requests and review recent decisions.'}
+    </Greeting>
     <section className="stats-grid three"><Stat label="Pending approvals" value={pending.data?.total} icon={Hourglass} tone="yellow"/>
       <Stat label="Recently reviewed" value={decisions.data ? closed.length : null} icon={CheckCircle2} tone="green"/>
       <Stat label="Needs attention" value={queue.data?.items.length} icon={TriangleAlert} tone="blush"/></section>
@@ -169,6 +172,6 @@ function StudentDashboard({ user }) {
 export function Dashboard() {
   const { user } = useAuth()
   if (user.role === 'ADMIN') return <AdminDashboard user={user}/>
-  if (user.role === 'FACULTY') return <FacultyDashboard user={user}/>
+  if (user.role === 'FACULTY' || user.role === 'HOD') return <FacultyDashboard user={user}/>
   return <StudentDashboard user={user}/>
 }

@@ -12,25 +12,40 @@ from ..services import application_intelligence_service as intelligence
 from ..services import workflow_engine as engine
 from ..services.forms import public_answers, validate_answers
 from ..services.workflow_schema import form_of
-from .auth import authenticated, payload, string
+from .auth import REVIEW_ROLES, authenticated, payload, string
 from .workflows import page
 
 api = Blueprint("operations", __name__, url_prefix="/api")
 
 
 def assignment(user):
+    department = Approval.assigned_department == user.department
+    assigned_role = Approval.assigned_role == user.role
+    if user.role == "HOD":
+        if not user.department:
+            return Approval.id.is_(None)
+        legacy = and_(
+            Approval.assigned_role == "FACULTY",
+            Approval.assigned_department == engine.LEGACY_HOD_GROUP,
+            Approval.assigned_to.is_(None),
+            Approval.application.has(Application.student.has(User.department == user.department)),
+        )
+        eligible = or_(and_(assigned_role, department), legacy)
+        decided = and_(Approval.decided_by == user.id, eligible)
+    else:
+        decided = Approval.decided_by == user.id
+        eligible = and_(assigned_role, or_(department, Approval.assigned_department.is_(None)))
     return or_(
-        Approval.decided_by == user.id,
-        and_(Approval.decision == "PENDING", Approval.assigned_role == user.role,
-             or_(Approval.assigned_to == user.id, Approval.assigned_to.is_(None)),
-             or_(Approval.assigned_department == user.department, Approval.assigned_department.is_(None))),
+        decided,
+        and_(Approval.decision == "PENDING", eligible,
+             or_(Approval.assigned_to == user.id, Approval.assigned_to.is_(None))),
     )
 
 
 def scope(user, execution):
     if user.role == "ADMIN" or execution.requester_id == user.id:
         return True
-    return user.role == "FACULTY" and db.session.scalar(db.select(Approval.id).where(
+    return user.role in REVIEW_ROLES and db.session.scalar(db.select(Approval.id).where(
         Approval.execution_id == execution.id, assignment(user)).limit(1)) is not None
 
 
@@ -199,13 +214,13 @@ def attachment(user, key, field):
 
 def approval_query(user):
     query = db.select(Approval)
-    return query.where(assignment(user)) if user.role == "FACULTY" else query
+    return query.where(assignment(user)) if user.role in REVIEW_ROLES else query
 
 
 @api.get("/approvals")
 @api.get("/approvals/")
 @api.get("/approvals/pending")
-@authenticated("ADMIN", "FACULTY")
+@authenticated("ADMIN", *REVIEW_ROLES)
 def approvals(user):
     query = approval_query(user)
     status = "PENDING" if request.path.endswith("/pending") else request.args.get("decision")
@@ -241,27 +256,31 @@ def get_approval(user, key):
     return row
 
 
+def can_decide(user, row):
+    if user.role == "HOD" and row.assigned_role == "FACULTY":
+        return (row.assigned_department == engine.LEGACY_HOD_GROUP and not row.assigned_to
+                and bool(user.department) and row.application.student.department == user.department)
+    return (row.assigned_role == user.role
+            and (not row.assigned_to or row.assigned_to == user.id)
+            and (not row.assigned_department or row.assigned_department == user.department))
+
+
 @api.get("/approvals/<key>")
-@authenticated("ADMIN", "FACULTY")
+@authenticated("ADMIN", *REVIEW_ROLES)
 def approval_detail(user, key):
     row = get_approval(user, key)
-    allowed = row.assigned_role == user.role and (not row.assigned_to or row.assigned_to == user.id) and (
-        not row.assigned_department or row.assigned_department == user.department
-    )
-    return {"approval": {**approval_json(row, True), "can_decide": allowed and row.decision == "PENDING"}}
+    return {"approval": {**approval_json(row, True), "can_decide": can_decide(user, row) and row.decision == "PENDING"}}
 
 
 @api.post("/approvals/<key>/<verb>")
-@authenticated("ADMIN", "FACULTY")
+@authenticated("ADMIN", *REVIEW_ROLES)
 def decide(user, key, verb):
     if verb not in ("approve", "reject"):
         abort(404)
     row = get_approval(user, key)
     if row.decision != "PENDING":
         abort(409, "This approval is no longer pending.")
-    if row.assigned_role != user.role or (row.assigned_to and row.assigned_to != user.id) or (
-        row.assigned_department and row.assigned_department != user.department
-    ):
+    if not can_decide(user, row):
         abort(403, "This approval is assigned to another reviewer.")
     decision = {"approve": "APPROVED", "reject": "REJECTED"}[verb]
     config = approval_config(row)
@@ -283,7 +302,7 @@ def executions(user):
     query = db.select(WorkflowExecution)
     if user.role == "STUDENT":
         query = query.filter_by(requester_id=user.id)
-    if user.role == "FACULTY":
+    if user.role in REVIEW_ROLES:
         query = query.where(WorkflowExecution.id.in_(db.select(Approval.execution_id).where(assignment(user))))
     if request.args.get("status"):
         query = query.filter_by(status=request.args["status"])

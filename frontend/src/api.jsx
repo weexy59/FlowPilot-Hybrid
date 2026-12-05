@@ -2,15 +2,18 @@ import axios from 'axios'
 import { createContext, useCallback, useContext, useEffect, useState } from 'react'
 
 export const api = axios.create({ baseURL: import.meta.env.VITE_API_URL || '/api', timeout: 85000 })
+export const dashboardPath = role => `/overview/${role.toLowerCase()}`
 api.interceptors.request.use(config => {
   const token = sessionStorage.getItem('flowpilot-token')
   if (token) config.headers.Authorization = `Bearer ${token}`
   return config
 })
 api.interceptors.response.use(response => response.data, error => {
-  if (error.response?.status === 401 && sessionStorage.getItem('flowpilot-token')) {
+  const token = sessionStorage.getItem('flowpilot-token')
+  if (error.response?.status === 401 && token && error.config?.url !== '/auth/login'
+      && error.config?.headers?.Authorization === `Bearer ${token}`) {
     sessionStorage.removeItem('flowpilot-token')
-    window.dispatchEvent(new Event('flowpilot-session-ended'))
+    window.dispatchEvent(new CustomEvent('flowpilot-session-ended', { detail: error.response.data?.error }))
   }
   return Promise.reject(error)
 })
@@ -24,23 +27,47 @@ const Session = createContext(null)
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null)
   const [loading, setLoading] = useState(Boolean(sessionStorage.getItem('flowpilot-token')))
+  const [sessionMessage, setSessionMessage] = useState('')
+  const [sessionError, setSessionError] = useState('')
   const logout = useCallback(() => {
     sessionStorage.removeItem('flowpilot-token')
     setUser(null)
+    setSessionError('')
+    setSessionMessage('')
+    setLoading(false)
+  }, [])
+  const restore = useCallback(async () => {
+    const token = sessionStorage.getItem('flowpilot-token')
+    if (!token) return
+    setLoading(true)
+    setSessionError('')
+    try {
+      const result = await api.get('/auth/me')
+      if (sessionStorage.getItem('flowpilot-token') === token) setUser(result.user)
+    } catch (error) {
+      if (sessionStorage.getItem('flowpilot-token') === token) setSessionError(message(error))
+    } finally {
+      setLoading(false)
+    }
   }, [])
   useEffect(() => {
-    if (sessionStorage.getItem('flowpilot-token')) {
-      api.get('/auth/me').then(result => setUser(result.user)).catch(logout).finally(() => setLoading(false))
+    function sessionEnded(event) {
+      logout()
+      setSessionMessage(event.detail || 'Sign in to continue.')
     }
-    window.addEventListener('flowpilot-session-ended', logout)
-    return () => window.removeEventListener('flowpilot-session-ended', logout)
-  }, [logout])
+    window.addEventListener('flowpilot-session-ended', sessionEnded)
+    restore()
+    return () => window.removeEventListener('flowpilot-session-ended', sessionEnded)
+  }, [logout, restore])
   async function login(credentials) {
     const result = await api.post('/auth/login', credentials)
     sessionStorage.setItem('flowpilot-token', result.token)
+    setSessionMessage('')
+    setSessionError('')
     setUser(result.user)
+    return result.user
   }
-  return <Session.Provider value={{ user, loading, login, logout }}>{children}</Session.Provider>
+  return <Session.Provider value={{ user, loading, login, logout, restore, sessionMessage, sessionError }}>{children}</Session.Provider>
 }
 
 export const useAuth = () => useContext(Session)

@@ -356,9 +356,19 @@ tr:last-child td { border-bottom: 0; }
 .landing-features > h2 { font-size: 1.5rem; margin-bottom: 10px; }
 .public-footer { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px clamp(15px, 4vw, 49px); border-top: 1px solid var(--line); }
 .public-footer > a:last-child { color: var(--accent); }
-.auth-grid { min-height: 66vh; display: grid; grid-template-columns: 1fr minmax(270px, 415px); align-items: center; gap: 20px; padding: clamp(20px, 5vw, 65px); }
+.auth-grid { min-height: 66vh; display: grid; grid-template-columns: minmax(0, 1fr) minmax(310px, 510px); align-items: center; gap: clamp(20px, 4vw, 48px); padding: clamp(20px, 5vw, 65px); }
 .auth-panel { padding: 20px; background: var(--blush); }
 .auth-panel h2 { font-size: 1.5rem; }
+.login-roles { min-width: 0; margin: 0; padding: 0; border: 0; }
+.login-roles legend { margin-bottom: 8px; padding: 0; font-weight: 650; }
+.login-role-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.login-role { position: relative; display: grid; grid-template-columns: auto 1fr; align-content: start; align-items: center; gap: 4px 7px; border: 1px solid #c9b6ca; border-radius: 12px; padding: 10px; background: #fff9fd; cursor: pointer; }
+.login-role input { position: absolute; inline-size: 1px; block-size: 1px; opacity: 0; }
+.login-role svg { color: #765278; }
+.login-role small { grid-column: 1 / -1; color: #5d4a60; line-height: 1.35; }
+.login-role:has(input:checked) { border-color: #765278; background: #f2e4f3; box-shadow: inset 0 0 0 1px #765278; }
+.login-role:has(input:focus-visible) { outline: 2px solid #49304b; outline-offset: 2px; }
+.login-role:has(input:disabled) { cursor: wait; }
 .auth-intro h1 { font-size: clamp(2.35rem, 5vw, 4.3rem); margin-top: 12px; }
 .auth-intro .brand-mark { width: 44px; height: 44px; }
 .password-field { position: relative; }

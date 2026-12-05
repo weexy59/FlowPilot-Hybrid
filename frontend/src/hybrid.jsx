@@ -5,7 +5,7 @@ import { api, useAction, useData } from './api'
 import { Badge, Button, DataState, Dialog, Feedback, Header, Pager, Panel, SelectField, Stat, Table, TextArea, dateTime, titleCase } from './components'
 
 const percent = value => value == null ? '—' : `${(value * 100).toFixed(1)}%`
-const engineName = value => value === 'gemini' ? 'Gemini fallback' : 'Local intelligence'
+const engineName = value => value === 'groq' ? 'Groq fallback' : value === 'local' ? 'Local intelligence' : titleCase(value)
 const modelNames = {workflow_category: 'Workflow category', workflow_intent: 'Workflow intent', priority: 'Application priority', anomaly: 'Anomaly detection'}
 
 export function AssistantConsole({ graph }) {
@@ -16,7 +16,7 @@ export function AssistantConsole({ graph }) {
   async function ask(event) {
     event.preventDefault()
     const result = await action.run(() => graph
-      ? api.post('/ai/workflow-assistant', { question, definition: graph, history: turns.filter(turn => turn.source === 'gemini').slice(-4).map(({question, answer}) => ({question, answer})) })
+      ? api.post('/ai/workflow-assistant', { question, definition: graph, history: turns.filter(turn => turn.source === 'groq').slice(-4).map(({question, answer}) => ({question, answer})) })
       : api.post('/ml/assistant', { question }))
     if (result) { setResponse(result); setTurns(previous => [...previous, { question, answer: result.answer, source: result.source }]) }
     else setResponse(null)
@@ -116,21 +116,21 @@ export function HybridDashboard() {
       <><Button as={Link} to="/assistant" variant="secondary" icon={MessageCircle}>Assistant</Button>
         <Button as={Link} to="/intelligence" variant="secondary" icon={Activity}>Application analytics</Button></>}/>
     <DataState state={health}>{health.data && <Panel title="Processing configuration" className="card-rose">
-      <p><strong>{titleCase(health.data.mode)}</strong> · {health.data.gemini_configured ? 'Gemini fallback configured' : 'Gemini unavailable or disabled'}</p>
+      <p><strong>{titleCase(health.data.mode)}</strong> · {health.data.groq_configured ? 'Groq fallback configured' : 'Groq unavailable or disabled'}</p>
       <div className="node-summary">{Object.entries(health.data.models).map(([key, model]) =>
         <Badge key={key} value={model.available ? 'AVAILABLE' : 'FAILED'} text={`${modelNames[key]} · ${model.available ? 'Ready' : 'Unavailable'}`}/>)}</div>
       <details><summary>Supported workflow categories</summary><p>{health.data.categories.map(item => item.name).join(' · ')}</p></details>
     </Panel>}</DataState>
     <section className="stats-grid panel-footer">
       <Stat label="Local requests" value={data?.engines.local ?? (data ? 0 : null)} icon={Cpu} detail={data && `${data.local_percentage}% of all requests`}/>
-      <Stat label="Gemini requests" value={data?.engines.gemini ?? (data ? 0 : null)} icon={Sparkles} detail={data && `${data.fallback_percentage}% used fallback`} tone="green"/>
-      <Stat label="Workflows generated" value={data && (data.generated.local || 0) + (data.generated.gemini || 0)} icon={GitBranch} tone="yellow"/>
+      <Stat label="Groq requests" value={data?.engines.groq ?? (data ? 0 : null)} icon={Sparkles} detail={data && `${data.fallback_percentage}% used fallback`} tone="green"/>
+      <Stat label="Workflows generated" value={data && Object.values(data.generated).reduce((total, count) => total + count, 0)} icon={GitBranch} tone="yellow"/>
       <Stat label="Failed requests" value={data && (data.status_counts.failed || 0)} icon={TriangleAlert} tone="blush"/>
     </section>
     <div className="content-columns columns-even">
       <Panel title="Processing overview" icon={Timer} className="card-lilac"><DataState state={statistics}>{data && <>
-        <p>Average local time <strong>{data.average_ms.local ?? '—'} ms</strong> · Average Gemini time <strong>{data.average_ms.gemini ?? '—'} ms</strong></p>
-        <p>Generated locally <strong>{data.generated.local || 0}</strong> · Generated with Gemini <strong>{data.generated.gemini || 0}</strong></p>
+        <p>Average local time <strong>{data.average_ms.local ?? '—'} ms</strong> · Average Groq time <strong>{data.average_ms.groq ?? '—'} ms</strong></p>
+        <p>Generated locally <strong>{data.generated.local || 0}</strong> · Generated with Groq <strong>{data.generated.groq || 0}</strong></p>
         <p>Optimization checks <strong>{data.optimization_requests}</strong> · Requests needing clarification <strong>{data.status_counts.clarification || 0}</strong></p>
         <ul className="issue-list">{Object.entries(data.workflow_categories).map(([key, value]) => <li key={key}>{titleCase(key)} · {value}</li>)}</ul>
       </>}</DataState></Panel>
@@ -166,7 +166,7 @@ export function HybridDashboard() {
       </>}</DataState>
     </Panel>
     <Panel title="Processing history" className="panel-footer" action={<SelectField label="Engine" value={engine} options={[
-      {value:'',label:'All engines'}, {value:'local',label:'Local intelligence'}, {value:'gemini',label:'Gemini'}]}
+      {value:'',label:'All engines'}, {value:'local',label:'Local intelligence'}, {value:'groq',label:'Groq'}]}
       onChange={event => { setEngine(event.target.value); setPage(1) }}/>}>
       <DataState state={history} empty={!history.data?.items.length} title="No requests recorded yet">
         <Table headers={['Request ID', 'Type', 'Engine', 'Model version', 'Time', 'Confidence', 'Timestamp', 'Status']}>

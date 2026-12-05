@@ -9,11 +9,12 @@ from .workflow_schema import form_of
 
 
 def accessible(actor):
+    from ..routes.auth import REVIEW_ROLES
     from ..routes.operations import assignment
     query = db.select(Application)
     if actor.role == "STUDENT":
         return query.where(Application.student_id == actor.id)
-    if actor.role == "FACULTY":
+    if actor.role in REVIEW_ROLES:
         return query.where(Application.execution_id.in_(db.select(Approval.execution_id).where(assignment(actor))))
     return query
 

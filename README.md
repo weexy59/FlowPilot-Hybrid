@@ -6,7 +6,7 @@ Follow the [FlowPilot operating guide](docs/USER_GUIDE.md) for step-by-step inst
 
 ## Hybrid intelligence
 
-FlowPilot now generates supported workflows locally, with optional Gemini fallback for complex requests. The hybrid release includes four trained models, their synthetic datasets, and an additive database upgrade. The AI Builder, workflow optimizer, scoped assistant, application review notes and AI & ML Intelligence Dashboard use the same database and execution engine.
+FlowPilot now generates supported workflows locally, with optional Groq fallback for complex requests. The hybrid release includes four trained models, their synthetic datasets, and an additive database upgrade. The AI Builder, workflow optimizer, scoped assistant, application review notes and AI & ML Intelligence Dashboard use the same database and execution engine.
 
 - [Setup and startup](docs/SETUP_GUIDE.md)
 - [Hybrid architecture](docs/ML_ARCHITECTURE.md)
@@ -56,7 +56,7 @@ Start the services in separate terminals from the project root.
 npm --prefix frontend run dev -- --host 127.0.0.1
 ```
 
-Open [FlowPilot locally](http://127.0.0.1:5173/). The frontend forwards `/api` to port 5001 in development. Use the seeded workflows to run real approvals locally when a Gemini key is unavailable. To run scheduled Delay nodes, start a third process from the project root.
+Open [FlowPilot locally](http://127.0.0.1:5173/). The frontend forwards `/api` to port 5001 in development. Use the seeded workflows to run real approvals locally when a Groq key is unavailable. To run scheduled Delay nodes, start a third process from the project root.
 
 ```bash
 .venv/bin/flask --app backend.app worker
@@ -82,16 +82,16 @@ The seed adds all five templates, published intake workflows, and demonstration 
 | `JWT_SECRET_KEY` | Flask | At least 32 characters. Generate a separate secret for each deployment. |
 | `DATABASE_URL` | Flask and worker | Defaults to local `instance/flowpilot.sqlite`. Also accepts a PostgreSQL connection URI. |
 | `CORS_ORIGINS` | Flask | Comma-separated exact frontend origins. |
-| `AI_MODE` | Flask | `local_only`, `gemini_disabled`, `hybrid`, or `gemini_fallback`. Defaults to `hybrid`. |
+| `AI_MODE` | Flask | `local_only`, `groq_disabled`, `hybrid`, or `groq_fallback`. Defaults to `hybrid`. |
 | `ML_CONFIDENCE_THRESHOLD` | Flask | Minimum probability for a model-only category. Defaults to `0.70`. |
-| `GEMINI_API_KEY` | Flask | Add your Google AI Studio key in the ignored root `.env` and restart Flask. |
-| `GEMINI_MODEL` | Flask | Defaults to the configurable `gemini-3.8-flash` model. |
+| `GROQ_API_KEY` | Flask | Use a key from the [Groq Console](https://console.groq.com/keys). Configure it only on the backend. |
+| `GROQ_MODEL` | Flask | Defaults to the configurable `openai/gpt-oss-120b` model. |
 | `DEMO_SEED` | Flask CLI | Explicitly enable development-only account seeding. |
 | `PRIORITY_THRESHOLDS` | Flask | Three ascending cutoffs for medium, high and critical. Defaults to `40,70,85`. |
 | `ML_ARTIFACT_DIR` | Flask and training | Optional filesystem directory for the trusted local model and metadata. |
 | `VITE_API_URL` | Vite build | Defaults to `/api` in development. Use the full deployed Flask API URL for Vercel. |
 
-Gemini is called by Flask through the official Google GenAI Python SDK. Access to the configured model depends on the Google project. The key is never required by Vite. A missing key returns a clear unavailable response in AI tools. Workflows, templates, forms, execution, approval and in-app notifications continue locally.
+Flask calls the [Groq Chat Completions API](https://console.groq.com/docs/api-reference) through HTTPX. Workflow and drafting requests use text and JSON Object Mode with application-side validation. Vite requires only the Flask API URL. A missing key returns a clear unavailable response in AI tools. Workflows, templates, forms, execution, approval and in-app notifications continue locally.
 
 ## Architecture
 
@@ -99,7 +99,7 @@ Gemini is called by Flask through the official Google GenAI Python SDK. Access t
 flowchart LR
     React["React · Vite · React Flow"] -->|"Bearer JWT / JSON"| Flask["Flask Blueprints"]
     Flask --> Graph["Pydantic schema and graph checks"]
-    Flask --> Gemini["Gemini structured generation"]
+    Flask --> Groq["Groq structured generation"]
     Graph --> Engine["Workflow interpreter"]
     Engine <--> DB[("SQLite / PostgreSQL")]
     Engine --> ML["Form checks and scikit-learn priorities"]
@@ -108,10 +108,10 @@ flowchart LR
     React --> Charts["Recharts monitoring and analytics"]
 ```
 
-- **Workflow authoring.** Create manually, start from a template or ask Gemini for a draft. Pydantic validates node configs and graph integrity. Publishing checks active assignees, and draft edits create new versions. The AI modification preview displays added, removed and changed nodes and connections before saving.
+- **Workflow authoring.** Create manually, start from a template or ask Groq for a draft. Pydantic validates node configs and graph integrity. Publishing checks active assignees, and draft edits create new versions. The AI modification preview displays added, removed and changed nodes and connections before saving.
 - **Execution.** Submission binds an application to the published version ID. The interpreter handles typed, allowlisted nodes and persists at approval, correction and delay steps. Condition variables resolve against JSON context. Approval claims use an atomic status update, and node savepoints allow safe retries with idempotent in-app notifications.
 - **Application intelligence.** Reusable form rules check completeness and dates, flag potential duplicates and overlaps, and preserve analysis history. A scikit-learn pipeline predicts priority independently from the configurable rule-based score. The faculty queue shows the signals, an explanation and the availability of the model. A trained model never issues an approval decision.
-- **Access.** The API checks each role and each resource. Public sign-up creates student accounts, faculty decisions are limited to the assigned individual or group, and students see only their own submissions and actionable completeness details. Attachments are authenticated downloads with a 1 MB file limit and a PDF, PNG or JPEG signature check.
+- **Access.** The API checks each role and each resource. Select Admin, Student, Faculty, or HOD at sign-in. Public sign-up creates students. Faculty decisions are limited to the assigned individual or group, HOD decisions are scoped to the department, and students see their own submissions and actionable completeness details. Attachments are authenticated downloads with a 1 MB file limit and a PDF, PNG or JPEG signature check.
 
 ### Directory layout
 
@@ -127,7 +127,7 @@ hackathon/
 │   ├── start-production.sh       Gunicorn startup
 │   ├── models/                   SQLAlchemy entities
 │   ├── routes/                   Auth, workflows, operations and intelligence
-│   ├── services/                 Gemini, validation, forms, templates and engine
+│   ├── services/                 Groq, validation, forms, templates and engine
 │   ├── ml/                       Data generation, training and inference
 │   └── tests/                    API and persistence tests
 ├── frontend/
@@ -143,7 +143,7 @@ hackathon/
     └── FlowPilot.postman_collection.json
 ```
 
-Database and ML artifacts are generated locally. `npm --prefix frontend ls --depth=0` lists the installed frontend versions, and `backend/requirements.txt` pins the direct Python dependencies. The stack uses React 19.3.1, Vite 8.4.1, Tailwind 4.3.5, React Flow 12.12.1, Axios 1.22.0, Recharts 3.11.3, Flask 3.1.3, Pydantic 2.14.4, Google GenAI 2.34.0 and scikit-learn 1.9.1.
+Database and ML artifacts are generated locally. `npm --prefix frontend ls --depth=0` lists the installed frontend versions, and `backend/requirements.txt` pins the direct Python dependencies. The stack uses React 19.3.1, Vite 8.4.1, Tailwind 4.3.5, React Flow 12.12.1, Axios 1.22.0, Recharts 3.11.3, Flask 3.1.3, Pydantic 2.14.4, HTTPX 0.29.0 and scikit-learn 1.9.1.
 
 ### Database relationships
 
@@ -171,7 +171,7 @@ Requests after sign-in send `Authorization: Bearer <access_token>`. JSON failure
 | Users | `GET/POST /users`, `PATCH /users/{id}` |
 | Workflows | `GET/POST /workflows`, `GET/PUT /workflows/{id}`, `POST /workflows/{id}/{publish,duplicate,archive}`, `GET /workflows/{id}/versions`, `POST /workflows/{validate,simulate}` |
 | Templates | `GET/POST /templates`, `POST /templates/{id}/use` |
-| Gemini | `POST /ai/{generate-workflow,modify-workflow,draft-notification,workflow-assistant}` |
+| Groq | `POST /ai/{generate-workflow,modify-workflow,draft-notification,workflow-assistant}` |
 | Forms and applications | `GET /forms/{workflow_id}`, `POST /forms/submit`, `GET /student/applications`, `GET /student/applications/{id}`, `POST /student/applications/{id}/resubmit`, `GET /applications/{id}/files/{field}` |
 | Approvals | `GET /approvals`, `GET /approvals/pending`, `GET /approvals/{id}`, `POST /approvals/{id}/{approve,reject}` |
 | Executions | `GET /executions`, `GET /executions/{id}`, `GET /executions/{id}/{logs,progress}`, `POST /executions/{id}/{retry,cancel,explain-error}` |
@@ -186,7 +186,7 @@ Import the [Postman collection](docs/FlowPilot.postman_collection.json) to sign 
 1. Local environment, dependency resolution and development configuration.
 2. Database initialization, template and demo seeding, JWT authentication and role checks.
 3. Shared React workspace, routing, design tokens and role dashboards.
-4. Gemini request service, structured output validation and draft workflow generation.
+4. Groq request service, structured output validation and draft workflow generation.
 5. React Flow authoring, configurable node settings, publishing and version comparison.
 6. JSON-driven forms, uploads, submissions and correction handling.
 7. Persistent workflow execution, branching, delay worker and safe retries.
@@ -207,7 +207,7 @@ npx playwright install chromium
 npm run test
 ```
 
-Run Playwright against a seeded **development** database with Flask and Vite running. It creates and publishes a test workflow and submits and decides applications. Set `FLOWPILOT_CHROME` to use an existing Chrome executable, or `FLOWPILOT_BASE_URL` to target another local Vite server. The backend tests use independent temporary SQLite databases. The Gemini contract tests use controlled responses and also test the missing-key response. Live verification requires a valid Gemini key.
+Run Playwright against a seeded **development** database with Flask and Vite running. It creates and publishes a test workflow and submits and decides applications. Set `FLOWPILOT_CHROME` to use an existing Chrome executable, or `FLOWPILOT_BASE_URL` to target another local Vite server. The backend tests use independent temporary SQLite databases. The Groq contract tests use controlled responses and also test the missing-key response. Live verification requires a valid Groq key.
 
 ### Application intelligence evaluation
 
@@ -217,9 +217,9 @@ Forecasts use workflow category, urgency count from explicitly configured fields
 
 ## Deployment
 
-The project includes a static frontend configuration and a Gunicorn startup script. A hosted deployment has not been provisioned.
+Use the existing Render and Vercel services. Follow the [production rollout checklist](docs/SETUP_GUIDE.md#production-rollout) for the database preflight and coordinated deployment.
 
-1. **Render API**. Connect the repository as a Python Web Service with the repository root as its root directory. Select Python 3.13. Use build command `pip install -r backend/requirements.txt && python -m backend.ml.train_model && python -m backend.ml.train_hybrid` and start command `sh backend/start-production.sh`. Use `/api/health` for the health check and set the Flask environment variables securely. Provision the first real administrator with `flask --app backend.app create-admin` from an authenticated shell after initialization. [Render Flask deployment](https://render.com/docs/deploy-flask)
+1. **Render API**. Connect the repository as a Python Web Service with the repository root as its root directory. Select Python 3.13. Use build command `pip install -r backend/requirements.txt && python -m backend.ml.train_model && python -m backend.ml.train_hybrid` and start command `sh backend/start-production.sh`. Use `/api/health` for the health check and set the Flask environment variables securely. If the database has no administrator, provision the first one with `flask --app backend.app create-admin` from an authenticated Render shell after initialization. [Render Flask deployment](https://render.com/docs/deploy-flask)
 2. **Database and worker**. Use a Render PostgreSQL database with the same internal `DATABASE_URL` on the API and optional background worker. The worker start command is `flask --app backend.app worker`. For a single-host SQLite deployment, put the database at an absolute URI such as `sqlite:////var/data/flowpilot.sqlite` and run the API and delay worker on the same host with the same mounted persistent volume. Render disks attach to individual services, so a separate Render worker needs a shared database. [Render PostgreSQL](https://render.com/docs/postgresql-creating-connecting), [persistent disks](https://render.com/docs/disks), [background workers](https://render.com/docs/background-workers)
 3. **Vercel frontend**. Set the root directory to `frontend` and use the Vite framework preset. Set `VITE_API_URL` to your full HTTPS Flask origin plus `/api`. Add the exact HTTPS frontend origin to Flask’s `CORS_ORIGINS`. The included SPA rewrite serves React Router routes on direct navigation. [Vercel Vite SPA guidance](https://vercel.com/i/react-typescript-vite)
 

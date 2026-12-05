@@ -3,11 +3,11 @@ import { createRoot } from 'react-dom/client'
 import { BrowserRouter, Navigate, Outlet, Route, Routes } from 'react-router-dom'
 import { AccountError } from './route-errors'
 import { AssistantPage, HybridDashboard } from './hybrid'
-import { AuthProvider, useAuth } from './api'
+import { AuthProvider, dashboardPath, useAuth } from './api'
 import { AuthPage, Landing, Notifications, Profile, Users } from './account'
 import { ApplicationDetail, ApplicationList, FormPage } from './applications'
 import { ApprovalDetail, Approvals } from './approvals'
-import { Loading } from './components'
+import { Button, Loading } from './components'
 import { Builder, Library, Templates } from './library'
 import { ExecutionDetail, ExecutionList } from './monitor'
 import { Shell } from './shell'
@@ -19,11 +19,19 @@ const IntelligenceAnalytics = lazy(() => import('./analytics').then(module => ({
 const Editor = lazy(() => import('./editor').then(module => ({ default: module.Editor })))
 
 function Protected({ roles }) {
-  const { user, loading } = useAuth()
+  const { user, loading, sessionError, restore, logout } = useAuth()
   if (loading) return <div className="app-shell session-loading"><Loading/></div>
+  if (sessionError) return <div className="session-loading"><div className="form-stack">
+    <p role="alert">{sessionError}</p><Button onClick={restore}>Try again</Button><Button variant="secondary" onClick={logout}>Sign out</Button>
+  </div></div>
   if (!user) return <Navigate to="/login" replace/>
-  if (roles && !roles.includes(user.role)) return <Navigate to="/overview" replace/>
+  if (roles && !roles.includes(user.role)) return <Navigate to={dashboardPath(user.role)} replace/>
   return <Outlet/>
+}
+
+function Overview() {
+  const { user } = useAuth()
+  return <Navigate to={dashboardPath(user.role)} replace/>
 }
 
 function App() {
@@ -33,7 +41,11 @@ function App() {
     <Route path="/register" element={<AuthPage register/>}/>
     <Route element={<Protected/>}>
       <Route element={<Shell/>}>
-        <Route path="/overview" element={<Dashboard/>}/>
+        <Route path="/overview" element={<Overview/>}/>
+        {['ADMIN', 'STUDENT', 'FACULTY', 'HOD'].map(role =>
+          <Route key={role} element={<Protected roles={[role]}/>}>
+            <Route path={dashboardPath(role)} element={<Dashboard/>}/>
+          </Route>)}
         <Route path="/assistant" element={<AssistantPage/>}/>
         <Route path="/notifications" element={<Notifications/>}/>
         <Route path="/profile" element={<Profile/>}/>
@@ -41,7 +53,7 @@ function App() {
         <Route element={<Protected roles={['ADMIN', 'STUDENT']}/>}>
           <Route path="/workflows" element={<Library/>}/>
         </Route>
-        <Route element={<Protected roles={['ADMIN','FACULTY']}/>}>
+        <Route element={<Protected roles={['ADMIN','FACULTY','HOD']}/>}>
           <Route path="/approvals" element={<Approvals key="pending"/>}/>
           <Route path="/approval-history" element={<Approvals key="history" history/>}/>
           <Route path="/approvals/:id" element={<ApprovalDetail/>}/>

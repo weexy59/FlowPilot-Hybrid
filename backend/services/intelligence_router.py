@@ -19,8 +19,8 @@ def mode():
     return current_app.config["AI_MODE"]
 
 
-def gemini_enabled():
-    return mode() in ("hybrid", "gemini_fallback") and bool(current_app.config.get("GEMINI_API_KEY"))
+def groq_enabled():
+    return mode() in ("hybrid", "groq_fallback") and bool(current_app.config.get("GROQ_API_KEY"))
 
 
 def classify(prompt):
@@ -30,7 +30,7 @@ def classify(prompt):
 def record(actor, request_type, start, engine="local", status="success", classification=None, fallback=False):
     classification = classification or {}
     row = MLProcessingLog(actor_id=actor.id if actor is not None else None, request_type=request_type,
-                          engine=engine, model_version=(current_app.config["GEMINI_MODEL"] if engine == "gemini"
+                          engine=engine, model_version=(current_app.config["GROQ_MODEL"] if engine == "groq"
                             else classification.get("model_version")), duration_ms=round((perf_counter() - start) * 1000),
                           confidence=classification.get("confidence"), status=status,
                           category=classification.get("category"), fallback=fallback)
@@ -45,17 +45,17 @@ def complete(actor, kind, start, result, engine="local", status="success", class
 
 
 def fallback_graph(actor, kind, start, prompt, classification, existing=None):
-    if not gemini_enabled():
-        return complete(actor, kind, start, {"error": "Gemini fallback needs GEMINI_API_KEY in the backend environment.",
+    if not groq_enabled():
+        return complete(actor, kind, start, {"error": "Groq fallback needs GROQ_API_KEY in the backend environment.",
                         "classification": classification}, status="unavailable", classification=classification), 503
     try:
         graph, issues = ai_service.generate(prompt, existing) if existing is not None else ai_service.generate(prompt)
     except HTTPException as exc:
         result = complete(actor, kind, start, {"error": exc.description, "classification": classification},
-                          "gemini", "failed", classification, True)
+                          "groq", "failed", classification, True)
         return result, exc.code
     result = complete(actor, kind, start, {"definition": graph, "errors": issues, "classification": classification,
-                      "validation": {"valid": not issues, "errors": issues}}, "gemini",
+                      "validation": {"valid": not issues, "errors": issues}}, "groq",
                       "failed" if issues else "success", classification, True)
     return result, 422 if issues else 200
 
@@ -74,9 +74,9 @@ def generate(actor, prompt, selected=None):
             "requirements": spec, "validation": {"valid": not issues, "errors": issues},
         }, status="failed" if issues else "success", classification=classification)
         return result, 422 if issues else 200
-    if not ambiguous and (unsupported or mode() == "gemini_fallback") and mode() in ("hybrid", "gemini_fallback"):
+    if not ambiguous and (unsupported or mode() == "groq_fallback") and mode() in ("hybrid", "groq_fallback"):
         return fallback_graph(actor, "generate_workflow", start, prompt, classification)
-    message = ("This request needs a workflow capability beyond the local composer. Simplify the request or enable Gemini fallback."
+    message = ("This request needs a workflow capability beyond the local composer. Simplify the request or enable Groq fallback."
                if unsupported else "Choose one workflow category or describe the intake and which review it needs.")
     result = complete(actor, "generate_workflow", start, {"error": message, "classification": classification,
                       "choices": [{"id": key, "name": display} for key, (display, _) in CATEGORIES.items()]},
@@ -136,7 +136,7 @@ def modify(actor, prompt, base):
         graph, issues = validate(candidate)
         if not issues:
             return complete(actor, "modify_workflow", start, {"definition": graph}), 200
-    if mode() in ("hybrid", "gemini_fallback"):
+    if mode() in ("hybrid", "groq_fallback"):
         return fallback_graph(actor, "modify_workflow", start, prompt, {}, base)
     return complete(actor, "modify_workflow", start, {"error": "Try renaming the workflow, adjusting a threshold, adding a timed delay, or requesting optimization."},
                     status="clarification"), 422
@@ -160,12 +160,12 @@ def assist(actor, question, application_id=None, workflow=None, history=None):
                                                    "records": transitions, "basis": "workflow_definition"}), 200
     # Only general, non-record questions may leave the instance through the dashboard assistant.
     data_question = re.search(r"\b(application|student|purchase|pending|capacity|registrations?|event|records?|department|how many|count)\w*\b", question, re.I)
-    if gemini_enabled() and actor.role == "ADMIN" and (workflow or not data_question):
+    if groq_enabled() and actor.role == "ADMIN" and (workflow or not data_question):
         try:
             result = ai_service.explain(question, {"workflow": workflow, "previous_turns": history or []} if workflow else {}, "Explain workflow design using general guidance. Do not invent records.")
         except HTTPException as exc:
-            return complete(actor, "assistant", start, {"error": exc.description}, "gemini", "failed", fallback=True), exc.code
-        return complete(actor, "assistant", start, result, "gemini", fallback=True), 200
+            return complete(actor, "assistant", start, {"error": exc.description}, "groq", "failed", fallback=True), exc.code
+        return complete(actor, "assistant", start, result, "groq", fallback=True), 200
     return complete(actor, "assistant", start, {"answer": "Try asking for pending requests, incomplete applications, duplicate warnings, or an application tracking ID.",
                                                "records": [], "clarification": True}, status="clarification"), 200
 
@@ -184,14 +184,14 @@ def draft_notification(actor, prompt):
         if template:
             title, message = template
             return complete(actor, "draft_notification", start, {"title": title, "message": message}), 200
-    if not gemini_enabled():
+    if not groq_enabled():
         return complete(actor, "draft_notification", start, {"error": "Describe an approval, rejection, correction, or completion notification for local drafting."},
                         status="clarification"), 422
     try:
         draft = ai_service.draft_notification(prompt)
     except HTTPException as exc:
-        return complete(actor, "draft_notification", start, {"error": exc.description}, "gemini", "failed", fallback=True), exc.code
-    return complete(actor, "draft_notification", start, draft, "gemini", fallback=True), 200
+        return complete(actor, "draft_notification", start, {"error": exc.description}, "groq", "failed", fallback=True), exc.code
+    return complete(actor, "draft_notification", start, draft, "groq", fallback=True), 200
 
 
 def explain_failure(actor, step, message):
@@ -200,11 +200,11 @@ def explain_failure(actor, step, message):
         return complete(actor, "explain_error", start, {"answer": f"{step} stopped because the configured assignment has no matching active reviewer. Restore an eligible account or group member, then retry the saved step."}), 200
     if "connection" in message.casefold():
         return complete(actor, "explain_error", start, {"answer": f"{step} has no route for its current outcome. Review the workflow's saved version and compare it with the current draft."}), 200
-    if gemini_enabled():
+    if groq_enabled():
         try:
             result = ai_service.explain("Explain this recorded workflow error.", {"step": step, "error": message},
                                         "Give safe checks before retrying. Keep unknown causes separate from observed errors.")
         except HTTPException as exc:
-            return complete(actor, "explain_error", start, {"error": exc.description}, "gemini", "failed", fallback=True), exc.code
-        return complete(actor, "explain_error", start, result, "gemini", fallback=True), 200
+            return complete(actor, "explain_error", start, {"error": exc.description}, "groq", "failed", fallback=True), exc.code
+        return complete(actor, "explain_error", start, result, "groq", fallback=True), 200
     return complete(actor, "explain_error", start, {"answer": f"{step} reported: {message} Review its configuration and the preceding execution log before retrying."}), 200

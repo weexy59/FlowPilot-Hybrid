@@ -6,7 +6,7 @@ from ..extensions import db
 from ..ml.train_model import ARTIFACTS
 from ..models import Application, ApplicationAnalysis, Approval, MLModelVersion, stamp
 from ..services.application_intelligence_service import analyze, latest, present
-from .auth import authenticated
+from .auth import REVIEW_ROLES, authenticated
 from .operations import application_json, approval_query, get_application
 
 api = Blueprint("intelligence", __name__, url_prefix="/api/intelligence")
@@ -23,7 +23,7 @@ def application_analysis(user, application_id):
 
 @api.post("/analyze/<application_id>")
 @api.post("/reanalyze/<application_id>")
-@authenticated("ADMIN", "FACULTY")
+@authenticated("ADMIN", *REVIEW_ROLES)
 def rerun(user, application_id):
     application = get_application(user, application_id)
     result = analyze(application)
@@ -38,7 +38,7 @@ def queue_items(user):
 
 
 @api.get("/priority-queue")
-@authenticated("ADMIN", "FACULTY")
+@authenticated("ADMIN", *REVIEW_ROLES)
 def priority_queue(user):
     priority = request.args.get("priority")
     ranking = {"CRITICAL": 0, "HIGH": 1, "MEDIUM": 2, "LOW": 3, None: 4}
@@ -52,7 +52,7 @@ def priority_queue(user):
 
 
 @api.get("/incomplete-applications")
-@authenticated("ADMIN", "FACULTY")
+@authenticated("ADMIN", *REVIEW_ROLES)
 def incomplete(user):
     if user.role == "ADMIN":
         rows = db.session.scalars(db.select(Application).filter_by(status="NEEDS_CORRECTION"))

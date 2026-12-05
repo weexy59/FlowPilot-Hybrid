@@ -23,12 +23,16 @@ def create_app(config=None):
         MAX_CONTENT_LENGTH=4 * 1024 * 1024,
         AI_MODE=os.getenv("AI_MODE", "hybrid").strip().lower().replace("-", "_"),
         ML_CONFIDENCE_THRESHOLD=float(os.getenv("ML_CONFIDENCE_THRESHOLD", "0.70")),
-        GEMINI_API_KEY=os.getenv("GEMINI_API_KEY"),
-        GEMINI_MODEL=os.getenv("GEMINI_MODEL", "gemini-3.8-flash"),
+        GROQ_API_KEY=os.getenv("GROQ_API_KEY"),
+        GROQ_MODEL=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),
     )
     app.config.update(config or {})
-    if app.config["AI_MODE"] not in {"local_only", "hybrid", "gemini_disabled", "gemini_fallback"}:
-        raise RuntimeError("AI_MODE must be local_only, hybrid, gemini_disabled or gemini_fallback.")
+    # Keep existing deployments bootable while switching provider configuration.
+    app.config["AI_MODE"] = {
+        "gemini_disabled": "groq_disabled", "gemini_fallback": "groq_fallback",
+    }.get(app.config["AI_MODE"], app.config["AI_MODE"])
+    if app.config["AI_MODE"] not in {"local_only", "hybrid", "groq_disabled", "groq_fallback"}:
+        raise RuntimeError("AI_MODE must be local_only, hybrid, groq_disabled or groq_fallback.")
     if not 0 < app.config["ML_CONFIDENCE_THRESHOLD"] <= 1:
         raise RuntimeError("ML_CONFIDENCE_THRESHOLD must be between 0 and 1.")
     if not app.config["JWT_SECRET_KEY"] or len(app.config["JWT_SECRET_KEY"]) < 32:

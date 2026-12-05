@@ -26,7 +26,7 @@ def standard(name, category, description, fields, dates=None, document=False, ho
     edge("analysis", "review")
     if hod:
         node("length", "CONDITION", "More than three days?", 960, variable="duration_days", operator="greater_than", value=3)
-        node("hod", "APPROVAL", "HOD review", 1200, assigned_role="FACULTY", department="HOD",
+        node("hod", "APPROVAL", "HOD review", 1200, assigned_role="HOD",
              instructions="Review the extended leave request.")
         edge("review", "length", "approved")
         edge("length", "hod", "true")

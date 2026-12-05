@@ -2,11 +2,48 @@ import { expect, test } from '@playwright/test'
 
 async function login(page, role) {
   await page.goto('/login')
+  await page.getByRole('radio', { name: new RegExp(`^${role}$`, 'i') }).check()
   await page.getByLabel('Email address').fill(`${role}@flowpilot.test`)
   await page.getByLabel('Password', { exact: true }).fill('FlowPilot-demo-2026')
   await page.getByRole('button', { name: 'Sign in', exact: true }).click()
-  await expect(page).toHaveURL(/\/overview$/)
+  await expect(page).toHaveURL(new RegExp(`/overview/${role}$`))
 }
+
+test('mobile role selection rejects mismatched roles and restores the verified session', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 740 })
+  await page.goto('/login')
+  await expect(page.getByRole('group', { name: 'Login as' }).getByRole('radio')).toHaveCount(4)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(360)
+  await page.getByRole('radio', { name: 'Admin', exact: true }).check()
+  await page.getByLabel('Email address').fill('student@flowpilot.test')
+  await page.getByLabel('Password', { exact: true }).fill('FlowPilot-demo-2026')
+  await page.getByRole('button', { name: 'Show password' }).click()
+  await expect(page.getByLabel('Password', { exact: true })).toHaveAttribute('type', 'text')
+  await page.getByRole('button', { name: 'Hide password' }).click()
+  await page.getByRole('button', { name: 'Sign in', exact: true }).click()
+  await expect(page.getByRole('alert')).toContainText('Your account is not registered as this role.')
+  expect(await page.evaluate(() => sessionStorage.getItem('flowpilot-token'))).toBeNull()
+  await page.getByRole('radio', { name: 'Student', exact: true }).check()
+  await page.getByRole('button', { name: 'Sign in', exact: true }).click()
+  await expect(page).toHaveURL(/\/overview\/student$/)
+  await page.reload()
+  await expect(page.getByRole('heading', { name: 'Hello, Rahul!' })).toBeVisible()
+  await page.goto('/overview/admin')
+  await expect(page).toHaveURL(/\/overview\/student$/)
+  await page.getByRole('button', { name: 'Open navigation' }).click()
+  await page.getByRole('button', { name: 'Sign out' }).click()
+  await expect(page).toHaveURL(/\/login$/)
+  await page.goto('/overview/student')
+  await expect(page).toHaveURL(/\/login$/)
+})
+
+test('HOD signs in to the department dashboard', async ({ page }) => {
+  await login(page, 'hod')
+  await expect(page.getByText('Review escalated applications and faculty recommendations for CSE.')).toBeVisible()
+  await expect(page.getByRole('link', { name: 'User Management' })).toHaveCount(0)
+  await page.getByRole('link', { name: 'Pending Approvals' }).click()
+  await expect(page.getByRole('heading', { name: 'Pending approvals', exact: true })).toBeVisible()
+})
 
 test('role navigation and workflow editor save, validate and publish', async ({ page }) => {
   await login(page, 'admin')

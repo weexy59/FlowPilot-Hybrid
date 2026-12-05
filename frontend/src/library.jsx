@@ -125,7 +125,7 @@ export function Builder() {
       )}</div></Panel>
     </div>
     {draft && <Panel title={draft.name} className="generated" action={<Badge value={draft.status}/>}>
-      <p><strong>{generation?.source === 'gemini' ? 'Generated using Gemini fallback' : generation?.classification?.model_version
+      <p><strong>{generation?.source === 'groq' ? 'Generated using Groq fallback' : generation?.classification?.model_version
         ? 'Generated using FlowPilot Local ML' : 'Generated using FlowPilot local rules'}</strong>
         {generation?.classification?.category_name && ` · ${generation.classification.category_name}`}</p>
       {generation?.classification?.basis === 'explicit_terms' && <small className="muted">The description named this category directly.</small>}

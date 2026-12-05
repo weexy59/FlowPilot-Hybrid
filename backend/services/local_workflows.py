@@ -280,8 +280,7 @@ def compose(text, category):
         approval_name = "HOD review" if category == "leave" else "High-value approval"
         node("threshold", "CONDITION", "Exceeds configured threshold?", 5, variable="duration_days" if category == "leave" else "policy.amount",
              operator="greater_than", value=spec["policy"]["escalation_threshold"])
-        node("escalation", "APPROVAL", approval_name, 6, 1, assigned_role="FACULTY" if category == "leave" else "ADMIN",
-             department="HOD" if category == "leave" else None)
+        node("escalation", "APPROVAL", approval_name, 6, 1, assigned_role="HOD" if category == "leave" else "ADMIN")
         edge("review", "threshold", "approved")
         edge("threshold", "escalation", "true")
         edge("threshold", "approved", "false")

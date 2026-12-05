@@ -90,7 +90,7 @@ class Form(Shape):
 
 
 class Approval(Shape):
-    assigned_role: Literal["FACULTY", "ADMIN"] = "FACULTY"
+    assigned_role: Literal["FACULTY", "HOD", "ADMIN"] = "FACULTY"
     assigned_user: Annotated[str, Field(max_length=36)] | None = None
     department: Annotated[str, Field(max_length=80)] | None = None
     instructions: str = Field(default="", max_length=1000)

@@ -14,7 +14,7 @@ from ..services import intelligence_router as router
 from ..services.application_intelligence_service import analyze, latest, present
 from ..services.model_management import TrainingBusy, train_models
 from ..services.workflow_optimizer import optimize
-from .auth import authenticated, payload, string
+from .auth import REVIEW_ROLES, authenticated, payload, string
 from .operations import get_application
 from .workflows import newest, page, save_new, workflow_for
 
@@ -44,7 +44,7 @@ def training_json(row, detail=False):
 @authenticated("ADMIN")
 def health(_):
     reports = local_reports()
-    return {"mode": router.mode(), "gemini_configured": router.gemini_enabled(),
+    return {"mode": router.mode(), "groq_configured": router.groq_enabled(),
             "models": {key: {"available": bool(report), "version": (report or {}).get("version") or
                              (report or {}).get("model_version")} for key, report in reports.items()},
             "categories": [{"id": key, "name": label} for key, (label, _) in CATEGORIES.items()]}
@@ -94,25 +94,25 @@ def saved_analysis(user, kind, rebuild=False):
 
 
 @api.post("/analyze-application")
-@authenticated("ADMIN", "FACULTY")
+@authenticated("ADMIN", *REVIEW_ROLES)
 def analyze_application(user):
     return saved_analysis(user, "review_analysis", rebuild=True)
 
 
 @api.post("/predict-priority")
-@authenticated("ADMIN", "FACULTY")
+@authenticated("ADMIN", *REVIEW_ROLES)
 def predict_priority(user):
     return saved_analysis(user, "predict_priority")
 
 
 @api.post("/detect-anomalies")
-@authenticated("ADMIN", "FACULTY")
+@authenticated("ADMIN", *REVIEW_ROLES)
 def detect_anomalies(user):
     return saved_analysis(user, "detect_anomalies")
 
 
 @api.post("/check-completeness")
-@authenticated("ADMIN", "FACULTY")
+@authenticated("ADMIN", *REVIEW_ROLES)
 def check_completeness(user):
     return saved_analysis(user, "check_completeness")
 
@@ -175,7 +175,7 @@ def statistics(_):
 @authenticated("ADMIN")
 def history(_):
     query = db.select(MLProcessingLog)
-    if request.args.get("engine") in ("local", "gemini"):
+    if request.args.get("engine") in ("local", "groq"):
         query = query.filter_by(engine=request.args["engine"])
     items, pagination = page(query.order_by(MLProcessingLog.created_at.desc()))
     return {"items": [dict(id=row.id, type=row.request_type, engine=row.engine, model_version=row.model_version,
@@ -201,7 +201,7 @@ def annotation_json(row):
 
 
 @api.get("/applications/<key>/review")
-@authenticated("ADMIN", "FACULTY")
+@authenticated("ADMIN", *REVIEW_ROLES)
 def get_review(user, key):
     get_application(user, key)
     query = db.select(ReviewAnnotation).filter_by(application_id=key).order_by(ReviewAnnotation.created_at.desc())
@@ -209,7 +209,7 @@ def get_review(user, key):
 
 
 @api.post("/applications/<key>/review")
-@authenticated("ADMIN", "FACULTY")
+@authenticated("ADMIN", *REVIEW_ROLES)
 def save_review(user, key):
     get_application(user, key)
     data = payload()

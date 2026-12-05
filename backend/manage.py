@@ -19,7 +19,7 @@ PASSWORD = "FlowPilot-demo-2026"
 ACCOUNTS = [
     ("Avanthi Rao", "admin@flowpilot.test", "ADMIN", "Operations"),
     ("Priya Menon", "faculty@flowpilot.test", "FACULTY", "CSE"),
-    ("Meera Iyer", "hod@flowpilot.test", "FACULTY", "HOD"),
+    ("Meera Iyer", "hod@flowpilot.test", "HOD", "CSE"),
     ("Rahul Sharma", "student@flowpilot.test", "STUDENT", "CSE"),
 ]
 

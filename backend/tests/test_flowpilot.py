@@ -4,11 +4,14 @@ from threading import Barrier
 from concurrent.futures import ThreadPoolExecutor
 
 import pytest
+from flask_jwt_extended import create_access_token, decode_token
+from httpx import ConnectError, ReadTimeout, Request, Response
 
 from backend.app import create_app
 from backend.extensions import db
 from backend.manage import PASSWORD, seed_demo, seed_templates
-from backend.models import Approval, WorkflowExecution, now
+from backend.models import Approval, User, WorkflowExecution, now
+from backend.routes.auth import ROLE_MISMATCH
 from backend.services import ai_service, workflow_engine
 from backend.services.templates import definitions
 from backend.services.workflow_schema import validate
@@ -20,7 +23,7 @@ PDF = {"name": "note.pdf", "data": "JVBERi0xLjQKJSVFT0YK"}
 def app(tmp_path):
     application = create_app({
         "TESTING": True, "JWT_SECRET_KEY": "test-secret-key-long-enough-for-tests",
-        "SQLALCHEMY_DATABASE_URI": f"sqlite:///{tmp_path / 'test.sqlite'}", "GEMINI_API_KEY": None,
+        "SQLALCHEMY_DATABASE_URI": f"sqlite:///{tmp_path / 'test.sqlite'}", "GROQ_API_KEY": None,
     })
     with application.app_context():
         db.create_all()
@@ -35,7 +38,7 @@ def client(app):
 
 
 def login(client, role="admin"):
-    result = client.post("/api/auth/login", json={"email": f"{role}@flowpilot.test", "password": PASSWORD})
+    result = client.post("/api/auth/login", json={"email": f"{role}@flowpilot.test", "password": PASSWORD, "role": role.upper()})
     assert result.status_code == 200, result.json
     return {"Authorization": "Bearer " + result.json["token"]}
 
@@ -76,11 +79,63 @@ def test_authentication_and_role_gates(client):
     duplicate = client.post("/api/auth/register", json={"name": "Test", "email": "new@flowpilot.test", "password": "test-password"})
     assert duplicate.status_code == 409
     assert client.get("/api/auth/me").status_code == 401
-    assert client.post("/api/auth/login", json={"email": "new@flowpilot.test", "password": "wrong"}).status_code == 401
+    assert client.post("/api/auth/login", json={"email": "new@flowpilot.test", "password": "wrong", "role": "STUDENT"}).status_code == 401
     student = login(client, "student")
     assert client.get("/api/auth/me", headers=student).json["user"]["name"] == "Rahul Sharma"
     assert client.post("/api/workflows", headers=student, json={}).status_code == 403
     assert client.get("/api/intelligence/model-metrics", headers=student).status_code == 403
+
+
+@pytest.mark.parametrize("account,requested", [("student", "ADMIN"), ("faculty", "ADMIN"), ("admin", "STUDENT")])
+def test_role_mismatch_issues_no_jwt(client, account, requested):
+    response = client.post("/api/auth/login", json={
+        "email": f"{account}@flowpilot.test", "password": PASSWORD, "role": requested,
+    })
+    assert response.status_code == 403
+    assert response.json == {"error": ROLE_MISMATCH}
+
+
+@pytest.mark.parametrize("role", ["admin", "student", "faculty", "hod"])
+def test_session_claims_and_permissions(client, app, role):
+    headers = login(client, role)
+    account = client.get("/api/auth/me", headers=headers).json["user"]
+    with app.app_context():
+        claims = decode_token(headers["Authorization"].removeprefix("Bearer "))
+        assert claims["role"] == account["role"] == role.upper()
+        assert claims["sub"] == account["id"]
+    assert client.get("/api/users", headers=headers).status_code == (200 if role == "admin" else 403)
+
+
+@pytest.mark.parametrize("changes", [{"email": "invalid"}, {"password": ""}, {"role": None}, {"role": ["ADMIN"]}])
+def test_login_validation(client, changes):
+    credentials = {"email": "admin@flowpilot.test", "password": PASSWORD, "role": "ADMIN", **changes}
+    assert client.post("/api/auth/login", json=credentials).status_code == 422
+
+
+def test_account_changes_preserve_credentials_and_expire_permissions(client, app):
+    admin = login(client)
+    account = {"name": "New Reviewer", "email": "reviewer@flowpilot.test", "password": PASSWORD}
+    assert client.post("/api/users", headers=admin, json={**account, "role": "FACULTY"}).status_code == 422
+    created = client.post("/api/users", headers=admin, json={**account, "role": "FACULTY", "department": "ECE"})
+    assert created.status_code == 201
+    user_id = created.json["user"]["id"]
+    endpoint = f"/api/users/{user_id}"
+    faculty = client.post(
+        "/api/auth/login", json={**account, "role": "FACULTY"},
+    ).json["token"]
+    with app.app_context():
+        password_hash = db.session.get(User, user_id).password_hash
+        expired = create_access_token(identity=user_id, additional_claims={"role": "FACULTY"}, expires_delta=timedelta(seconds=-60))
+    response = client.get("/api/auth/me", headers={"Authorization": f"Bearer {expired}"})
+    assert response.status_code == 401 and "expired" in response.json["error"]
+    assert client.patch(endpoint, headers=admin, json={"role": "HOD", "department": "CSE"}).status_code == 200
+    assert client.get("/api/auth/me", headers={"Authorization": f"Bearer {faculty}"}).status_code == 401
+    result = client.post("/api/auth/login", json={**account, "role": "HOD"})
+    assert result.status_code == 200 and result.json["user"]["id"] == user_id
+    assert client.patch(endpoint, headers=admin, json={"active": False}).status_code == 200
+    assert client.get("/api/auth/me", headers={"Authorization": "Bearer " + result.json["token"]}).status_code == 401
+    with app.app_context():
+        assert db.session.get(User, user_id).password_hash == password_hash
 
 
 @pytest.mark.parametrize("verb,expected", [("approve", "APPROVED"), ("reject", "REJECTED")])
@@ -137,6 +192,42 @@ def test_multistage_and_snapshot(client):
     assert client.get(f"/api/student/applications/{key}", headers=student).json["application"]["status"] == "APPROVED"
 
 
+@pytest.mark.parametrize("legacy", [False, True])
+def test_hod_scope_and_faculty_recommendations(client, app, legacy):
+    student, faculty, hod, admin = (login(client, role) for role in ("student", "faculty", "hod", "admin"))
+    workflow = get_workflow(client, student)
+    if legacy:
+        from backend.models import WorkflowVersion
+        from sqlalchemy.orm.attributes import flag_modified
+
+        with app.app_context():
+            version = db.session.get(WorkflowVersion, workflow["version_id"])
+            node = next(node for node in version.definition["nodes"] if node["id"] == "hod")
+            node["config"].update(assigned_role="FACULTY", department="HOD")
+            flag_modified(version, "definition")
+            db.session.commit()
+    other = {"name": "Other HOD", "email": "other-hod@flowpilot.test", "role": "HOD", "password": PASSWORD, "department": "ECE"}
+    assert client.post("/api/users", headers=admin, json=other).status_code == 201
+    other_token = client.post("/api/auth/login", json=other).json["token"]
+    outsider = {"Authorization": f"Bearer {other_token}"}
+    application = intake(client, student, workflow, days=5)
+    key = application["id"]
+    assert get_pending(client, hod, key) is None
+    assert decide(client, faculty, get_pending(client, faculty, key), remarks="Recommend approval").status_code == 200
+    assert get_pending(client, outsider, key) is None
+    stage = get_pending(client, hod, key)
+    assert stage
+    endpoint = f"/api/approvals/{stage['id']}"
+    assert client.get(endpoint, headers=outsider).status_code == 404
+    assert decide(client, outsider, stage).status_code == 404
+    assert client.get(f"/api/executions/{application['execution_id']}", headers=outsider).status_code == 404
+    assert client.post("/api/ml/check-completeness", headers=outsider, json={"application_id": key}).status_code == 404
+    detail = client.get(endpoint, headers=hod).json["approval"]
+    assert detail["can_decide"]
+    assert detail["application"]["history"][0]["remarks"] == "Recommend approval"
+    assert decide(client, hod, stage).status_code == 200
+
+
 @pytest.mark.parametrize("bad_dates", [False, True])
 def test_correction_and_analysis_history(client, bad_dates):
     student, faculty, admin = [login(client, role) for role in ("student", "faculty", "admin")]
@@ -162,12 +253,19 @@ def test_correction_and_analysis_history(client, bad_dates):
     assert get_pending(client, faculty, key)
 
 
-def test_genai_validation_draft_modify_and_publish(client, app, monkeypatch):
-    app.config["GEMINI_API_KEY"] = "mock-only"
+def test_groq_validation_draft_modify_and_publish(client, app, monkeypatch):
+    app.config.update(GROQ_API_KEY="mock-only", GROQ_MODEL="test-model")
     admin = login(client)
     graph = definitions()[2][1]
     outputs = iter(["{}", json.dumps(graph), json.dumps({**graph, "name": "Revised purchase approval"})])
-    monkeypatch.setattr(ai_service, "structured", lambda *_: next(outputs))
+    def completion(url, *, headers, json, timeout):
+        assert url == "https://api.groq.com/openai/v1/chat/completions"
+        assert headers["Authorization"] == "Bearer mock-only"
+        assert json["model"] == "test-model" and json["response_format"] == {"type": "json_object"}
+        assert json["messages"][0]["role"] == "system"
+        return groq_response(url, next(outputs))
+
+    monkeypatch.setattr(ai_service.httpx, "post", completion)
     response = client.post("/api/ai/generate-workflow", headers=admin, json={"prompt": "Build purchase approval with an external API"})
     assert response.status_code == 201, response.json
     workflow = response.json["workflow"]
@@ -182,7 +280,57 @@ def test_genai_validation_draft_modify_and_publish(client, app, monkeypatch):
     assert published.status_code == 200 and published.json["workflow"]["status"] == "PUBLISHED"
 
 
-def test_unconfigured_live_gemini_and_invalid_graph(client):
+def groq_response(url, content):
+    return Response(200, request=Request("POST", url),
+                    json={"choices": [{"finish_reason": "stop", "message": {"content": content}}]})
+
+
+@pytest.mark.parametrize("failure,status", [
+    (401, 502), (404, 502), (429, 429), (500, 502),
+    (ReadTimeout, 504), (ConnectError, 502), ("", 502), ("{invalid", 502),
+    ('{"title":"Notice","message":7}', 502),
+])
+def test_groq_transport_and_validation(client, app, monkeypatch, failure, status):
+    app.config["GROQ_API_KEY"] = "mock-only"
+
+    def failed(url, **_):
+        request = Request("POST", url)
+        if isinstance(failure, int):
+            return Response(failure, request=request, text="provider diagnostics")
+        if isinstance(failure, type):
+            raise failure("provider diagnostics", request=request)
+        return groq_response(url, failure)
+
+    monkeypatch.setattr(ai_service.httpx, "post", failed)
+    response = client.post("/api/ai/draft-notification", headers=login(client), json={"prompt": "Write a welcome notice"})
+    assert response.status_code == status and response.json["source"] == "groq"
+    assert "provider diagnostics" not in response.json["error"]
+    assert client.get("/api/health").status_code == 200
+
+
+def test_groq_environment_notification_assistant_and_explanation(client, app, monkeypatch):
+    monkeypatch.setenv("GROQ_API_KEY", "test-key-from-environment")
+    monkeypatch.setenv("GROQ_MODEL", "test-model")
+    environment = create_app({"JWT_SECRET_KEY": app.config["JWT_SECRET_KEY"]})
+    assert environment.config["GROQ_API_KEY"] == "test-key-from-environment"
+    assert environment.config["GROQ_MODEL"] == "test-model"
+    app.config.update(GROQ_API_KEY=environment.config["GROQ_API_KEY"], GROQ_MODEL=environment.config["GROQ_MODEL"])
+    outputs = iter(['{"title":"Welcome","message":"The new intake is open."}', '{"answer":"A generic design answer."}',
+                    '{"answer":"Review the failed step configuration."}'])
+    monkeypatch.setattr(ai_service.httpx, "post", lambda url, **_: groq_response(url, next(outputs)))
+    admin = login(client)
+    response = client.post("/api/ai/draft-notification", headers=admin, json={"prompt": "Write a welcome notice"})
+    assert response.status_code == 200 and response.json["title"] == "Welcome" and response.json["source"] == "groq"
+    response = client.post("/api/ml/assistant", headers=admin, json={"question": "How should I name nodes?"})
+    assert response.status_code == 200 and response.json["answer"] == "A generic design answer."
+    from backend.services.intelligence_router import explain_failure
+    with app.app_context():
+        actor = db.session.scalar(db.select(User).filter_by(role="ADMIN"))
+        result, status = explain_failure(actor, "Record status", "Invalid field value")
+    assert status == 200 and result["source"] == "groq" and result["answer"] == "Review the failed step configuration."
+
+
+def test_unconfigured_live_groq_and_invalid_graph(client):
     admin = login(client)
     assert client.post("/api/ai/generate-workflow", headers=admin, json={"prompt": "Make a process using an external API"}).status_code == 503
     graph = definitions()[2][1]

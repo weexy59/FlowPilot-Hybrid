@@ -2,7 +2,7 @@
 
 ## Abstract
 
-FlowPilot helps institutions turn process descriptions into executable workflows. A coordinator can draft with Gemini, review or edit the graph, then publish a version students can use. Flask renders the saved form definition through the React client and interprets the saved graph when a student submits a request. Human reviews pause and resume runs through the database. Application Intelligence highlights missing details and predicts priority using a scikit-learn model trained on synthetic records. The platform records decisions, notifications and node-level execution so participants can see what happened.
+FlowPilot helps institutions turn process descriptions into executable workflows. A coordinator can draft with Groq, review or edit the graph, then publish a version students can use. Flask renders the saved form definition through the React client and interprets the saved graph when a student submits a request. Human reviews pause and resume runs through the database. Application Intelligence highlights missing details and predicts priority using a scikit-learn model trained on synthetic records. The platform records decisions, notifications and node-level execution so participants can see what happened.
 
 ## Problem and objective
 
@@ -12,7 +12,7 @@ The project demonstrates natural-language workflow generation, visual graph edit
 
 ## Method and technical approach
 
-- Gemini converts an administrator’s description into a typed graph. Flask normalizes node configs, validates the graph and enforces a review-and-publish step.
+- Groq converts an administrator’s description into a typed graph. Flask normalizes node configs, validates the graph and enforces a review-and-publish step.
 - The application is bound to a version at submission. The interpreter executes allowlisted steps, records node events, and pauses at corrections, approvals or a scheduled delay.
 - Faculty scope combines authenticated role, assignment and department. An atomic state change prevents a second reviewer or repeated click from deciding the same step.
 - Application Intelligence uses form requirements, rule-based anomaly flags, separate scoring and a fitted classifier. Reviewer-side explanations describe feature and model output changes. Students see their own completeness feedback.
@@ -22,7 +22,7 @@ The project demonstrates natural-language workflow generation, visual graph edit
 
 **0:00–0:25** — A student asks for leave. They email a lecturer, wait for an answer and eventually ask again. The coordinator tracks the request in a spreadsheet. When a longer leave needs an HOD decision, everyone has to remember one more handoff. This is a small process, and institutions run dozens like it.
 
-**0:25–0:50** — FlowPilot lets the coordinator describe the process once. Gemini creates a draft with an intake form, faculty review, conditions and notifications. The coordinator checks the draft in a visual editor and publishes it. The published graph becomes the form the student sees and the instructions Flask actually executes.
+**0:25–0:50** — FlowPilot lets the coordinator describe the process once. Groq creates a draft with an intake form, faculty review, conditions and notifications. The coordinator checks the draft in a visual editor and publishes it. The published graph becomes the form the student sees and the instructions Flask actually executes.
 
 **0:50–1:25** — Rahul submits a request and gets a tracking ID. The run reaches faculty review and waits in SQLite. When a reviewer makes a decision, FlowPilot resumes the same run from the correct branch. It records the decision, updates the application, sends an in-app notification and keeps the execution history. If the leave exceeds three days, an HOD review adds a second pause.
 
@@ -32,12 +32,12 @@ The project demonstrates natural-language workflow generation, visual graph edit
 
 ## Five-minute demo
 
-Before the presentation, run the API, Vite and delay worker. Train and seed the model. Prepare separate administrator, student and faculty sessions. Use a small non-sensitive sample PDF for an upload. Try the Gemini prompt with your key before the session. Keep the Student Leave Approval template ready as a clearly identified alternative.
+Before the presentation, run the API, Vite and delay worker. Train and seed the model. Prepare separate administrator, student and faculty sessions. Use a small non-sensitive sample PDF for an upload. Try the Groq prompt with your key before the session. Keep the Student Leave Approval template ready as a clearly identified alternative.
 
 | Time | Action and narration |
 | --- | --- |
 | 0:00–0:30 | Sign in as Avanthi. Show the dashboard’s execution totals and pending queue. Open **AI Builder**. |
-| 0:30–1:20 | Paste the prompt below and generate. Show the generated draft and its graph in **Visual Editor**. Select the form and an approval node. Validate and publish. If Gemini is unavailable, say so and use the seeded template so the live execution demonstration continues. |
+| 0:30–1:20 | Paste the prompt below and generate. Show the generated draft and its graph in **Visual Editor**. Select the form and an approval node. Validate and publish. If Groq is unavailable, say so and use the seeded template so the live execution demonstration continues. |
 | 1:20–2:00 | Sign in as Rahul. Open the published workflow and fill the form. Use dates within a two-day window and attach the sample PDF. Submit and show the tracking ID. |
 | 2:00–2:30 | Open **Track execution**. Show **Waiting for approval** and the preceding node events. |
 | 2:30–3:20 | Open the request as Priya. Point out completeness, ML priority, confidence and rule-based score. Add a remark and approve. |
@@ -61,7 +61,7 @@ Before the presentation, run the API, Vite and delay worker. Train and seed the 
 
 **Is 72.6% the model’s real-world accuracy?** It is the result on a held-out synthetic test set. Real deployment would require representative institution data, subgroup review, confidence calibration, policy validation and ongoing monitoring.
 
-**What happens when Gemini is unavailable?** The editor and executable templates remain available, and existing runs continue because the interpreter uses saved workflow definitions.
+**What happens when Groq is unavailable?** The editor and executable templates remain available, and existing runs continue because the interpreter uses saved workflow definitions.
 
 **How would you scale it?** Use a managed PostgreSQL database, a dedicated worker, object storage for attachments, versioned migrations and institution sign-in. Add delivery tracking for external channels and revisit the ML model with appropriate consent and governance.
 

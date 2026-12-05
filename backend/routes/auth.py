@@ -2,7 +2,7 @@ import re
 from functools import wraps
 
 from flask import Blueprint, abort, request
-from flask_jwt_extended import create_access_token, get_jwt_identity, verify_jwt_in_request
+from flask_jwt_extended import create_access_token, get_jwt, get_jwt_identity, verify_jwt_in_request
 from sqlalchemy.exc import IntegrityError
 from werkzeug.security import check_password_hash, generate_password_hash
 
@@ -11,6 +11,9 @@ from ..models import User
 
 api = Blueprint("auth", __name__, url_prefix="/api")
 EMAIL = re.compile(r"[^@\s]+@[^@\s]+\.[^@\s]+")
+REVIEW_ROLES = ("FACULTY", "HOD")
+ROLES = ("ADMIN", "STUDENT", *REVIEW_ROLES)
+ROLE_MISMATCH = "Your account is not registered as this role. Please select the correct role or contact the administrator."
 
 
 def payload():
@@ -33,13 +36,23 @@ def authenticated(*roles):
         def wrapped(*args, **kwargs):
             verify_jwt_in_request()
             user = db.session.get(User, get_jwt_identity())
-            if not user or not user.active:
+            if not user or not user.active or user.role not in ROLES:
                 abort(401, "This account is unavailable.")
+            if get_jwt().get("role") != user.role:
+                abort(401, "Your account access changed. Sign in again.")
             if roles and user.role not in roles:
                 abort(403, "Your role cannot perform this action.")
             return handler(user, *args, **kwargs)
         return wrapped
     return decorator
+
+
+def validate_assignment(role, department, existing=None):
+    if role not in ROLES:
+        abort(422, "Choose a supported role.")
+    if role in REVIEW_ROLES and not department:
+        if not existing or existing.role != role or existing.department:
+            abort(422, "Enter a department for faculty and HOD accounts.")
 
 
 def create_user(data, role):
@@ -50,10 +63,10 @@ def create_user(data, role):
         abort(422, "Enter a valid email address.")
     if not isinstance(password, str) or not 10 <= len(password) <= 128:
         abort(422, "Use a password with 10–128 characters.")
-    if role not in ("ADMIN", "FACULTY", "STUDENT"):
-        abort(422, "Choose a supported role.")
+    department = string(data, "department", 80, required=False)
+    validate_assignment(role, department)
     user = User(name=name, email=email, role=role, password_hash=generate_password_hash(password),
-                department=string(data, "department", 80, required=False))
+                department=department)
     db.session.add(user)
     try:
         db.session.commit()
@@ -72,11 +85,20 @@ def register():
 def login():
     data = payload()
     email = string(data, "email", 254).lower()
+    if not EMAIL.fullmatch(email):
+        abort(422, "Enter a valid email address.")
+    requested_role = data.get("role")
+    if requested_role not in ROLES:
+        abort(422, "Select an account role.")
     password = data.get("password")
+    if not isinstance(password, str) or not 1 <= len(password) <= 128:
+        abort(422, "Enter your password.")
     user = db.session.scalar(db.select(User).filter_by(email=email))
-    if not isinstance(password, str) or len(password) > 128 or not user or not user.active or not check_password_hash(user.password_hash, password):
+    if not user or not user.active or not check_password_hash(user.password_hash, password):
         abort(401, "Email or password is incorrect.")
-    return {"token": create_access_token(identity=user.id), "user": user.public()}
+    if user.role != requested_role:
+        abort(403, ROLE_MISMATCH)
+    return {"token": create_access_token(identity=user.id, additional_claims={"role": user.role}), "user": user.public()}
 
 
 @api.get("/auth/me")
@@ -105,15 +127,14 @@ def update_user(actor, user_id):
     data = payload()
     if target.id == actor.id:
         abort(409, "You cannot edit your own access here.")
+    role = data.get("role", target.role)
+    department = string(data, "department", 80, required=False) if "department" in data else target.department
+    validate_assignment(role, department, existing=target)
     if "active" in data:
         if type(data["active"]) is not bool:
             abort(422, "Active must be a boolean.")
         target.active = data["active"]
-    if "role" in data:
-        if data["role"] not in ("ADMIN", "FACULTY", "STUDENT"):
-            abort(422, "Choose a supported role.")
-        target.role = data["role"]
-    if "department" in data:
-        target.department = string(data, "department", 80, required=False)
+    target.role = role
+    target.department = department
     db.session.commit()
     return {"user": target.public()}

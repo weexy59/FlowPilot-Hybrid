@@ -2,10 +2,11 @@ import { expect, test } from '@playwright/test'
 
 async function login(page, role) {
   await page.goto('/login')
+  await page.getByRole('radio', { name: new RegExp(`^${role}$`, 'i') }).check()
   await page.getByLabel('Email address').fill(`${role}@flowpilot.test`)
   await page.getByLabel('Password', { exact: true }).fill('FlowPilot-demo-2026')
   await page.getByRole('button', { name: 'Sign in', exact: true }).click()
-  await expect(page).toHaveURL(/\/overview$/)
+  await expect(page).toHaveURL(new RegExp(`/overview/${role}$`))
 }
 
 test('local builder saves a generated draft and opens optimization in the editor', async ({ page }) => {
@@ -25,7 +26,7 @@ test('intelligence dashboard shows trained models, actual processing history, an
   await login(page, 'admin')
   await page.getByRole('link', { name: 'AI & ML Intelligence', exact: true }).click()
   await expect(page.getByRole('heading', { name: 'AI & ML Intelligence Dashboard' })).toBeVisible()
-  await expect(page.getByText('Gemini unavailable or disabled')).toBeVisible()
+  await expect(page.getByText('Groq unavailable or disabled')).toBeVisible()
   await expect(page.getByText('Workflow category · Ready')).toBeVisible()
   const history = page.getByRole('heading', { name: 'Processing history' }).locator('..').locator('..').locator('..')
   await expect(history.getByText('Analyze application').first()).toBeVisible()
@@ -48,7 +49,7 @@ test('faculty can save a human review override and student cannot access model o
   await page.getByRole('button', { name: 'Sign out' }).click()
   await login(page, 'student')
   await page.goto('/hybrid')
-  await expect(page).toHaveURL(/\/overview$/)
+  await expect(page).toHaveURL(/\/overview\/student$/)
   await page.goto('/assistant')
   await expect(page.getByRole('heading', { name: 'FlowPilot assistant' })).toBeVisible()
 })

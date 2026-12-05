@@ -94,11 +94,13 @@ function ApprovalSettings({ config, change }) {
   const users = useData('/users')
   const role = config.assigned_role || 'FACULTY'
   return <>
-    <SelectField label="Assigned role" options={labeled(['FACULTY', 'ADMIN'])} value={role} onChange={e => change({ assigned_role: e.target.value, assigned_user: null })}/>
+    <SelectField label="Assigned role" options={[...labeled(['FACULTY', 'ADMIN']), { value: 'HOD', label: 'Head of Department' }]} value={role}
+      onChange={e => change({ assigned_role: e.target.value, assigned_user: null, department: null })}/>
     <SelectField label="Assigned user" value={config.assigned_user || ''} options={[{ value: '', label: 'Any eligible reviewer' }, ...(users.data?.items || [])
       .filter(user => user.active && user.role === role).map(user => ({ value: user.id, label: user.name }))]}
       onChange={e => change({ assigned_user: e.target.value || null })}/>
-    <Field label="Assigned department or group" value={config.department || ''} onChange={e => change({ department: e.target.value || null })}/>
+    <Field label="Assigned department or group" hint={role === 'HOD' ? 'Leave blank to use the requester’s department.' : undefined}
+      value={config.department || ''} onChange={e => change({ department: e.target.value || null })}/>
     <TextArea label="Instructions" value={config.instructions || ''} rows={3} onChange={e => change({ instructions: e.target.value })}/>
     {['APPROVED', 'REJECTED'].map(option => <Check key={option} label={`Allow ${option === 'APPROVED' ? 'approval' : 'rejection'}`}
       checked={(config.decisions || []).includes(option)} onChange={checked => {

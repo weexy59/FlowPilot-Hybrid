@@ -1,23 +1,23 @@
 # FlowPilot hybrid intelligence architecture
 
-FlowPilot uses local text classifiers and a constrained graph composer for supported workflow requests. The generated draft uses the same schema, editor, versioning, and execution engine as an administrator-authored workflow. Configured Gemini fallback handles complex requests. Execution approval and rejection continue to require human decisions.
+FlowPilot uses local text classifiers and a constrained graph composer for supported workflow requests. The generated draft uses the same schema, editor, versioning, and execution engine as an administrator-authored workflow. Configured Groq fallback handles complex requests. Execution approval and rejection continue to require human decisions.
 
 ## Request routing
 
 1. The Flask API authenticates the caller and validates the payload. Workflow authoring, model operations, and optimization require an administrator.
 2. Word and character n-gram classifiers estimate category and request intent. Explicit category terms and manual category selection resolve common requests. Conflicting categories trigger a clarification. A model-only category must meet the configured confidence threshold.
 3. The composer uses the category’s intake schema and extracts common field requests, numeric thresholds, reviewer groups, document requirements, dates, and event choices. The resulting graph passes the same validation used for publication.
-4. Supported local edits and diagnostics return a preview. A bounded Gemini call can handle unsupported requests in a configured fallback mode. Graphs from either source pass the same validation.
+4. Supported local edits and diagnostics return a preview. A bounded Groq call can handle unsupported requests in a configured fallback mode. Graphs from either source pass the same validation.
 5. Source, elapsed time, request type, confidence, model version, and outcome are written to the processing log. Logs omit prompts, responses, credentials, names, and submitted form data.
 
 | Mode | Generation behavior |
 | --- | --- |
 | `local_only` | Run local tasks and ask for clarification when needed. |
-| `gemini_disabled` | Enforce offline operation even when a Gemini key exists. |
+| `groq_disabled` | Enforce offline operation even when a Groq key exists. |
 | `hybrid` | Prefer local workflows and allow fallback for identified unsupported requests or advanced edits. |
-| `gemini_fallback` | Prefer local workflows and also allow a nonambiguous unclassified request to try Gemini. |
+| `groq_fallback` | Prefer local workflows and also allow a nonambiguous unclassified request to try Groq. |
 
-A Gemini key is optional in every mode. The dashboard reports whether fallback is configured. A configured key still needs a successful provider call to establish live access.
+A Groq key is optional in every mode. The dashboard reports whether fallback is configured. A configured key still needs a successful provider call to establish live access.
 
 ## Workflow policies
 

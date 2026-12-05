@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Activity, Bell, BookOpen, Boxes, ChevronDown, CircleUserRound, ClipboardCheck, FileText, GitBranch, History, LayoutDashboard, LogOut, Menu, Search, Settings, Sparkles, UsersRound, X, ChartNoAxesCombined } from 'lucide-react'
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
-import { useAuth, useData } from './api'
+import { dashboardPath, useAuth, useData } from './api'
 import { Avatar, Brand, IconButton, titleCase } from './components'
 
 const admin = [
@@ -17,7 +17,7 @@ const student = [
   ['Workspace', [['Overview', '/overview', LayoutDashboard], ['Available Workflows', '/workflows', Boxes], ['My Applications', '/applications', FileText], ['Application History', '/application-history', History]]],
   ['Account', [['Notifications', '/notifications', Bell], ['Assistant', '/assistant', CircleUserRound], ['Profile', '/profile', CircleUserRound]]],
 ]
-const roleLabel = { ADMIN: 'Administrator', FACULTY: 'Faculty reviewer', STUDENT: 'Student requester' }
+const roleLabel = { ADMIN: 'Administrator', FACULTY: 'Faculty reviewer', HOD: 'Head of Department', STUDENT: 'Student requester' }
 
 export function Shell() {
   const { user, logout } = useAuth()
@@ -27,7 +27,8 @@ export function Shell() {
   const location = useLocation()
   const navigate = useNavigate()
   const notifications = useData('/notifications?per_page=1', 12000)
-  const links = user.role === 'ADMIN' ? admin : user.role === 'FACULTY' ? faculty : student
+  const reviewer = ['FACULTY', 'HOD'].includes(user.role)
+  const links = user.role === 'ADMIN' ? admin : reviewer ? faculty : student
   const active = links.flatMap(group => group[1]).find(item => location.pathname === item[1] || location.pathname.startsWith(`${item[1]}/`))
   useEffect(() => setDrawer(false), [location.pathname])
   useEffect(() => {
@@ -53,7 +54,7 @@ export function Shell() {
       <div className="sidebar-brand"><Brand/><span className="mobile-only"><IconButton icon={X} label="Close menu" onClick={() => setDrawer(false)}/></span></div>
       <Link className="user-profile" to="/profile"><Avatar name={user.name}/><span><strong>{user.name}</strong><small>{roleLabel[user.role]}</small></span><ChevronDown size={13}/></Link>
       <nav>{links.map(([label, items]) => <div className="nav-group" key={label}><p>{label}</p>{items.map(([name, url, Icon]) =>
-        <NavLink key={url} to={url} end={url === '/overview'}><Icon size={17}/>{name}</NavLink>
+        <NavLink key={url} to={url === '/overview' ? dashboardPath(user.role) : url} end={url === '/overview'}><Icon size={17}/>{name}</NavLink>
       )}</div>)}</nav>
       <div className="sidebar-foot"><button type="button" onClick={logout}><LogOut size={17}/> Sign out</button></div>
     </aside>
@@ -61,7 +62,7 @@ export function Shell() {
       <div className="topbar"><div className="breadcrumbs"><span className="mobile-only"><IconButton icon={Menu} label="Open navigation" onClick={() => setDrawer(true)}/></span>
         <span className="crumb-home">Workspace</span><span className="crumb-separator">/</span><strong>{active?.[0] || 'Details'}</strong></div>
         <div className="top-actions">
-          {user.role !== 'FACULTY' && <form className="top-search search" onSubmit={event => { event.preventDefault(); navigate(`/workflows?q=${encodeURIComponent(search.trim())}`) }}>
+          {!reviewer && <form className="top-search search" onSubmit={event => { event.preventDefault(); navigate(`/workflows?q=${encodeURIComponent(search.trim())}`) }}>
             <Search size={16}/><input type="search" aria-label="Find a workflow" placeholder="Find a workflow..." value={search} onChange={event => setSearch(event.target.value)}/>
           </form>}
           <Link to="/notifications" className="icon-button notification-shortcut" aria-label={`Notifications, ${notifications.data?.unread || 0} unread`}><Bell size={17}/>{notifications.data?.unread > 0 && <i/>}</Link>
